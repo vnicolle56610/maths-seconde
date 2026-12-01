@@ -33,6 +33,14 @@ Notions : [N02 — Nombres réels, intervalles et valeur absolue](../notions/N02
 - 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_DS1_2nde.pdf)
 - ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_DS1_2nde.pdf)
 
+**Après l'évaluation**
+
+- 📝 Le DS : [sujet A](2026-2027/apres-ds1/DS1_2nde_SUJET_A.pdf) · [sujet B](2026-2027/apres-ds1/DS1_2nde_SUJET_B.pdf) · [corrigé A](2026-2027/apres-ds1/DS1_2nde_SUJET_A_CORRIGE.pdf) · [corrigé B](2026-2027/apres-ds1/DS1_2nde_SUJET_B_CORRIGE.pdf)
+- 🔁 Retravailler : [fiche de reprise « Équations : ne perdre aucune solution »](2026-2027/apres-ds1/FICHE_REPRISE_DS1_seconde.pdf)
+- ✔️ Corrigé détaillé : [fiche de reprise](2026-2027/apres-ds1/FICHE_REPRISE_DS1_seconde_CORRIGE.pdf)
+
+> La fiche de reprise travaille l'erreur la plus fréquente du DS : perdre une solution en divisant par une expression qui contient x. Quand le même facteur est dans les deux membres, je transpose tout à gauche, je factorise, puis j'utilise le produit nul. Ne lisez le corrigé qu'après avoir cherché.
+
 ### Mini-test 2 — mercredi 4 ou jeudi 5 novembre 2026 {#mt2-2026-2027}
 
 **Mini-test · 30 min · calculatrice interdite**  

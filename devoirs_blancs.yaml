@@ -121,3 +121,27 @@ devoirs_blancs:
     sujet_prevu: 2026-11-16
     corrige_prevu: 2026-11-20
     etat: sujet_et_corrige
+    # À publier après la séance de reprise (la fiche contient la question de
+    # sortie) et après les rattrapages.
+    apres_evaluation:
+      etat: publie
+      rattrapages_termines: true
+      dossier: Evaluations/DS/DS1_N01_N05_2026_11_24/apres_evaluation
+      rubriques:
+        - titre: 📝 Le DS
+          documents:
+            - {fichier: DS1_2nde_SUJET_A.pdf, libelle: sujet A}
+            - {fichier: DS1_2nde_SUJET_B.pdf, libelle: sujet B}
+            - {fichier: DS1_2nde_SUJET_A_CORRIGE.pdf, libelle: corrigé A}
+            - {fichier: DS1_2nde_SUJET_B_CORRIGE.pdf, libelle: corrigé B}
+        - titre: 🔁 Retravailler
+          documents:
+            - {fichier: FICHE_REPRISE_DS1_seconde.pdf, libelle: "fiche de reprise « Équations : ne perdre aucune solution »"}
+        - titre: ✔️ Corrigé détaillé
+          documents:
+            - {fichier: FICHE_REPRISE_DS1_seconde_CORRIGE.pdf, libelle: fiche de reprise}
+      conseil: >-
+        La fiche de reprise travaille l'erreur la plus fréquente du DS : perdre une solution
+        en divisant par une expression qui contient x. Quand le même facteur est dans les deux
+        membres, je transpose tout à gauche, je factorise, puis j'utilise le produit nul. Ne
+        lisez le corrigé qu'après avoir cherché.
