@@ -85,7 +85,7 @@ hide:
     </div>
     <p>Devoirs blancs et corrigés pour s'entraîner avant chaque mini-test et chaque DS.</p>
 <!-- AUTO-EVAL:START -->
-    <p class="maths-card-next">Prochaine évaluation : <strong>Mini-test 3</strong>, mercredi 16 décembre — devoir blanc en ligne le lundi 7 décembre.</p>
+    <p class="maths-card-next">Prochaine évaluation : <strong>Mini-test 3</strong>, mercredi 16 décembre — devoir blanc en ligne.</p>
 <!-- AUTO-EVAL:END -->
     <span class="maths-card-arrow">→</span>
   </a>

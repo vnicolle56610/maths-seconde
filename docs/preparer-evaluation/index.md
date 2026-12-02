@@ -24,7 +24,8 @@ Après certaines évaluations, le sujet, des **fiches pour retravailler** et leu
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md)
 
-- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 7 décembre.
+- 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_MT3_N07.pdf)
+- ✅ Corrigé et grille d'auto-évaluation : en ligne le lundi 14 décembre.
 
 ### DS2 — mercredi 20 janvier {#ds2-2026-2027}
 
