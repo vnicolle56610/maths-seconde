@@ -145,3 +145,30 @@ devoirs_blancs:
         en divisant par une expression qui contient x. Quand le même facteur est dans les deux
         membres, je transpose tout à gauche, je factorise, puis j'utilise le produit nul. Ne
         lisez le corrigé qu'après avoir cherché.
+
+  # 02/12/2026 : dates validées par Vincent (cahier de textes S06/S19 au 27/11).
+  # 02/12 : Vincent demande d'annoncer les dates (« À venir », sans document).
+  - id: MT3
+    date: 2026-12-16
+    duree: 30 min
+    calculatrice: interdite
+    notions: [N07]
+    dossier: Evaluations/MINITESTS/MT3_N07_2026_12_16
+    sujet: DEVOIR_BLANC_MT3_N07.pdf
+    corrige: CORRIGE_DEVOIR_BLANC_MT3_N07.pdf
+    sujet_prevu: 2026-12-07
+    corrige_prevu: 2026-12-14
+    etat: annonce
+
+  # Sujet à reprendre (brouillon de septembre : Evaluations/DS/DS2_N08_S11).
+  - id: DS2
+    date: 2027-01-20
+    duree: 50 min
+    calculatrice: interdite
+    notions: [N07, N08]
+    dossier: Evaluations/DS/DS2_N07_N08_2027_01_20
+    sujet: DEVOIR_BLANC_DS2_2nde.pdf
+    corrige: CORRIGE_DEVOIR_BLANC_DS2_2nde.pdf
+    sujet_prevu: 2027-01-11
+    corrige_prevu: 2027-01-18
+    etat: annonce

@@ -19,7 +19,19 @@ Après certaines évaluations, le sujet, des **fiches pour retravailler** et leu
 <!-- AUTO-EVAL:START -->
 ## À venir
 
-Aucune évaluation annoncée pour le moment : le prochain devoir blanc sera publié environ une semaine avant l'évaluation.
+### Mini-test 3 — mercredi 16 décembre {#mt3-2026-2027}
+
+**Mini-test · 30 min · calculatrice interdite**  
+Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 7 décembre.
+
+### DS2 — mercredi 20 janvier {#ds2-2026-2027}
+
+**Devoir surveillé · 50 min · calculatrice interdite**  
+Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md) · [N08 — Droites et équations dans le plan](../notions/N08-droites-equations.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 11 janvier.
 
 ## Pour réviser — évaluations passées
 
