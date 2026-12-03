@@ -45,13 +45,13 @@ Des fiches pour reprendre la notion en autonomie : à la maison, après une abse
 
 **Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
 
-- 📝 [Fiche 1 — Un vecteur, c'est un déplacement](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1.pdf) : décrire un déplacement sur un quadrillage, reconnaître deux vecteurs égaux, construire un représentant, opposé et milieu.
-- 📝 [Fiche 2 — Additionner des vecteurs](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2.pdf) : construire une somme bout à bout, simplifier avec la relation de Chasles, parallélogramme et égalité de vecteurs.
-- 📝 [Fiche 3 — Coordonnées d'un vecteur](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3.pdf) : lire les coordonnées d'un vecteur, calculer arrivée moins départ avec des nombres négatifs, retrouver un point, coordonnées d'une somme.
+- 📝 [Fiche 1 — Un vecteur, c'est un déplacement](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1_CORRIGE.pdf) : décrire un déplacement sur un quadrillage, reconnaître deux vecteurs égaux, construire un représentant, opposé et milieu.
+- 📝 [Fiche 2 — Additionner des vecteurs](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2_CORRIGE.pdf) : construire une somme bout à bout, simplifier avec la relation de Chasles, parallélogramme et égalité de vecteurs.
+- 📝 [Fiche 3 — Coordonnées d'un vecteur](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3_CORRIGE.pdf) : lire les coordonnées d'un vecteur, calculer arrivée moins départ avec des nombres négatifs, retrouver un point, coordonnées d'une somme.
 - 📝 [Fiche 4 — Norme, distance et milieu](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_4.pdf) : norme d'un vecteur avec Pythagore, distance entre deux points, coordonnées du milieu, parallélogramme par les diagonales.
 - 📝 [Fiche 5 — Colinéarité, alignement, parallélisme](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_5.pdf) : multiplier un vecteur par un réel, coordonnées de ku, déterminant et colinéarité, prouver un alignement ou un parallélisme.
 
-À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier. Ne lire le corrigé qu'après avoir cherché.
 <!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles

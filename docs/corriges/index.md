@@ -50,4 +50,10 @@ Corrigés destinés aux élèves, classés par notion.
 - [Corrigé parcours guidé N06 — Fiche 1 — Calculer sans se piéger](../parcours-guide/PARCOURS_GUIDE_N06_FICHE_1_CORRIGE.pdf)
 - [Corrigé parcours guidé N06 — Fiche 2 — Développer, factoriser, résoudre](../parcours-guide/PARCOURS_GUIDE_N06_FICHE_2_CORRIGE.pdf)
 - [Corrigé parcours guidé N06 — Fiche 3 — Isoler, justifier, modéliser](../parcours-guide/PARCOURS_GUIDE_N06_FICHE_3_CORRIGE.pdf)
+
+## N07 — Vecteurs du plan
+
+- [Corrigé parcours guidé N07 — Fiche 1 — Un vecteur, c'est un déplacement](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1_CORRIGE.pdf)
+- [Corrigé parcours guidé N07 — Fiche 2 — Additionner des vecteurs](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2_CORRIGE.pdf)
+- [Corrigé parcours guidé N07 — Fiche 3 — Coordonnées d'un vecteur](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3_CORRIGE.pdf)
 <!-- AUTO-DOCS:END -->
