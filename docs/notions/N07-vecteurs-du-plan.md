@@ -27,6 +27,7 @@ Un vecteur code un déplacement et permet de calculer dans le plan. Les ressourc
 <!-- AUTO-DOCS:START -->
 - [Cours N07 — Vecteurs du plan](../cours/COURS_N07_VECTEURS_DU_PLAN.pdf)
 - [TD N07 — Vecteurs du plan](../td/TD_N07_VECTEURS_DU_PLAN.pdf)
+- [Corrigé TD N07](../corriges/CORRIGE_TD_N07_VECTEURS_DU_PLAN_AVEC_ENONCES.pdf)
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTO-EVAL:START -->
