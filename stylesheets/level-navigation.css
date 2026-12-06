@@ -1,0 +1,20 @@
+/* Menu commun aux niveaux, utilisable au clavier et sur téléphone. */
+.level-switcher { position: relative; flex: 0 0 auto; margin: 0 .4rem; color: #142635; font: 600 .72rem/1.4 system-ui, sans-serif; }
+.level-switcher summary { display: flex; align-items: center; gap: .4rem; min-height: 1.8rem; padding: .3rem .6rem; list-style: none; cursor: pointer; border: 1px solid #dce4e8; border-radius: .5rem; background: #fff; white-space: nowrap; }
+.level-switcher summary::-webkit-details-marker { display: none; }
+.level-switcher summary svg { width: .95rem; height: .95rem; }
+.level-switcher summary:hover, .level-switcher[open] summary { background: #edf7f1; border-color: #14834f; }
+.level-switcher summary:focus-visible, .level-switcher a:focus-visible { outline: 3px solid #168653; outline-offset: 3px; }
+.level-switcher__chevron { margin-left: .2rem; }
+.level-switcher__short { display: none; }
+.level-switcher__panel { position: absolute; z-index: 20; top: calc(100% + .6rem); right: 0; width: 15rem; max-width: calc(100vw - 1.5rem); padding: .5rem; border: 1px solid #dce4e8; border-radius: .7rem; background: #fff; box-shadow: 0 12px 40px #10273626; }
+.level-switcher__panel p { margin: .3rem .6rem .5rem; font-size: .64rem; font-weight: 500; color: #5a6874; }
+.level-switcher__panel a { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .6rem; border-radius: .35rem; color: #142635; text-decoration: none; font-size: .72rem; }
+.level-switcher__panel a:hover { background: #f0f5f7; }
+.level-switcher__panel a[aria-current] { color: #096f40; background: #eaf6ef; }
+.level-switcher__panel a span { font-size: .58rem; font-weight: 500; }
+.level-switcher__home { margin-bottom: .3rem; border-bottom: 1px solid #edf0f2; }
+@media (max-width: 76.24em) { .level-switcher__long { display: none; } .level-switcher__short { display: inline; } }
+@media (max-width: 480px) { .level-switcher { margin: 0 .15rem; } .level-switcher summary { gap: .25rem; padding: .3rem .4rem; } .level-switcher__panel { position: fixed; top: 3rem; right: .6rem; } }
+
+@media (max-width:480px) { .level-switcher summary svg, .level-switcher__chevron { display:none; } }
