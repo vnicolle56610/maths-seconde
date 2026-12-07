@@ -32,6 +32,7 @@ import argparse
 import hashlib
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -187,7 +188,7 @@ class Macro:
 ENVIRONNEMENTS: dict[str, tuple[Macro, str]] = {}
 
 
-GARDEES = {"bandeau", "numq", "pastille", "resultat", "resultattexte",
+GARDEES = {"bandeau", "qrcbandeau", "numq", "pastille", "resultat", "resultattexte",
            "choixA", "choixB", "choixC", "choixD"}
 MOTIF_FIGURE = re.compile(r"\\begin\{(?:tikzpicture|tabular|axis)\}|\\includegraphics|\\tkzTab")
 MOTIF_STRUCTURE = re.compile(r"\\numq|\\choix|\\begin\{frame\}|#")
@@ -363,16 +364,21 @@ def tabular_en_html(latex: str, conv) -> str | None:
 class Rendu:
     """Compile les figures TikZ en SVG, avec cache par empreinte."""
 
-    def __init__(self, dossier: Path, prefixe: str, preambule: str, ecrire: bool):
+    def __init__(self, dossier: Path, prefixe: str, preambule: str, ecrire: bool,
+                 dossier_source: Path | None = None):
         self.dossier, self.prefixe, self.preambule, self.ecrire = dossier, prefixe, preambule, ecrire
+        self.dossier_source = dossier_source   # pour les \\input{…} du préambule (courbes_NXX.tex)
         self.produits: set[str] = set()
 
     def _compiler(self, latex: str, rep: Path) -> Path:
         doc = (self.preambule + "\n\\begin{document}\n\\begin{frame}[plain]\n\\centering\n"
                + latex + "\n\\end{frame}\n\\end{document}\n")
         (rep / "f.tex").write_text(doc, encoding="utf-8")
+        env = None
+        if self.dossier_source is not None:
+            env = dict(os.environ, TEXINPUTS=f"{self.dossier_source}{os.pathsep}{os.environ.get('TEXINPUTS', '')}")
         r = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "f.tex"],
-                           cwd=rep, capture_output=True, text=True, timeout=120)
+                           cwd=rep, capture_output=True, text=True, timeout=120, env=env)
         if r.returncode != 0:
             fin = "\n".join(r.stdout.splitlines()[-25:])
             raise ErreurSource(f"compilation de figure impossible :\n{fin}")
@@ -489,6 +495,14 @@ def segments_math(texte: str) -> list[tuple[bool, str]]:
         i += 1
     morceaux.append((dans_math, "".join(courant)))
     return [(m, s) for m, s in morceaux if s]
+
+
+def adapter_reponses_courtes(tex: str) -> str:
+    """Séries D « réponses courtes » (mise à jour du 07/12/2026) : réglages de
+    coupure retirés, \\qrcmath{x} (formule encadrée hors mode maths) lu comme
+    \\resultat{x}. Le bandeau \\qrcbandeau{titre}{Série D -- durée} est gardé."""
+    tex = re.sub(r"\\(?:ex)?hyphenpenalty\s*=\s*\d+", " ", tex)
+    return remplacer_commande(tex, "qrcmath", lambda a: "\\resultat{\\(" + a + "\\)}")
 
 
 def normaliser_resultats(tex: str) -> str:
@@ -670,6 +684,7 @@ class Serie:
     figures: list[str] = field(default_factory=list)          # HTML
     figures_corrige: list[str] = field(default_factory=list)  # HTML
     questions: list[Question] = field(default_factory=list)
+    autonome: bool = False      # réponses courtes type épreuve : questions indépendantes
 
     @property
     def est_qcm(self) -> bool:
@@ -850,7 +865,7 @@ def marquer_figures(frame: str, figures: list[Figure], noms_fig: set[str],
         frame = re.sub(r"\\(" + "|".join(sorted(noms_fig, key=len, reverse=True)) + r")(?![A-Za-z])",
                        lambda m: ajouter(macros[m.group(1)].corps.strip()), frame)
     for d, f, contenu in reversed(environnements(frame, "tabular")):
-        if not re.search(r"\\numq|\\choix|\\FIGURE", contenu):
+        if not re.search(r"\\numq|\\pastille|\\choix|\\FIGURE", contenu):
             frame = frame[:d] + ajouter(frame[d:f]) + frame[f:]
     return frame
 
@@ -867,10 +882,10 @@ def texte_libre(frame: str, lignes: list[tuple[int, str, int, int]], nb_bandeau:
     for env in ("blocconsigne", "blocconseils", "blocvigilance", "blocmethode"):
         for d, f, _ in reversed(environnements(t, env)):
             t = t[:d] + t[f:]
-    m = re.search(r"\\bandeau", t)
+    m = re.search(r"\\(qrc)?bandeau(?![A-Za-z])", t)
     if m:
         j = m.end()
-        for _ in range(nb_bandeau):
+        for _ in range(2 if m.group(1) else nb_bandeau):
             _, j = lire_argument(t, j)
         t = t[:m.start()] + t[j:]
     t = re.sub(r"\\\\(?:\[[^\]]*\])?|&", " ", t)
@@ -979,6 +994,7 @@ def lire_series(source: str, rendu: Rendu | None) -> list[Serie]:
     corps = corps.split("\\end{document}", 1)[0]
     macros = lire_preambule(preambule)
     noms_fig = macros_figures(macros)
+    corps = adapter_reponses_courtes(corps)
     corps = developper(corps, macros, GARDEES | noms_fig)
     corps = normaliser_resultats(corps)
     signaler_virgules(corps)
@@ -989,12 +1005,15 @@ def lire_series(source: str, rendu: Rendu | None) -> list[Serie]:
     series: dict[str, Serie] = {}
     frames = [c for _, _, c in environnements(corps, "frame")]
     for frame in frames:
-        mb = re.search(r"\\bandeau(?![A-Za-z])", frame)
+        mb = re.search(r"\\(qrc)?bandeau(?![A-Za-z])", frame)
         if not mb:
             continue
         a1, j = lire_argument(frame, mb.end())
         a2, j = lire_argument(frame, j)
-        a3, j = lire_argument(frame, j) if nb_bandeau >= 3 else ("", j)
+        if mb.group(1):         # séries « réponses courtes » (format épreuve 2027)
+            a3 = "Réponses courtes — type épreuve"
+        else:
+            a3, j = lire_argument(frame, j) if nb_bandeau >= 3 else ("", j)
         ml = re.search(r"Série\s+([A-Z])", a2) or re.search(r"Série\s+([A-Z])", a1 + a3)
         if not ml:
             continue
@@ -1010,13 +1029,15 @@ def lire_series(source: str, rendu: Rendu | None) -> list[Serie]:
             dans_lignes.update(int(x) for x in re.findall(r"\\FIGURE\{(\d+)\}", contenu))
         figures_frame = [figures[k].html for k in range(n0, len(figures)) if k not in dans_lignes]
         libre = texte_libre(frame, lignes, nb_bandeau)
+        theme_actif = mb.group(1) or nb_bandeau >= 3
         correction = bool(re.search(r"(?i)correction|corrig", a1 + " " + a2))
 
         if not correction:
             serie = series.setdefault(lettre, Serie(lettre))
             md = DUREE.search(a2)
             serie.duree = md.group(1) if md else ""
-            serie.theme = theme if nb_bandeau >= 3 else ""
+            serie.theme = theme if theme_actif else ""
+            serie.autonome = bool(mb.group(1))
             consigne = conv.texte_html(bloc_env(frame, "blocconsigne"))
             if libre:
                 consigne = (consigne + " " + conv.texte_html(libre)).strip()
@@ -1059,7 +1080,8 @@ def lire_series(source: str, rendu: Rendu | None) -> list[Serie]:
                 raise ErreurSource(f"Série {s.lettre} Q{q.numero} : bonne réponse hors des propositions")
             if not q.corrige:
                 raise ErreurSource(f"Série {s.lettre} Q{q.numero} : corrigé manquant")
-        dependances(s)
+        if not s.autonome:
+            dependances(s)
     return [series[k] for k in sorted(series)]
 
 
@@ -1362,7 +1384,7 @@ def main() -> int:
             src = n.source.read_text(encoding="utf-8")
             preambule = sans_commentaires(src).split("\\begin{document}", 1)[0]
             rendu = Rendu(docs / "automatismes" / "figures", f"{n.code}-{n.slug}", preambule,
-                          ecrire=not a.verifier)
+                          ecrire=not a.verifier, dossier_source=n.source.parent)
             series = lire_series(src, rendu)
         except (ErreurSource, OSError, subprocess.SubprocessError) as e:
             print(f"  ERREUR : {e}", file=sys.stderr)
