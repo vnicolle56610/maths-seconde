@@ -1011,7 +1011,8 @@ def lire_series(source: str, rendu: Rendu | None) -> list[Serie]:
         a1, j = lire_argument(frame, mb.end())
         a2, j = lire_argument(frame, j)
         if mb.group(1):         # séries « réponses courtes » (format épreuve 2027)
-            a3 = "Réponses courtes — type épreuve"
+            a3 = ("Réactivation — notions des chapitres précédents" if "Réactivation" in a1
+                  else "Réponses courtes — type épreuve")
         else:
             a3, j = lire_argument(frame, j) if nb_bandeau >= 3 else ("", j)
         ml = re.search(r"Série\s+([A-Z])", a2) or re.search(r"Série\s+([A-Z])", a1 + a3)
@@ -1027,7 +1028,9 @@ def lire_series(source: str, rendu: Rendu | None) -> list[Serie]:
         dans_lignes = set()
         for _, contenu, _, _ in lignes:
             dans_lignes.update(int(x) for x in re.findall(r"\\FIGURE\{(\d+)\}", contenu))
-        figures_frame = [figures[k].html for k in range(n0, len(figures)) if k not in dans_lignes]
+        # ordre d'apparition dans la frame (marquer_figures les numérote à rebours)
+        figures_frame = [figures[k].html for k in map(int, re.findall(r"\\FIGURE\{(\d+)\}", frame))
+                         if k >= n0 and k not in dans_lignes]
         libre = texte_libre(frame, lignes, nb_bandeau)
         theme_actif = mb.group(1) or nb_bandeau >= 3
         correction = bool(re.search(r"(?i)correction|corrig", a1 + " " + a2))
