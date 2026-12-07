@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Tableaux croisés et variables qualitatives (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (tableaux croisés et variables qualitatives) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Tableaux croisés et variables qualitatives : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (tableaux croisés et variables qualitatives) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Tableaux croisés et variables qualitatives
+# Entraînement interactif — Tableaux croisés et variables qualitatives
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -344,4 +344,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N17-croisement-variables-qualitatives/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N17-croisement-variables-qualitatives/">en lecture</a>.</noscript>

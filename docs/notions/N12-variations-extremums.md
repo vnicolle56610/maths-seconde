@@ -30,7 +30,7 @@ Les variations décrivent comment les valeurs d’une fonction évoluent sur un 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N12 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N12-variations-extremums.md)
+- ⚡ [Automatismes N12 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N12-variations-extremums.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

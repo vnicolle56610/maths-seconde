@@ -31,7 +31,7 @@ Les nombres réels se représentent sur une droite graduée et se décrivent ave
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N02 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N02-nombres-reels-intervalles.md)
+- ⚡ [Automatismes N02 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N02-nombres-reels-intervalles.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

@@ -36,7 +36,7 @@ Un vecteur code un déplacement et permet de calculer dans le plan. Les ressourc
 <!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N07 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N07-vecteurs-du-plan.md)
+- ⚡ [Automatismes N07 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N07-vecteurs-du-plan.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

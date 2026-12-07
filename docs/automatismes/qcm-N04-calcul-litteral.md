@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Calcul littéral (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (calcul littéral) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Calcul littéral : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (calcul littéral) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Calcul littéral
+# Entraînement interactif — Calcul littéral
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -374,4 +374,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N04-calcul-litteral/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N04-calcul-litteral/">en lecture</a>.</noscript>

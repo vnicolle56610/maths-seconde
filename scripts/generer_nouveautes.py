@@ -15,6 +15,14 @@ dans docs/ ; un fichier ajouté mais pas encore commité compte pour aujourd'hui
 Seuls les AJOUTS comptent : un document republié (correction d'une coquille)
 n'est pas annoncé. Un document retiré du site disparaît des nouveautés.
 
+Annonces écrites à la main (mise à jour de ressources déjà en ligne, par
+exemple) : fichier facultatif « annonces_nouveautes.json » à la racine du site,
+liste d'objets {"date": "AAAA-MM-JJ", "titre": "…", "texte": "…",
+"lien": "automatismes/", "libelle_lien": "…", "jusqu_au": "AAAA-MM-JJ"}.
+Une annonce s'affiche en tête, de sa date jusqu'à « jusqu_au » (par défaut :
+la même fenêtre de JOURS_FENETRE jours) ; les documents complètent jusqu'à
+MAX_LIGNES lignes.
+
 Usage : python3 scripts/generer_nouveautes.py [--date AAAA-MM-JJ] [--dry-run]
 Appelé par scripts/lancer_publication.sh après les autres générateurs.
 """
@@ -24,6 +32,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import html
+import json
 import re
 import subprocess
 import sys
@@ -33,6 +42,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 DOCS = RACINE / "docs"
 INDEX = DOCS / "index.md"
+ANNONCES = RACINE / "annonces_nouveautes.json"
 
 ZONE_START = "<!-- AUTO-NEWS:START -->"
 ZONE_END = "<!-- AUTO-NEWS:END -->"
@@ -270,14 +280,37 @@ def site_a_des_parcours() -> bool:
     return dossier.is_dir() and any(dossier.glob("PARCOURS_GUIDE_*.pdf"))
 
 
+def annonces_actives(aujourdhui: dt.date) -> list[tuple[dt.date, str]]:
+    """Annonces du fichier annonces_nouveautes.json à afficher aujourd'hui (date, HTML)."""
+    if not ANNONCES.exists():
+        return []
+    actives = []
+    for a in json.loads(ANNONCES.read_text(encoding="utf-8")):
+        date = dt.date.fromisoformat(a["date"])
+        fin = (dt.date.fromisoformat(a["jusqu_au"]) if a.get("jusqu_au")
+               else date + dt.timedelta(days=JOURS_FENETRE - 1))
+        if not date <= aujourdhui <= fin:
+            continue
+        corps = f"<strong>{html.escape(a['titre'])}</strong>"
+        if a.get("texte"):
+            corps += f"{NBSP}: {html.escape(a['texte'])}"
+        if a.get("lien"):
+            corps += f" — {lien(a['lien'], a.get('libelle_lien') or a['lien'])}"
+        actives.append((date, corps))
+    actives.sort(key=lambda x: -x[0].toordinal())
+    return actives
+
+
 def construire_zone(aujourdhui: dt.date) -> str:
     pages = pages_notions()
-    lignes = regrouper(dates_ajout(aujourdhui), aujourdhui)
-    if lignes:
+    annonces = annonces_actives(aujourdhui)
+    lignes = regrouper(dates_ajout(aujourdhui), aujourdhui)[: max(0, MAX_LIGNES - len(annonces))]
+    elements = [(d, c) for d, c in annonces] + [(l.date, rendre_ligne(l, pages)) for l in lignes]
+    if elements:
         items = "\n".join(
-            f'      <li><span class="maths-news-date">{l.date:%d/%m}</span>'
-            f"<span>{rendre_ligne(l, pages)}</span></li>"
-            for l in lignes
+            f'      <li><span class="maths-news-date">{d:%d/%m}</span>'
+            f"<span>{c}</span></li>"
+            for d, c in elements
         )
     else:
         items = (

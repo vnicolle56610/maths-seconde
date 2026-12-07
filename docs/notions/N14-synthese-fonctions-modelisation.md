@@ -30,7 +30,7 @@ Cette synthèse regroupe les outils de fonctions travaillés jusque-là : lectur
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N14 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N14-synthese-fonctions-modelisation.md)
+- ⚡ [Automatismes N14 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N14-synthese-fonctions-modelisation.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

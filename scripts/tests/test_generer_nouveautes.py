@@ -104,5 +104,30 @@ class ZoneTest(unittest.TestCase):
             g.remplacer_zone(f"{g.ZONE_START}\n{g.ZONE_START}\n{g.ZONE_END}", "x")
 
 
+
+class AnnoncesTest(unittest.TestCase):
+    def test_fenetre_et_echappement(self):
+        import json
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as d:
+            fichier = Path(d) / "annonces_nouveautes.json"
+            fichier.write_text(json.dumps([
+                {"date": "2026-12-07", "titre": "Épreuve <2027>", "texte": "réponses courtes",
+                 "lien": "automatismes/", "libelle_lien": "Automatismes", "jusqu_au": "2027-01-10"},
+                {"date": "2026-11-01", "titre": "Ancienne annonce"},
+            ]), encoding="utf-8")
+            ancien, g.ANNONCES = g.ANNONCES, fichier
+            try:
+                actives = g.annonces_actives(dt.date(2027, 1, 10))
+                self.assertEqual(len(actives), 1)
+                self.assertIn("Épreuve &lt;2027&gt;", actives[0][1])
+                self.assertIn('<a href="automatismes/">Automatismes</a>', actives[0][1])
+                self.assertEqual(g.annonces_actives(dt.date(2027, 1, 11)), [])
+                self.assertEqual(g.annonces_actives(dt.date(2026, 12, 6)), [])
+            finally:
+                g.ANNONCES = ancien
+
+
 if __name__ == "__main__":
     unittest.main()

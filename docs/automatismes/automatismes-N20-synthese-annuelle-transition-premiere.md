@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Synthèse annuelle et transition vers la Première : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Seconde (synthèse annuelle et transition vers la Première), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Synthèse annuelle et transition vers la Première : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Seconde (synthèse annuelle et transition vers la Première), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N20 — Synthèse annuelle et transition vers la Première
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Seconde (synthèse annuelle et tran
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N20-synthese-annuelle-transition-premiere.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N20-synthese-annuelle-transition-premiere.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N20_SYNTHESE_ANNUELLE_TRANSITION_PREMIERE.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N20-synthese-annuelle-transition-premiere.md){ .md-button }
 </div>

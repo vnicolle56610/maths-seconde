@@ -6,7 +6,7 @@ Pour chaque notion déclarée dans « automatismes_web.json » (à la racine du 
 
 1. une page « lecture » : énoncés en texte (maths MathJax), figures, coups de
    pouce et corrigés repliables ;
-2. une page « QCM interactif » : banque de questions embarquée en JSON, moteur
+2. une page « Entraînement interactif » : banque de questions embarquée en JSON, moteur
    en JavaScript pur (docs/javascripts/automatismes-qcm.js).
 
 Le générateur met aussi à jour, entre des marqueurs qui lui sont réservés :
@@ -1141,10 +1141,10 @@ def page_lecture(series: list[Serie], n: Notion) -> str:
     nb_q = sum(len(s.questions) for s in series)
     L = [
         "---",
-        "title: " + yaml_str(f"Automatismes {n.niveau} – {n.titre} : exercices et QCM corrigés"),
+        "title: " + yaml_str(f"Automatismes {n.niveau} – {n.titre} : exercices corrigés et entraînement interactif"),
         "description: " + yaml_str(f"{nb_q} questions d'automatismes de {n.niveau} ({titre_court(n)}), "
                                    f"sans calculatrice, en {len(series)} séries chronométrées, "
-                                   "avec corrigés détaillés et QCM interactif."),
+                                   "avec corrigés détaillés et entraînement interactif."),
         "---",
         "",
         f"# Automatismes {n.code} — {n.titre}",
@@ -1153,7 +1153,7 @@ def page_lecture(series: list[Serie], n: Notion) -> str:
         "à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.",
         "",
         '<div class="auto-actions" markdown>',
-        f"[⚡ Faire le QCM interactif]({n.page_qcm}){{ .md-button .md-button--primary }}",
+        f"[⚡ Faire l'entraînement interactif]({n.page_qcm}){{ .md-button .md-button--primary }}",
         f"[📄 Diaporama PDF à projeter]({n.pdf}){{ .md-button }}",
         f"[📖 Revoir la notion]({n.notion}){{ .md-button }}",
         "</div>",
@@ -1210,7 +1210,7 @@ def page_lecture(series: list[Serie], n: Notion) -> str:
 
 
 # ==========================================================================
-# Écriture de la page « QCM interactif »
+# Écriture de la page « Entraînement interactif »
 # ==========================================================================
 
 def banque(series: list[Serie], n: Notion) -> dict:
@@ -1248,12 +1248,12 @@ def page_qcm(series: list[Serie], n: Notion) -> str:
     donnees = donnees.replace("</", "<\\/")  # sûreté dans <script>
     return "\n".join([
         "---",
-        "title: " + yaml_str(f"QCM automatismes {n.niveau} – {n.titre} (interactif, corrigé)"),
-        "description: " + yaml_str(f"QCM en ligne d'automatismes de {n.niveau} ({titre_court(n)}) : "
+        "title: " + yaml_str(f"Automatismes {n.niveau} – {n.titre} : entraînement interactif corrigé"),
+        "description: " + yaml_str(f"Entraînement en ligne aux automatismes de {n.niveau} ({titre_court(n)}) : "
                                    "chronomètre, score immédiat et correction détaillée, sans calculatrice."),
         "---",
         "",
-        f"# QCM interactif — {n.titre}",
+        f"# Entraînement interactif — {n.titre}",
         "",
         "Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : "
         "tout se passe dans le navigateur.",
@@ -1264,7 +1264,7 @@ def page_qcm(series: list[Serie], n: Notion) -> str:
         "",
         f'<script type="application/json" id="banque-automatismes">\n{donnees}\n</script>',
         "",
-        "<noscript>Le QCM interactif nécessite JavaScript. "
+        "<noscript>L'entraînement interactif nécessite JavaScript. "
         f'Les énoncés et corrigés sont aussi disponibles <a href="../{n.page[:-3]}/">en lecture</a>.</noscript>',
         "",
     ])
@@ -1295,11 +1295,11 @@ def maj_index(docs: Path, notions: list[Notion]) -> None:
     texte = chemin.read_text(encoding="utf-8")
     # ancien encadré du prototype (avant la généralisation)
     texte = re.sub(r'!!! tip "Nouveau : les automatismes en ligne"\n\n    .*?\n\n', "", texte, flags=re.S)
-    lignes = ['!!! tip "Automatismes en ligne : énoncés corrigés et QCM interactif"', "",
-              "    Sans rien télécharger : questions à l'écran, corrigés repliables et QCM chronométré.", ""]
+    lignes = ['!!! tip "Automatismes en ligne : énoncés corrigés et entraînement interactif"', "",
+              "    Sans rien télécharger : questions à l'écran, corrigés repliables et entraînement chronométré.", ""]
     for n in notions:
         lignes.append(f"    - **{n.code} — {n.titre}** : [énoncés et corrigés]({n.page}) · "
-                      f"[QCM interactif]({n.page_qcm}) · [diaporama PDF]({n.pdf})")
+                      f"[entraînement interactif]({n.page_qcm}) · [diaporama PDF]({n.pdf})")
     texte = remplacer_bloc(texte, "\n".join(lignes) + "\n", "Exercices d'automatismes et mini-tests, classés par notion.")
     # L'ancienne liste des PDF (zone AUTO-DOCS, régénérée par l'outil de publication)
     # fait doublon : on la masque à l'affichage sans toucher à ses marqueurs, sinon
@@ -1325,7 +1325,7 @@ def maj_notions(docs: Path, notions: list[Notion]) -> None:
         # ancien lien du prototype
         texte = re.sub(r"\n- ⚡ \[Automatismes [^\]]* en ligne : [^\]]*\]\([^)]*\)\n", "\n", texte)
         lignes = [f"- ⚡ [Automatismes {n.code} en ligne{(' — ' + n.titre.split(':')[0].strip()) if len(liste) > 1 else ''} : "
-                  f"énoncés, corrigés et QCM interactif](../automatismes/{n.page})" for n in liste]
+                  f"énoncés, corrigés et entraînement interactif](../automatismes/{n.page})" for n in liste]
         texte = remplacer_bloc(texte, "\n".join(lignes), "<!-- AUTO-DOCS:END -->")
         chemin.write_text(texte, encoding="utf-8")
 

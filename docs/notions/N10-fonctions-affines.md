@@ -30,7 +30,7 @@ Une fonction affine modélise une évolution à rythme constant. Les documents r
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N10 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N10-fonctions-affines.md)
+- ⚡ [Automatismes N10 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N10-fonctions-affines.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

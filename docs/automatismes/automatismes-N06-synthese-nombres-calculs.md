@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Synthèse nombres et calculs : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Seconde (synthèse nombres et calculs), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Synthèse nombres et calculs : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Seconde (synthèse nombres et calculs), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N06 — Synthèse nombres et calculs
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Seconde (synthèse nombres et calcu
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N06-synthese-nombres-calculs.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N06-synthese-nombres-calculs.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N06_SYNTHESE_NOMBRES_CALCULS.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N06-synthese-nombres-calculs.md){ .md-button }
 </div>

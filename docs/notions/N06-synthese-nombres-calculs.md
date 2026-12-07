@@ -31,7 +31,7 @@ Cette synthèse rassemble les premiers outils numériques et algébriques de l�
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N06 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N06-synthese-nombres-calculs.md)
+- ⚡ [Automatismes N06 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N06-synthese-nombres-calculs.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

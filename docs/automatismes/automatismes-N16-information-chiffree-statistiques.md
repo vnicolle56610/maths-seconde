@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Information chiffrée et statistiques : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Seconde (information chiffrée et statistiques), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Information chiffrée et statistiques : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Seconde (information chiffrée et statistiques), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N16 — Information chiffrée et statistiques
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Seconde (information chiffrée et s
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N16-information-chiffree-statistiques.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N16-information-chiffree-statistiques.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N16_INFORMATION_CHIFFREE_STATISTIQUES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N16-information-chiffree-statistiques.md){ .md-button }
 </div>

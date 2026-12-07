@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Géométrie plane : problèmes et méthodes (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (géométrie plane : problèmes et méthodes) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Géométrie plane : problèmes et méthodes : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (géométrie plane : problèmes et méthodes) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Géométrie plane : problèmes et méthodes
+# Entraînement interactif — Géométrie plane : problèmes et méthodes
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -374,4 +374,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N15-geometrie-plane-problemes/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N15-geometrie-plane-problemes/">en lecture</a>.</noscript>

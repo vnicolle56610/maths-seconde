@@ -31,7 +31,7 @@ Le calcul littéral sert à transformer une expression sans changer sa valeur. L
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N04 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N04-calcul-litteral.md)
+- ⚡ [Automatismes N04 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N04-calcul-litteral.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

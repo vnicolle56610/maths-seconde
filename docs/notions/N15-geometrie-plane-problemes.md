@@ -30,7 +30,7 @@ Les problèmes de géométrie plane demandent souvent de choisir entre plusieurs
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N15 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N15-geometrie-plane-problemes.md)
+- ⚡ [Automatismes N15 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N15-geometrie-plane-problemes.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

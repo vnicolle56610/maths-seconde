@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Synthèse nombres et calculs (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (synthèse nombres et calculs) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Synthèse nombres et calculs : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (synthèse nombres et calculs) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Synthèse nombres et calculs
+# Entraînement interactif — Synthèse nombres et calculs
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -374,4 +374,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N06-synthese-nombres-calculs/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N06-synthese-nombres-calculs/">en lecture</a>.</noscript>

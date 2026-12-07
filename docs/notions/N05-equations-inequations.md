@@ -31,7 +31,7 @@ Une équation ou une inéquation demande de transformer une relation tout en con
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N05 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N05-equations-inequations.md)
+- ⚡ [Automatismes N05 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N05-equations-inequations.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

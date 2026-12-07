@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Fonctions de référence (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (fonctions de référence) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Fonctions de référence : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (fonctions de référence) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Fonctions de référence
+# Entraînement interactif — Fonctions de référence
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -340,4 +340,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N11-fonctions-reference/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N11-fonctions-reference/">en lecture</a>.</noscript>

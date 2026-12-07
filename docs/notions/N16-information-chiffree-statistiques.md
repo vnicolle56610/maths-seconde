@@ -30,7 +30,7 @@ L’information chiffrée demande de savoir ce que l’on mesure et par rapport 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N16 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N16-information-chiffree-statistiques.md)
+- ⚡ [Automatismes N16 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N16-information-chiffree-statistiques.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

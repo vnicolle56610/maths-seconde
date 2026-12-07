@@ -30,7 +30,7 @@ Les fonctions de référence forment un répertoire de courbes et de comportemen
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N11 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N11-fonctions-reference.md)
+- ⚡ [Automatismes N11 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N11-fonctions-reference.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

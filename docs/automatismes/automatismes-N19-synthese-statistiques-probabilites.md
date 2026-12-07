@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Synthèse statistiques et probabilités : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Seconde (synthèse statistiques et probabilités), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Synthèse statistiques et probabilités : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Seconde (synthèse statistiques et probabilités), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N19 — Synthèse statistiques et probabilités
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Seconde (synthèse statistiques et 
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N19-synthese-statistiques-probabilites.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N19-synthese-statistiques-probabilites.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N19_SYNTHESE_STATISTIQUES_PROBABILITES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N19-synthese-statistiques-probabilites.md){ .md-button }
 </div>

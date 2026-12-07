@@ -34,7 +34,7 @@ Une droite peut être décrite par un point, une direction, une pente ou une éq
 <!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N08 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N08-droites-equations.md)
+- ⚡ [Automatismes N08 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N08-droites-equations.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

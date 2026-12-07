@@ -30,7 +30,7 @@ Une fonction associe une grandeur de départ à une grandeur d’arrivée. Les r
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N09 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N09-fonctions-registres.md)
+- ⚡ [Automatismes N09 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N09-fonctions-registres.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

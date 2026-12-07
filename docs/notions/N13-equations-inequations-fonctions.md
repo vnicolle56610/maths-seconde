@@ -30,7 +30,7 @@ Les équations et inéquations de fonctions se lisent sur une courbe ou se réso
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N13 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N13-equations-inequations-fonctions.md)
+- ⚡ [Automatismes N13 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N13-equations-inequations-fonctions.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

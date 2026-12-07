@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Probabilités et échantillonnage (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (probabilités et échantillonnage) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Probabilités et échantillonnage : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (probabilités et échantillonnage) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Probabilités et échantillonnage
+# Entraînement interactif — Probabilités et échantillonnage
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -363,4 +363,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N18-probabilites-echantillonnage/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N18-probabilites-echantillonnage/">en lecture</a>.</noscript>

@@ -30,7 +30,7 @@ Un tableau croisé organise deux variables qualitatives dans une même lecture. 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N17 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N17-croisement-variables-qualitatives.md)
+- ⚡ [Automatismes N17 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N17-croisement-variables-qualitatives.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Fonctions affines : exercices et QCM corrigés"
-description: "22 questions d'automatismes de Seconde (fonctions affines), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Fonctions affines : exercices corrigés et entraînement interactif"
+description: "22 questions d'automatismes de Seconde (fonctions affines), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N10 — Fonctions affines
@@ -8,7 +8,7 @@ description: "22 questions d'automatismes de Seconde (fonctions affines), sans c
 22 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N10-fonctions-affines.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N10-fonctions-affines.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N10_FONCTIONS_AFFINES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N10-fonctions-affines.md){ .md-button }
 </div>

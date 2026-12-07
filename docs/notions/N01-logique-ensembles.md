@@ -30,7 +30,7 @@ Les notations d'ensembles aident à nommer précisément les objets manipulés e
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N01 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N01-logique-ensembles.md)
+- ⚡ [Automatismes N01 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N01-logique-ensembles.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

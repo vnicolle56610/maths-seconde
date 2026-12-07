@@ -29,7 +29,7 @@ La synthèse annuelle reprend les outils essentiels de Seconde dans des exercice
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N20 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N20-synthese-annuelle-transition-premiere.md)
+- ⚡ [Automatismes N20 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N20-synthese-annuelle-transition-premiere.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Points essentiels à maîtriser

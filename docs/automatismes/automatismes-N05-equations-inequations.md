@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Équations et inéquations : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Seconde (équations et inéquations), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Équations et inéquations : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Seconde (équations et inéquations), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N05 — Équations et inéquations
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Seconde (équations et inéquations
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N05-equations-inequations.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N05-equations-inequations.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N05_EQUATIONS_INEQUATIONS.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N05-equations-inequations.md){ .md-button }
 </div>

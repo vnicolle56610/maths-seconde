@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Vecteurs du plan : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Seconde (vecteurs du plan), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Vecteurs du plan : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Seconde (vecteurs du plan), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N07 — Vecteurs du plan
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Seconde (vecteurs du plan), sans ca
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N07-vecteurs-du-plan.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N07-vecteurs-du-plan.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N07_VECTEURS_DU_PLAN.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N07-vecteurs-du-plan.md){ .md-button }
 </div>

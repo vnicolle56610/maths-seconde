@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Équations et inéquations avec fonctions (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (équations et inéquations avec fonctions) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Équations et inéquations avec fonctions : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (équations et inéquations avec fonctions) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Équations et inéquations avec fonctions
+# Entraînement interactif — Équations et inéquations avec fonctions
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -382,4 +382,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N13-equations-inequations-fonctions/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N13-equations-inequations-fonctions/">en lecture</a>.</noscript>

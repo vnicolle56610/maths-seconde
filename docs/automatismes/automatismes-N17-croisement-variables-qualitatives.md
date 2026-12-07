@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Tableaux croisés et variables qualitatives : exercices et QCM corrigés"
-description: "23 questions d'automatismes de Seconde (tableaux croisés et variables qualitatives), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Tableaux croisés et variables qualitatives : exercices corrigés et entraînement interactif"
+description: "23 questions d'automatismes de Seconde (tableaux croisés et variables qualitatives), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N17 — Tableaux croisés et variables qualitatives
@@ -8,7 +8,7 @@ description: "23 questions d'automatismes de Seconde (tableaux croisés et varia
 23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N17-croisement-variables-qualitatives.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N17-croisement-variables-qualitatives.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N17_CROISEMENT_VARIABLES_QUALITATIVES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N17-croisement-variables-qualitatives.md){ .md-button }
 </div>

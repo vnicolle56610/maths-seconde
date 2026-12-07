@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Logique, ensembles et raisonnement (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (logique, ensembles et raisonnement) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Logique, ensembles et raisonnement : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (logique, ensembles et raisonnement) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Logique, ensembles et raisonnement
+# Entraînement interactif — Logique, ensembles et raisonnement
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -365,4 +365,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N01-logique-ensembles/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N01-logique-ensembles/">en lecture</a>.</noscript>

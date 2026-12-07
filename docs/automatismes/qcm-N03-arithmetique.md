@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Seconde – Arithmétique (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Seconde (arithmétique) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Seconde – Arithmétique : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Seconde (arithmétique) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Arithmétique
+# Entraînement interactif — Arithmétique
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -344,4 +344,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N03-arithmetique/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N03-arithmetique/">en lecture</a>.</noscript>

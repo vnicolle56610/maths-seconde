@@ -31,7 +31,7 @@ L'arithmétique donne des outils simples pour raisonner sur les entiers. Les doc
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N03 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N03-arithmetique.md)
+- ⚡ [Automatismes N03 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N03-arithmetique.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

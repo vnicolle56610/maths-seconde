@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Seconde – Synthèse fonctions et modélisation : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Seconde (synthèse fonctions et modélisation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Seconde – Synthèse fonctions et modélisation : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Seconde (synthèse fonctions et modélisation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N14 — Synthèse fonctions et modélisation
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Seconde (synthèse fonctions et mod
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N14-synthese-fonctions-modelisation.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N14-synthese-fonctions-modelisation.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N14_SYNTHESE_FONCTIONS_MODELISATION.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N14-synthese-fonctions-modelisation.md){ .md-button }
 </div>
