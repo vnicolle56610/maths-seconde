@@ -1033,6 +1033,8 @@ def lire_series(source: str, rendu: Rendu | None) -> list[Serie]:
                          if k >= n0 and k not in dans_lignes]
         libre = texte_libre(frame, lignes, nb_bandeau)
         theme_actif = mb.group(1) or nb_bandeau >= 3
+        if not theme_actif and "Réactivation" in a2:      # bandeau à deux arguments (1S N20-N25)
+            theme, theme_actif = "Réactivation — notions des chapitres précédents", True
         correction = bool(re.search(r"(?i)correction|corrig", a1 + " " + a2))
 
         if not correction:
