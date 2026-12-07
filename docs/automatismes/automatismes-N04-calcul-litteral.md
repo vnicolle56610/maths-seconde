@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (calcul littéral), sans ca
 [📖 Revoir la notion](../notions/N04-calcul-litteral.md){ .md-button }
 </div>
 
-## Série A — Réactivation : calculs utiles
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Garder les résultats exacts.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\dfrac{3}{4}+\dfrac{5}{8}\)</span></li>
-<li value="2"><span class="arithmatex">\(2^3+3^2\)</span></li>
-<li value="3">Calculer <span class="arithmatex">\((-5)^2\)</span> puis <span class="arithmatex">\(-5^2\)</span>.</li>
-<li value="4">Résoudre : <span class="arithmatex">\(3x-6=0\)</span>.</li>
-<li value="5">Développer : <span class="arithmatex">\(2(x+5)\)</span>.</li>
-<li value="6">Factoriser : <span class="arithmatex">\(6x+9\)</span>.</li>
+<li value="1">Simplifier <span class="arithmatex">\(\dfrac{36}{48}\)</span>.</li>
+<li value="2">Développer <span class="arithmatex">\(3(x-4)\)</span>.</li>
+<li value="3">Vrai ou faux : « la somme de deux nombres impairs est impaire » ? Donner un contre-exemple.</li>
+<li value="4">Donner la distance entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(-5\)</span>.</li>
+<li value="5">Écrire <span class="arithmatex">\(0{,}0042\)</span> en notation scientifique.</li>
+<li value="6">Factoriser <span class="arithmatex">\(6x^2+9x\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Réduire au même dénominateur.</li><li>Une puissance se calcule avant le signe <span class="arithmatex">\(-\)</span> s'il n'y a pas de parenthèses.</li><li>Chercher le facteur commun.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li><span class="arithmatex">\((-5)^2\)</span> et <span class="arithmatex">\(-5^2\)</span> ne donnent pas le même résultat.</li><li>Ne pas oublier de distribuer à tous les termes.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\dfrac{3}{4}+\dfrac{5}{8}=\)</span><wbr><span class="arithmatex">\(\dfrac{6}{8}+\dfrac{5}{8}=\)</span><wbr><span class="arithmatex">\(\boxed{\dfrac{11}{8}}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(2^3+3^2=8+9=\boxed{17}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\((-5)^2=\boxed{25}\)</span> et <span class="arithmatex">\(-5^2=\boxed{-25}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(3x-6=0 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( 3x=6 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( \boxed{x=2}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(2(x+5)=\boxed{2x+10}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(6x+9=\boxed{3(2x+3)}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\dfrac34}\)</span> (N03 : fractions)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{3x-12}\)</span> (collège : développer)</li>
+    <li value="3">faux : <span class="arithmatex">\(1+3=\boxed{4}\)</span> (N01 : contre-exemple)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{7}\)</span> (N02 : distance)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{4{,}2\times10^{-3}}\)</span> (puissances de 10)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{3x(2x+3)}\)</span> (facteur commun)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Commencer par reconnaître la forme : fraction, puissance, équation ou facteur commun.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Les parenthèses changent le calcul d'une puissance.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : on divise par <span class="arithmatex">\(12\)</span>. Q4 : <span class="arithmatex">\(|2-(-5)|\)</span>. Q5 : un seul chiffre non nul avant la virgule. Q6 : facteur commun <span class="arithmatex">\(3x\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 : <span class="arithmatex">\(3\times(-4)=-12\)</span>. Q4 : <span class="arithmatex">\(2-(-5)=7\)</span>. Q5 : exposant négatif.</div>
 
 ## Série B — Calcul littéral : développer et réduire
 

@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (vecteurs du plan), sans ca
 [📖 Revoir la notion](../notions/N07-vecteurs-du-plan.md){ .md-button }
 </div>
 
-## Série A — Réactivation : coordonnées et calculs
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Les coordonnées sont données dans un repère orthonormé.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Calculer les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>, avec <span class="arithmatex">\(A(1\,;\,2)\)</span> et <span class="arithmatex">\(B(4\,;\,-1)\)</span>.</li>
-<li value="2">Avec <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}3\\-2\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-1\\5\end{smallmatrix}\right)\)</span>, calculer <span class="arithmatex">\(\vec u+\vec v\)</span>.</li>
-<li value="3">Avec <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}4\\-1\end{smallmatrix}\right)\)</span>, calculer <span class="arithmatex">\(2\vec u\)</span>.</li>
-<li value="4">Déterminer le milieu de <span class="arithmatex">\(A(-2\,;\,5)\)</span> et <span class="arithmatex">\(B(4\,;\,1)\)</span>.</li>
-<li value="5">Calculer la norme du vecteur <span class="arithmatex">\(\left(\begin{smallmatrix}3\\4\end{smallmatrix}\right)\)</span>.</li>
-<li value="6">Calculer les coordonnées de <span class="arithmatex">\(\overrightarrow{CD}\)</span>, avec <span class="arithmatex">\(C(1\,;\,0)\)</span> et <span class="arithmatex">\(D(-2\,;\,5)\)</span>.</li>
+<li value="1">Calculer la distance entre les points d'abscisses <span class="arithmatex">\(-4\)</span> et <span class="arithmatex">\(3\)</span> sur un axe.</li>
+<li value="2">Calculer <span class="arithmatex">\((-3)^2-2\times(-4)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(-\dfrac12\)</span> appartient-il à <span class="arithmatex">\(\mathbb Z\)</span> ?</li>
+<li value="4">Résoudre <span class="arithmatex">\(x(x-6)=0\)</span>.</li>
+<li value="5">Baisser <span class="arithmatex">\(120\)</span> de <span class="arithmatex">\(25\,\%\)</span>.</li>
+<li value="6">Simplifier <span class="arithmatex">\(\sqrt{18}\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier la forme avant de calculer.</li><li>Écrire seulement les étapes utiles.</li><li>Contrôler le signe et les unités.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li><span class="arithmatex">\(\overrightarrow{AB}=B-A\)</span>, dans cet ordre.</li><li>La norme utilise une racine carrée.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\overrightarrow{AB}\left(\begin{smallmatrix}4-1\\-1-2\end{smallmatrix}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{\left(\begin{smallmatrix}3\\-3\end{smallmatrix}\right)}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\vec u+\vec v=\)</span><wbr><span class="arithmatex">\(\boxed{\left(\begin{smallmatrix}2\\3\end{smallmatrix}\right)}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(2\vec u=\)</span><wbr><span class="arithmatex">\(\boxed{\left(\begin{smallmatrix}8\\-2\end{smallmatrix}\right)}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\left(\dfrac{-2+4}{2}\,;\,\dfrac{5+1}{2}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{(1\,;\,3)}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\sqrt{3^2+4^2}=\)</span><wbr><span class="arithmatex">\(\sqrt{25}=\)</span><wbr><span class="arithmatex">\(\boxed{5}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\overrightarrow{CD}\left(\begin{smallmatrix}-2-1\\5-0\end{smallmatrix}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{\left(\begin{smallmatrix}-3\\5\end{smallmatrix}\right)}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{7}\)</span> (abscisses (collège))</li>
+    <li value="2"><span class="arithmatex">\(\boxed{17}\)</span> (N04 : calcul numérique)</li>
+    <li value="3"><strong class="auto-resultat">non</strong> (N01 : ensembles de nombres)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{0}\)</span> et <span class="arithmatex">\(\boxed{6}\)</span> (N05 : produit nul)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{90}\)</span> (baisse en pourcentage)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{3\sqrt2}\)</span> (racines carrées)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour un vecteur <span class="arithmatex">\(\overrightarrow{AB}\)</span>, on soustrait les coordonnées du point de départ à celles du point d'arrivée.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Attention : <span class="arithmatex">\(\overrightarrow{AB}\)</span> et <span class="arithmatex">\(\overrightarrow{BA}\)</span> sont opposés.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(3-(-4)\)</span>. Q2 : <span class="arithmatex">\((-3)^2=9\)</span> et <span class="arithmatex">\(-2\times(-4)=+8\)</span>. Q6 : <span class="arithmatex">\(18=9\times2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 : <span class="arithmatex">\((-3)^2=+9\)</span>. Q4 : ne pas oublier la solution <span class="arithmatex">\(x=0\)</span>.</div>
 
 ## Série B — Vecteurs : Chasles et translations
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Seconde (vecteurs du plan), sans ca
 <li value="2">Le milieu de <span class="arithmatex">\(A(0\,;\,6)\)</span> et <span class="arithmatex">\(B(4\,;\,2)\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((4\,;\,8)\)</span></li><li><span class="arithmatex">\((2\,;\,4)\)</span></li><li><span class="arithmatex">\((2\,;\,2)\)</span></li><li><span class="arithmatex">\((1\,;\,3)\)</span></li></ol></li>
 <li value="3">Si <span class="arithmatex">\(\det(\vec u,\vec v)=0\)</span>, alors :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\vec u=\vec v\)</span></li><li><span class="arithmatex">\(\vec u\perp\vec v\)</span></li><li><span class="arithmatex">\(\vec u,\vec v\)</span> colinéaires</li><li><span class="arithmatex">\(\vec u+\vec v=\vec 0\)</span></li></ol></li>
 <li value="4"><span class="arithmatex">\(\overrightarrow{AB}+\overrightarrow{CA}\)</span> est égal à :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\overrightarrow{AC}\)</span></li><li><span class="arithmatex">\(\overrightarrow{CB}\)</span></li><li><span class="arithmatex">\(\overrightarrow{BA}\)</span></li><li><span class="arithmatex">\(\overrightarrow{BC}\)</span></li></ol></li>
-<li value="5">Si <span class="arithmatex">\(A(1\,;\,2)\)</span> et <span class="arithmatex">\(\overrightarrow{AB}\left(\begin{smallmatrix}-3\\5\end{smallmatrix}\right)\)</span>, alors <span class="arithmatex">\(B\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((-2\,;\,7)\)</span></li><li><span class="arithmatex">\((4\,;\,-3)\)</span></li><li><span class="arithmatex">\((-3\,;\,5)\)</span></li><li><span class="arithmatex">\((2\,;\,1)\)</span></li></ol></li>
-<li value="6">La norme de <span class="arithmatex">\(\left(\begin{smallmatrix}-5\\12\end{smallmatrix}\right)\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(13\)</span></li><li><span class="arithmatex">\(17\)</span></li><li><span class="arithmatex">\(\sqrt{119}\)</span></li></ol></li>
+<li value="5"><span class="arithmatex">\(\frac{45}{60}\)</span> irréductible :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\frac34\)</span></li><li><span class="arithmatex">\(\frac9{12}\)</span></li><li><span class="arithmatex">\(\frac{15}{20}\)</span></li><li><span class="arithmatex">\(\frac45\)</span></li></ol></li>
+<li value="6">Si <span class="arithmatex">\(2&lt;x&lt;5\)</span>, alors :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(5&lt;3x&lt;8\)</span></li><li><span class="arithmatex">\(6&lt;3x&lt;15\)</span></li><li><span class="arithmatex">\(2&lt;3x&lt;5\)</span></li><li><span class="arithmatex">\(6&lt;3x&lt;8\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Seconde (vecteurs du plan), sans ca
     <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\((2\,;\,4)\)</span></li>
     <li value="3"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\vec u,\vec v\)</span> colinéaires</li>
     <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\overrightarrow{CB}\)</span></li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\((-2\,;\,7)\)</span></li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(25+144=169\)</span>.</li>
+    <li value="5"><strong class="auto-resultat">Réponse A</strong> : (retour N03)</li>
+    <li value="6"><strong class="auto-resultat">Réponse B</strong> : (retour N02)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> En QCM, commencer par vérifier le sens et l'ordre des points avant de calculer.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse qui a le bon calcul mais le sens opposé est fausse.</div>

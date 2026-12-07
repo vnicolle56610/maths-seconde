@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (synthèse nombres et calcu
 [📖 Revoir la notion](../notions/N06-synthese-nombres-calculs.md){ .md-button }
 </div>
 
-## Série A — Synthèse : nombres et calculs
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Réduire les fractions si possible.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(0{,}25\times 400\)</span></li>
-<li value="2"><span class="arithmatex">\(\dfrac{7}{12}+\dfrac{1}{6}\)</span></li>
-<li value="3"><span class="arithmatex">\(5^2-4^2\)</span></li>
-<li value="4">Donner l'écriture décimale de <span class="arithmatex">\(\dfrac{3}{4}\)</span>.</li>
-<li value="5">Résoudre : <span class="arithmatex">\(4x+1=13\)</span>.</li>
-<li value="6">Donner un ordre de grandeur de <span class="arithmatex">\(198\times 51\)</span>.</li>
+<li value="1"><span class="arithmatex">\(\sqrt{16}\)</span> appartient-il à <span class="arithmatex">\(\mathbb N\)</span> ?</li>
+<li value="2">Résoudre <span class="arithmatex">\(|x-2|=3\)</span>.</li>
+<li value="3">Rendre irréductible <span class="arithmatex">\(\dfrac{54}{72}\)</span>.</li>
+<li value="4">Développer et réduire <span class="arithmatex">\(2x-(3x-5)\)</span>.</li>
+<li value="5">Résoudre <span class="arithmatex">\((x-4)(2x+1)=0\)</span>.</li>
+<li value="6">Augmenter <span class="arithmatex">\(80\)</span> de <span class="arithmatex">\(25\,\%\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Penser aux fractions usuelles.</li><li>Chercher les raccourcis : différence de carrés, ordre de grandeur.</li><li>Les résultats exacts sont préférés.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas confondre valeur exacte et approximation.</li><li>Un ordre de grandeur sert à vérifier, pas à remplacer le calcul exact.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(0{,}25\times400=\)</span><wbr><span class="arithmatex">\(\dfrac14\times400=\)</span><wbr><span class="arithmatex">\(\boxed{100}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac{7}{12}+\dfrac{1}{6}=\)</span><wbr><span class="arithmatex">\(\dfrac{7}{12}+\dfrac{2}{12}=\)</span><wbr><span class="arithmatex">\(\boxed{\dfrac34}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(5^2-4^2=25-16=\boxed{9}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\dfrac{3}{4}=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}75}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(4x+1=13 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( 4x=12 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( \boxed{x=3}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(198\times51\approx 200\times50=\)</span><wbr><span class="arithmatex">\(\boxed{10\,000}\)</span>.</li>
+    <li value="1"><strong class="auto-resultat">oui</strong> : <span class="arithmatex">\(\sqrt{16}=4\)</span> (N01 : ensembles de nombres)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{-1}\)</span> et <span class="arithmatex">\(\boxed{5}\)</span> (N02 : distance)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{\dfrac34}\)</span> (N03 : fraction irréductible)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{-x+5}\)</span> (N04 : signe moins)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{4}\)</span> et <span class="arithmatex">\(\boxed{-\dfrac12}\)</span> (N05 : produit nul)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{100}\)</span> (pourcentage)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Réactiver les automatismes de calcul avant d'engager une méthode longue.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un résultat très éloigné de l'ordre de grandeur doit alerter.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(x\)</span> est à la distance <span class="arithmatex">\(3\)</span> de <span class="arithmatex">\(2\)</span>. Q3 : on divise par <span class="arithmatex">\(18\)</span>. Q5 : un produit est nul si un facteur est nul.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q4 : <span class="arithmatex">\(-(3x-5)=-3x+5\)</span>. Q5 : <span class="arithmatex">\(2x+1=0\)</span> donne <span class="arithmatex">\(x=-\frac12\)</span>.</div>
 
 ## Série B — Arithmétique, intervalles et équations
 
@@ -127,12 +126,12 @@ description: "24 questions d'automatismes de Seconde (synthèse nombres et calcu
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\dfrac{18}{24}\)</span> sous forme irréductible<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\dfrac{9}{12}\)</span></li><li><span class="arithmatex">\(\dfrac{3}{4}\)</span></li><li><span class="arithmatex">\(\dfrac{6}{8}\)</span></li><li><span class="arithmatex">\(\dfrac{2}{3}\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\((x-2)^2\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(x^2-4\)</span></li><li><span class="arithmatex">\(x^2-2x+4\)</span></li><li><span class="arithmatex">\(x^2-4x+4\)</span></li><li><span class="arithmatex">\(x^2+4x+4\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(-3x\leqslant12\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(x\leqslant -4\)</span></li><li><span class="arithmatex">\(x\geqslant -4\)</span></li><li><span class="arithmatex">\(x\leqslant4\)</span></li><li><span class="arithmatex">\(x\geqslant4\)</span></li></ol></li>
-<li value="4"><span class="arithmatex">\(x^2-49\)</span> se factorise en<ol class="auto-choix" type="A"><li><span class="arithmatex">\((x-7)^2\)</span></li><li><span class="arithmatex">\((x-49)(x+49)\)</span></li><li><span class="arithmatex">\((x-7)(x+7)\)</span></li><li><span class="arithmatex">\(x(x-49)\)</span></li></ol></li>
-<li value="5"><span class="arithmatex">\(|x-1|\leqslant3\)</span> correspond à<ol class="auto-choix" type="A"><li><span class="arithmatex">\([-2\,;4]\)</span></li><li><span class="arithmatex">\([-3\,;3]\)</span></li><li><span class="arithmatex">\(] -2\,;4 [\)</span></li><li><span class="arithmatex">\([1\,;3]\)</span></li></ol></li>
-<li value="6">La somme de deux multiples de <span class="arithmatex">\(7\)</span> est<ol class="auto-choix" type="A"><li>toujours multiple de <span class="arithmatex">\(7\)</span></li><li>jamais multiple de <span class="arithmatex">\(7\)</span></li><li>parfois seulement</li><li>multiple de <span class="arithmatex">\(14\)</span></li></ol></li>
+<li value="1">Le nombre qui n'est pas rationnel est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}25\)</span></li><li><span class="arithmatex">\(\frac13\)</span></li><li><span class="arithmatex">\(\sqrt2\)</span></li><li><span class="arithmatex">\(-4\)</span></li></ol></li>
+<li value="2">Les solutions de <span class="arithmatex">\(|x-3|=2\)</span> sont<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(-1\)</span> et <span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(1\)</span></li></ol></li>
+<li value="3">La forme irréductible de <span class="arithmatex">\(\frac{42}{63}\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\frac23\)</span></li><li><span class="arithmatex">\(\frac69\)</span></li><li><span class="arithmatex">\(\frac{14}{21}\)</span></li><li><span class="arithmatex">\(\frac{21}{32}\)</span></li></ol></li>
+<li value="4"><span class="arithmatex">\(-2(x-3)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(-2x-6\)</span></li><li><span class="arithmatex">\(-2x+6\)</span></li><li><span class="arithmatex">\(2x-6\)</span></li><li><span class="arithmatex">\(-2x-3\)</span></li></ol></li>
+<li value="5">Les solutions de <span class="arithmatex">\((x+1)(x-5)=0\)</span> sont<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-1\)</span> et <span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(-5\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(-1\)</span></li></ol></li>
+<li value="6"><span class="arithmatex">\(\sqrt{12}=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(2\sqrt3\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(3\sqrt2\)</span></li><li><span class="arithmatex">\(4\sqrt3\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -143,12 +142,12 @@ description: "24 questions d'automatismes de Seconde (synthèse nombres et calcu
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\dfrac{18}{24}=\dfrac34\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : double produit <span class="arithmatex">\(-4x\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : division par <span class="arithmatex">\(-3\)</span>, le sens change.</li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : différence de deux carrés.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : distance à <span class="arithmatex">\(1\)</span> inférieure ou égale à <span class="arithmatex">\(3\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(7a+7b=7(a+b)\)</span>.</li>
+    <li value="1"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\sqrt2\)</span> n'est pas rationnel. (retour N01)</li>
+    <li value="2"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(3-2\)</span> et <span class="arithmatex">\(3+2\)</span>. (retour N02)</li>
+    <li value="3"><strong class="auto-resultat">Réponse A</strong> : on divise par <span class="arithmatex">\(21\)</span>. (retour N03)</li>
+    <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(-2\times(-3)=+6\)</span>. (retour N04)</li>
+    <li value="5"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(x+1=0\)</span> ou <span class="arithmatex">\(x-5=0\)</span>. (retour N05)</li>
+    <li value="6"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\sqrt{4\times3}\)</span>. (retour N04)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Cette série mélange les automatismes de calcul, de logique et d'algèbre.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> En synthèse, le danger est de choisir une recette sans reconnaître la structure.</div>

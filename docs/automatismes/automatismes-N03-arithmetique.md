@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (arithmétique), sans calcu
 [📖 Revoir la notion](../notions/N03-arithmetique.md){ .md-button }
 </div>
 
-## Série A — Réactivation : calcul mental et divisibilité
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement, sans calculatrice.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Calculer <span class="arithmatex">\(6\times7\)</span>.</li>
-<li value="2">Calculer <span class="arithmatex">\(49\div7\)</span>.</li>
-<li value="3">Le nombre <span class="arithmatex">\(123\)</span> est-il pair ou impair ?</li>
-<li value="4">Le nombre <span class="arithmatex">\(425\)</span> est-il divisible par <span class="arithmatex">\(5\)</span> ?</li>
-<li value="5">Simplifier <span class="arithmatex">\(\dfrac{12}{18}\)</span>.</li>
-<li value="6">Dans la division euclidienne de <span class="arithmatex">\(38\)</span> par <span class="arithmatex">\(5\)</span>, donner le quotient et le reste.</li>
+<li value="1">Calculer <span class="arithmatex">\(7\times8\)</span> et <span class="arithmatex">\(9\times6\)</span>.</li>
+<li value="2">Donner un nombre de <span class="arithmatex">\(\mathbb Z\)</span> qui n'est pas dans <span class="arithmatex">\(\mathbb N\)</span>.</li>
+<li value="3">Vrai ou faux : « tout multiple de <span class="arithmatex">\(5\)</span> se termine par <span class="arithmatex">\(5\)</span> » ? Donner un contre-exemple.</li>
+<li value="4">Calculer <span class="arithmatex">\(\dfrac34\times\dfrac89\)</span>.</li>
+<li value="5">Calculer la moyenne de <span class="arithmatex">\(4\)</span> ; <span class="arithmatex">\(7\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(12\)</span>.</li>
+<li value="6"><span class="arithmatex">\(12\)</span> élèves sur <span class="arithmatex">\(48\)</span> : quel pourcentage ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Utiliser les tables.</li><li>Regarder le dernier chiffre pour <span class="arithmatex">\(2\)</span> ; <span class="arithmatex">\(5\)</span> ; <span class="arithmatex">\(10\)</span>.</li><li>Simplifier une fraction par un diviseur commun.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Le reste est toujours strictement inférieur au diviseur.</li><li>Ne pas confondre quotient et résultat décimal.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{42}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\boxed{7}\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Impair</strong> car il se termine par <span class="arithmatex">\(3\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Oui</strong> car il se termine par <span class="arithmatex">\(5\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\dfrac{12}{18}=\)</span><wbr><span class="arithmatex">\(\dfrac{2}{3}\)</span>, donc <span class="arithmatex">\(\boxed{\dfrac23}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(38=5\times7+3\)</span>, donc quotient <span class="arithmatex">\(\boxed{7}\)</span> et reste <span class="arithmatex">\(\boxed{3}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{56}\)</span> et <span class="arithmatex">\(\boxed{54}\)</span> (tables)</li>
+    <li value="2">par exemple <span class="arithmatex">\(\boxed{-3}\)</span> (N01 : ensembles de nombres)</li>
+    <li value="3">faux : <span class="arithmatex">\(\boxed{10}\)</span> (N01 : contre-exemple)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{\dfrac23}\)</span> (collège : fractions)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{8}\)</span> (moyenne (collège))</li>
+    <li value="6"><span class="arithmatex">\(\boxed{25\,\%}\)</span> (proportion en pourcentage)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les critères de divisibilité évitent de faire des divisions inutiles.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Dans une division euclidienne, le reste n'est pas une partie décimale.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q4 : on simplifie avant de multiplier. Q5 : <span class="arithmatex">\(32\div4\)</span>. Q6 : <span class="arithmatex">\(\frac{12}{48}=\frac14\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : un seul contre-exemple suffit à rendre l'affirmation fausse.</div>
 
 ## Série B — Multiples, diviseurs, pair et impair
 

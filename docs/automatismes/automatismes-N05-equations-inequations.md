@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Seconde (équations et inéquations
 [📖 Revoir la notion](../notions/N05-equations-inequations.md){ .md-button }
 </div>
 
-## Série A — Réactivation : calculs et équations
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Les solutions sont données dans <span class="arithmatex">\(\mathbb R\)</span>.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
+<div class="auto-figure"><img src="../figures/N05-equations-inequations-5b3279f7f7.svg" alt="Figure de la série A" width="362"></div>
+
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\dfrac{5}{6}-\dfrac{1}{3}\)</span></li>
-<li value="2"><span class="arithmatex">\((-2)^3\)</span></li>
-<li value="3">Résoudre : <span class="arithmatex">\(x-8=3\)</span>.</li>
-<li value="4">Résoudre : <span class="arithmatex">\(5x=20\)</span>.</li>
-<li value="5">Développer : <span class="arithmatex">\(-2(x-6)\)</span>.</li>
-<li value="6">Calculer <span class="arithmatex">\(3^2-5^2\)</span>.</li>
+<li value="1">Factoriser <span class="arithmatex">\(x^2-9\)</span>.</li>
+<li value="2">Le nombre <span class="arithmatex">\(-2\)</span> appartient-il à <span class="arithmatex">\([-3\,;\,-1[\)</span> ?</li>
+<li value="3">Écrire <span class="arithmatex">\(x\geqslant-2\)</span> sous forme d'intervalle.</li>
+<li value="4">Le nombre <span class="arithmatex">\(91\)</span> est-il un multiple de <span class="arithmatex">\(7\)</span> ?</li>
+<li value="5">Figure 1 : lire les coordonnées de <span class="arithmatex">\(A\)</span> et de <span class="arithmatex">\(B\)</span>.</li>
+<li value="6">Donner la médiane de <span class="arithmatex">\(12\)</span> ; <span class="arithmatex">\(5\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(3\)</span> ; <span class="arithmatex">\(15\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Réduire les fractions.</li><li>Isoler l'inconnue par opérations équivalentes.</li><li>Utiliser les identités si elles apparaissent.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une puissance impaire conserve le signe.</li><li>Pour une équation, chaque transformation doit conserver les solutions.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\dfrac{5}{6}-\dfrac{1}{3}=\)</span><wbr><span class="arithmatex">\(\dfrac{5}{6}-\dfrac{2}{6}=\)</span><wbr><span class="arithmatex">\(\boxed{\dfrac12}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\((-2)^3=\boxed{-8}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(x-8=3 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( \boxed{x=11}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(5x=20 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( \boxed{x=4}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(-2(x-6)=\boxed{-2x+12}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(3^2-5^2=9-25=\boxed{-16}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{(x-3)(x+3)}\)</span> (N04 : différence de carrés)</li>
+    <li value="2"><strong class="auto-resultat">oui</strong> (N02 : intervalle)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{[-2\,;\,+\infty[}\)</span> (N02 : intervalles et inégalités)</li>
+    <li value="4"><strong class="auto-resultat">oui</strong> : <span class="arithmatex">\(7\times13\)</span> (N03 : multiples)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{A(3\,;\,2)}\)</span> et <span class="arithmatex">\(\boxed{B(-2\,;\,3)}\)</span> (lecture de coordonnées)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{9}\)</span> (médiane)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Isoler <span class="arithmatex">\(x\)</span> revient à annuler les opérations qui l'entourent.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas changer une équation en une expression sans signe égal.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(a^2-b^2=(a-b)(a+b)\)</span>. Q2 : <span class="arithmatex">\(-2\)</span> est strictement entre <span class="arithmatex">\(-3\)</span> et <span class="arithmatex">\(-1\)</span>. Q6 : ranger : <span class="arithmatex">\(3\)</span> ; <span class="arithmatex">\(5\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(12\)</span> ; <span class="arithmatex">\(15\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : le crochet est fermé en <span class="arithmatex">\(-2\)</span> (<span class="arithmatex">\(\geqslant\)</span>), ouvert en <span class="arithmatex">\(+\infty\)</span>. Q5 : abscisse d'abord.</div>
 
 ## Série B — Équations et inéquations du premier degré
 
@@ -132,7 +129,7 @@ description: "24 questions d'automatismes de Seconde (équations et inéquations
 <li value="3"><span class="arithmatex">\((x+5)(x-1)=0\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(x=5\)</span> ou <span class="arithmatex">\(x=1\)</span></li><li><span class="arithmatex">\(x=-5\)</span> ou <span class="arithmatex">\(x=1\)</span></li><li><span class="arithmatex">\(x=-5\)</span> seulement</li><li><span class="arithmatex">\(x=1\)</span> seulement</li></ol></li>
 <li value="4">La valeur interdite de <span class="arithmatex">\(\dfrac{1}{2x-6}\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-3\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(6\)</span></li></ol></li>
 <li value="5"><span class="arithmatex">\(2x+1=5x-8\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(x=3\)</span></li><li><span class="arithmatex">\(x=-3\)</span></li><li><span class="arithmatex">\(x=\dfrac{7}{3}\)</span></li><li><span class="arithmatex">\(x=9\)</span></li></ol></li>
-<li value="6"><span class="arithmatex">\(x^2=9\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(x=3\)</span></li><li><span class="arithmatex">\(x=-3\)</span></li><li><span class="arithmatex">\(x=3\)</span> ou <span class="arithmatex">\(x=-3\)</span></li><li>aucune solution</li></ol></li>
+<li value="6">Pour réfuter « tout multiple de <span class="arithmatex">\(3\)</span> est multiple de <span class="arithmatex">\(6\)</span> », on donne<ol class="auto-choix" type="A"><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(12\)</span></li><li><span class="arithmatex">\(18\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -148,7 +145,7 @@ description: "24 questions d'automatismes de Seconde (équations et inéquations
     <li value="3"><strong class="auto-resultat">Réponse B</strong> : les facteurs donnent <span class="arithmatex">\(x=-5\)</span> ou <span class="arithmatex">\(x=1\)</span>.</li>
     <li value="4"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(2x-6=0\)</span>, donc <span class="arithmatex">\(x=3\)</span>.</li>
     <li value="5"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(9=3x\)</span>, donc <span class="arithmatex">\(x=3\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : deux nombres ont pour carré <span class="arithmatex">\(9\)</span>.</li>
+    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(9\)</span> est multiple de <span class="arithmatex">\(3\)</span>, pas de <span class="arithmatex">\(6\)</span>. (retour N01)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Tester la réponse proposée dans l'équation permet souvent de contrôler.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Un QCM rapide n'autorise pas à ignorer les contraintes.</div>

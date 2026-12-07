@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Les solutions sont données dans <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N05-equations-inequations-5b3279f7f7.svg\" alt=\"Figure de la série A\" width=\"362\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N05-A1",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(\\dfrac{5}{6}-\\dfrac{1}{3}\\)<\/span>",
+   "enonce": "Factoriser <span class=\"arithmatex\">\\(x^2-9\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{5}{6}-\\dfrac{1}{3}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{5}{6}-\\dfrac{2}{6}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{\\dfrac12}\\)<\/span>.",
-   "methode": "Isoler <span class=\"arithmatex\">\\(x\\)<\/span> revient à annuler les opérations qui l'entourent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(x-3)(x+3)}\\)<\/span> (N04 : différence de carrés)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-b^2=(a-b)(a+b)\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(-2\\)<\/span> est strictement entre <span class=\"arithmatex\">\\(-3\\)<\/span> et <span class=\"arithmatex\">\\(-1\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(15\\)<\/span>."
   },
   {
    "id": "N05-A2",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\((-2)^3\\)<\/span>",
+   "enonce": "Le nombre <span class=\"arithmatex\">\\(-2\\)<\/span> appartient-il à <span class=\"arithmatex\">\\([-3\\,;\\,-1[\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((-2)^3=\\boxed{-8}\\)<\/span>.",
-   "methode": "Isoler <span class=\"arithmatex\">\\(x\\)<\/span> revient à annuler les opérations qui l'entourent."
+   "corrige": "<strong class=\"auto-resultat\">oui<\/strong> (N02 : intervalle)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-b^2=(a-b)(a+b)\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(-2\\)<\/span> est strictement entre <span class=\"arithmatex\">\\(-3\\)<\/span> et <span class=\"arithmatex\">\\(-1\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(15\\)<\/span>."
   },
   {
    "id": "N05-A3",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre : <span class=\"arithmatex\">\\(x-8=3\\)<\/span>.",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(x\\geqslant-2\\)<\/span> sous forme d'intervalle.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(x-8=3 \\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( \\boxed{x=11}\\)<\/span>.",
-   "methode": "Isoler <span class=\"arithmatex\">\\(x\\)<\/span> revient à annuler les opérations qui l'entourent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[-2\\,;\\,+\\infty[}\\)<\/span> (N02 : intervalles et inégalités)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-b^2=(a-b)(a+b)\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(-2\\)<\/span> est strictement entre <span class=\"arithmatex\">\\(-3\\)<\/span> et <span class=\"arithmatex\">\\(-1\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(15\\)<\/span>."
   },
   {
    "id": "N05-A4",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre : <span class=\"arithmatex\">\\(5x=20\\)<\/span>.",
+   "enonce": "Le nombre <span class=\"arithmatex\">\\(91\\)<\/span> est-il un multiple de <span class=\"arithmatex\">\\(7\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(5x=20 \\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( \\boxed{x=4}\\)<\/span>.",
-   "methode": "Isoler <span class=\"arithmatex\">\\(x\\)<\/span> revient à annuler les opérations qui l'entourent."
+   "corrige": "<strong class=\"auto-resultat\">oui<\/strong> : <span class=\"arithmatex\">\\(7\\times13\\)<\/span> (N03 : multiples)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-b^2=(a-b)(a+b)\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(-2\\)<\/span> est strictement entre <span class=\"arithmatex\">\\(-3\\)<\/span> et <span class=\"arithmatex\">\\(-1\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(15\\)<\/span>."
   },
   {
    "id": "N05-A5",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer : <span class=\"arithmatex\">\\(-2(x-6)\\)<\/span>.",
+   "enonce": "Figure 1 : lire les coordonnées de <span class=\"arithmatex\">\\(A\\)<\/span> et de <span class=\"arithmatex\">\\(B\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(-2(x-6)=\\boxed{-2x+12}\\)<\/span>.",
-   "methode": "Isoler <span class=\"arithmatex\">\\(x\\)<\/span> revient à annuler les opérations qui l'entourent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{A(3\\,;\\,2)}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{B(-2\\,;\\,3)}\\)<\/span> (lecture de coordonnées)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-b^2=(a-b)(a+b)\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(-2\\)<\/span> est strictement entre <span class=\"arithmatex\">\\(-3\\)<\/span> et <span class=\"arithmatex\">\\(-1\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(15\\)<\/span>."
   },
   {
    "id": "N05-A6",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(3^2-5^2\\)<\/span>.",
+   "enonce": "Donner la médiane de <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(15\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3^2-5^2=9-25=\\boxed{-16}\\)<\/span>.",
-   "methode": "Isoler <span class=\"arithmatex\">\\(x\\)<\/span> revient à annuler les opérations qui l'entourent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{9}\\)<\/span> (médiane)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-b^2=(a-b)(a+b)\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(-2\\)<\/span> est strictement entre <span class=\"arithmatex\">\\(-3\\)<\/span> et <span class=\"arithmatex\">\\(-1\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(15\\)<\/span>."
   },
   {
    "id": "N05-B1",
@@ -358,16 +358,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "QCM — équations et inéquations",
    "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(x^2=9\\)<\/span>",
+   "enonce": "Pour réfuter « tout multiple de <span class=\"arithmatex\">\\(3\\)<\/span> est multiple de <span class=\"arithmatex\">\\(6\\)<\/span> », on donne",
    "contexte": [],
    "choix": [
-    "<span class=\"arithmatex\">\\(x=3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x=-3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x=3\\)<\/span> ou <span class=\"arithmatex\">\\(x=-3\\)<\/span>",
-    "aucune solution"
+    "<span class=\"arithmatex\">\\(6\\)<\/span>",
+    "<span class=\"arithmatex\">\\(9\\)<\/span>",
+    "<span class=\"arithmatex\">\\(12\\)<\/span>",
+    "<span class=\"arithmatex\">\\(18\\)<\/span>"
    ],
-   "bonne": 2,
-   "corrige": "deux nombres ont pour carré <span class=\"arithmatex\">\\(9\\)<\/span>.",
+   "bonne": 1,
+   "corrige": "<span class=\"arithmatex\">\\(9\\)<\/span> est multiple de <span class=\"arithmatex\">\\(3\\)<\/span>, pas de <span class=\"arithmatex\">\\(6\\)<\/span>. (retour N01)",
    "methode": "Tester la réponse proposée dans l'équation permet souvent de contrôler."
   }
  ]

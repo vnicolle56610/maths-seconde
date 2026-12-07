@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — nombres et comparaison",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Garder les valeurs exactes lorsque c'est possible.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte. Tableau de valeurs de <span class=\"arithmatex\">\\(f\\)<\/span> 4pt",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><span class=\"arithmatex\">\\(x\\)<\/span><\/th><th><span class=\"arithmatex\">\\(-1\\)<\/span><\/th><th><span class=\"arithmatex\">\\(0\\)<\/span><\/th><th><span class=\"arithmatex\">\\(2\\)<\/span><\/th><th><span class=\"arithmatex\">\\(3\\)<\/span><\/th><\/tr><tr><th><span class=\"arithmatex\">\\(f(x)\\)<\/span><\/th><td><span class=\"arithmatex\">\\(1\\)<\/span><\/td><td><span class=\"arithmatex\">\\(-1\\)<\/span><\/td><td><span class=\"arithmatex\">\\(3\\)<\/span><\/td><td><span class=\"arithmatex\">\\(5\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N02-A1",
    "serie": "A",
-   "theme": "Réactivation — nombres et comparaison",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Comparer <span class=\"arithmatex\">\\(-3\\)<\/span> et <span class=\"arithmatex\">\\(-1\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(-4\\)<\/span> appartient-il à <span class=\"arithmatex\">\\(\\mathbb N\\)<\/span> ? à <span class=\"arithmatex\">\\(\\mathbb Z\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-3&lt;-1}\\)<\/span>.",
-   "methode": "Comparer, arrondir et mesurer des distances sont trois gestes de base sur la droite numérique."
+   "corrige": "<strong class=\"auto-resultat\">non<\/strong> ; <strong class=\"auto-resultat\">oui<\/strong> (N01 : ensembles de nombres)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{2+8}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3+7+2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(3-x-2\\)<\/span>. Q6 : l'image est lue sur la ligne de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N02-A2",
    "serie": "A",
-   "theme": "Réactivation — nombres et comparaison",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Écrire <span class=\"arithmatex\">\\(0{,}7\\)<\/span> sous forme de fraction décimale.",
+   "enonce": "Quel nombre est au milieu de <span class=\"arithmatex\">\\(2\\)<\/span> et <span class=\"arithmatex\">\\(8\\)<\/span> sur une droite graduée ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}7=\\dfrac{7}{10}}\\)<\/span>.",
-   "methode": "Comparer, arrondir et mesurer des distances sont trois gestes de base sur la droite numérique."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (droite graduée)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{2+8}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3+7+2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(3-x-2\\)<\/span>. Q6 : l'image est lue sur la ligne de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N02-A3",
    "serie": "A",
-   "theme": "Réactivation — nombres et comparaison",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Comparer <span class=\"arithmatex\">\\(\\dfrac23\\)<\/span> et <span class=\"arithmatex\">\\(\\dfrac35\\)<\/span>.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(-3+7-(-2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac23=\\dfrac{10}{15}\\)<\/span> et <span class=\"arithmatex\">\\(\\dfrac35=\\dfrac{9}{15}\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{\\dfrac23&gt;\\dfrac35}\\)<\/span>.",
-   "methode": "Comparer, arrondir et mesurer des distances sont trois gestes de base sur la droite numérique."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{6}\\)<\/span> (signes)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{2+8}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3+7+2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(3-x-2\\)<\/span>. Q6 : l'image est lue sur la ligne de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N02-A4",
    "serie": "A",
-   "theme": "Réactivation — nombres et comparaison",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Arrondir <span class=\"arithmatex\">\\(3{,}478\\)<\/span> au centième.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(3\\times(-4)+5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3{,}48}\\)<\/span>.",
-   "methode": "Comparer, arrondir et mesurer des distances sont trois gestes de base sur la droite numérique."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-7}\\)<\/span> (règle des signes)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{2+8}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3+7+2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(3-x-2\\)<\/span>. Q6 : l'image est lue sur la ligne de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N02-A5",
    "serie": "A",
-   "theme": "Réactivation — nombres et comparaison",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(|-6|\\)<\/span>.",
+   "enonce": "Développer et réduire <span class=\"arithmatex\">\\(3-(x+2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{|-6|=6}\\)<\/span>.",
-   "methode": "Comparer, arrondir et mesurer des distances sont trois gestes de base sur la droite numérique."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1-x}\\)<\/span> (signe moins devant une parenthèse)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{2+8}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3+7+2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(3-x-2\\)<\/span>. Q6 : l'image est lue sur la ligne de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N02-A6",
    "serie": "A",
-   "theme": "Réactivation — nombres et comparaison",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(|4-9|\\)<\/span>.",
+   "enonce": "Tableau : donner l'image de <span class=\"arithmatex\">\\(2\\)<\/span> et l'antécédent de <span class=\"arithmatex\">\\(-1\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{|4-9|=|-5|=5}\\)<\/span>.",
-   "methode": "Comparer, arrondir et mesurer des distances sont trois gestes de base sur la droite numérique."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(2)=3}\\)<\/span> ; antécédent : <span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span> (lecture d'un tableau)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{2+8}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3+7+2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(3-x-2\\)<\/span>. Q6 : l'image est lue sur la ligne de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N02-B1",

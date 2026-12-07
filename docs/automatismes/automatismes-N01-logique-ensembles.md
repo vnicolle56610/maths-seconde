@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (logique, ensembles et rais
 [📖 Revoir la notion](../notions/N01-logique-ensembles.md){ .md-button }
 </div>
 
-## Série A — Réactivation : calculs et lectures rapides
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Écrire seulement les étapes utiles.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(7-3\times2\)</span></li>
-<li value="2"><span class="arithmatex">\((4+6)\div 2\)</span></li>
-<li value="3"><span class="arithmatex">\(\dfrac{1}{3}+\dfrac{1}{6}\)</span></li>
-<li value="4">Résoudre : <span class="arithmatex">\(x+5=12\)</span></li>
-<li value="5">Calculer <span class="arithmatex">\(25\,\%\)</span> de <span class="arithmatex">\(80\)</span>.</li>
-<li value="6">Dans le repère, le point <span class="arithmatex">\(A(-2;3)\)</span> est-il au-dessus de l'axe des abscisses ?</li>
+<li value="1">Écrire <span class="arithmatex">\(0{,}75\)</span> sous la forme d'une fraction irréductible.</li>
+<li value="2">Calculer <span class="arithmatex">\(25\times12\)</span>.</li>
+<li value="3">Comparer <span class="arithmatex">\(\dfrac58\)</span> et <span class="arithmatex">\(\dfrac35\)</span>.</li>
+<li value="4">Calculer <span class="arithmatex">\(18-(-7)\)</span>.</li>
+<li value="5">Calculer <span class="arithmatex">\(30\,\%\)</span> de <span class="arithmatex">\(250\)</span>.</li>
+<li value="6">Calculer <span class="arithmatex">\(\dfrac12+\dfrac35\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Respecter les priorités.</li><li>Pour une fraction, chercher un dénominateur commun.</li><li>Lire d'abord le signe d'une coordonnée.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas confondre abscisse et ordonnée.</li><li>Une réponse rapide doit rester contrôlée.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(7-6=\boxed{1}\)</span></li>
-    <li value="2"><span class="arithmatex">\(10\div2=\boxed{5}\)</span></li>
-    <li value="3"><span class="arithmatex">\(\dfrac{2}{6}+\dfrac{1}{6}=\)</span><wbr><span class="arithmatex">\(\boxed{\dfrac{1}{2}}\)</span></li>
-    <li value="4"><span class="arithmatex">\(x=12-5\)</span>, donc <span class="arithmatex">\(\boxed{x=7}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(25\,\%=\dfrac14\)</span>, donc <span class="arithmatex">\(\dfrac14\times80=\)</span><wbr><span class="arithmatex">\(\boxed{20}\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Oui</strong> : son ordonnée vaut <span class="arithmatex">\(3&gt;0\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\dfrac34}\)</span> (collège : nombres)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{300}\)</span> (calcul mental)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{\dfrac58&gt;\dfrac35}\)</span> (collège : fractions)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{25}\)</span> (collège : signes)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{75}\)</span> (pourcentage d'une quantité)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\dfrac{11}{10}}\)</span> (calcul fractionnaire)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Identifier le type de tâche avant de calculer : priorité, fraction, équation ou lecture de coordonnées.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le signe d'une coordonnée donne déjà beaucoup d'information.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(25\times4=100\)</span>, donc <span class="arithmatex">\(25\times12=300\)</span>. Q3 : dénominateur commun <span class="arithmatex">\(40\)</span>. Q5 : <span class="arithmatex">\(10\,\%=25\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q4 : soustraire un nombre négatif revient à ajouter. Q6 : dénominateur commun <span class="arithmatex">\(10\)</span>.</div>
 
 ## Série B — Ensembles : appartenance et inclusion
 

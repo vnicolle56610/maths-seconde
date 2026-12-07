@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — calculs utiles",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Garder les résultats exacts.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N04-A1",
    "serie": "A",
-   "theme": "Réactivation — calculs utiles",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(\\dfrac{3}{4}+\\dfrac{5}{8}\\)<\/span>",
+   "enonce": "Simplifier <span class=\"arithmatex\">\\(\\dfrac{36}{48}\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{3}{4}+\\dfrac{5}{8}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{6}{8}+\\dfrac{5}{8}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{\\dfrac{11}{8}}\\)<\/span>.",
-   "methode": "Commencer par reconnaître la forme : fraction, puissance, équation ou facteur commun."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac34}\\)<\/span> (N03 : fractions)",
+   "methode": "Q1 : on divise par <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(|2-(-5)|\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule. Q6 : facteur commun <span class=\"arithmatex\">\\(3x\\)<\/span>."
   },
   {
    "id": "N04-A2",
    "serie": "A",
-   "theme": "Réactivation — calculs utiles",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(2^3+3^2\\)<\/span>",
+   "enonce": "Développer <span class=\"arithmatex\">\\(3(x-4)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2^3+3^2=8+9=\\boxed{17}\\)<\/span>.",
-   "methode": "Commencer par reconnaître la forme : fraction, puissance, équation ou facteur commun."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3x-12}\\)<\/span> (collège : développer)",
+   "methode": "Q1 : on divise par <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(|2-(-5)|\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule. Q6 : facteur commun <span class=\"arithmatex\">\\(3x\\)<\/span>."
   },
   {
    "id": "N04-A3",
    "serie": "A",
-   "theme": "Réactivation — calculs utiles",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\((-5)^2\\)<\/span> puis <span class=\"arithmatex\">\\(-5^2\\)<\/span>.",
+   "enonce": "Vrai ou faux : « la somme de deux nombres impairs est impaire » ? Donner un contre-exemple.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((-5)^2=\\boxed{25}\\)<\/span> et <span class=\"arithmatex\">\\(-5^2=\\boxed{-25}\\)<\/span>.",
-   "methode": "Commencer par reconnaître la forme : fraction, puissance, équation ou facteur commun."
+   "corrige": "faux : <span class=\"arithmatex\">\\(1+3=\\boxed{4}\\)<\/span> (N01 : contre-exemple)",
+   "methode": "Q1 : on divise par <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(|2-(-5)|\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule. Q6 : facteur commun <span class=\"arithmatex\">\\(3x\\)<\/span>."
   },
   {
    "id": "N04-A4",
    "serie": "A",
-   "theme": "Réactivation — calculs utiles",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre : <span class=\"arithmatex\">\\(3x-6=0\\)<\/span>.",
+   "enonce": "Donner la distance entre <span class=\"arithmatex\">\\(2\\)<\/span> et <span class=\"arithmatex\">\\(-5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3x-6=0 \\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( 3x=6 \\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( \\boxed{x=2}\\)<\/span>.",
-   "methode": "Commencer par reconnaître la forme : fraction, puissance, équation ou facteur commun."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span> (N02 : distance)",
+   "methode": "Q1 : on divise par <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(|2-(-5)|\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule. Q6 : facteur commun <span class=\"arithmatex\">\\(3x\\)<\/span>."
   },
   {
    "id": "N04-A5",
    "serie": "A",
-   "theme": "Réactivation — calculs utiles",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer : <span class=\"arithmatex\">\\(2(x+5)\\)<\/span>.",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(0{,}0042\\)<\/span> en notation scientifique.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2(x+5)=\\boxed{2x+10}\\)<\/span>.",
-   "methode": "Commencer par reconnaître la forme : fraction, puissance, équation ou facteur commun."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4{,}2\\times10^{-3}}\\)<\/span> (puissances de 10)",
+   "methode": "Q1 : on divise par <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(|2-(-5)|\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule. Q6 : facteur commun <span class=\"arithmatex\">\\(3x\\)<\/span>."
   },
   {
    "id": "N04-A6",
    "serie": "A",
-   "theme": "Réactivation — calculs utiles",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Factoriser : <span class=\"arithmatex\">\\(6x+9\\)<\/span>.",
+   "enonce": "Factoriser <span class=\"arithmatex\">\\(6x^2+9x\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(6x+9=\\boxed{3(2x+3)}\\)<\/span>.",
-   "methode": "Commencer par reconnaître la forme : fraction, puissance, équation ou facteur commun."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3x(2x+3)}\\)<\/span> (facteur commun)",
+   "methode": "Q1 : on divise par <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(|2-(-5)|\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule. Q6 : facteur commun <span class=\"arithmatex\">\\(3x\\)<\/span>."
   },
   {
    "id": "N04-B1",

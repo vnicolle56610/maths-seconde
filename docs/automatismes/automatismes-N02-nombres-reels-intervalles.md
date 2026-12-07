@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Seconde (nombres réels, intervalle
 [📖 Revoir la notion](../notions/N02-nombres-reels-intervalles.md){ .md-button }
 </div>
 
-## Série A — Réactivation : nombres et comparaison
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Garder les valeurs exactes lorsque c'est possible.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte. Tableau de valeurs de <span class="arithmatex">\(f\)</span> 4pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th><span class="arithmatex">\(x\)</span></th><th><span class="arithmatex">\(-1\)</span></th><th><span class="arithmatex">\(0\)</span></th><th><span class="arithmatex">\(2\)</span></th><th><span class="arithmatex">\(3\)</span></th></tr><tr><th><span class="arithmatex">\(f(x)\)</span></th><td><span class="arithmatex">\(1\)</span></td><td><span class="arithmatex">\(-1\)</span></td><td><span class="arithmatex">\(3\)</span></td><td><span class="arithmatex">\(5\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">Comparer <span class="arithmatex">\(-3\)</span> et <span class="arithmatex">\(-1\)</span>.</li>
-<li value="2">Écrire <span class="arithmatex">\(0{,}7\)</span> sous forme de fraction décimale.</li>
-<li value="3">Comparer <span class="arithmatex">\(\dfrac23\)</span> et <span class="arithmatex">\(\dfrac35\)</span>.</li>
-<li value="4">Arrondir <span class="arithmatex">\(3{,}478\)</span> au centième.</li>
-<li value="5">Calculer <span class="arithmatex">\(|-6|\)</span>.</li>
-<li value="6">Calculer <span class="arithmatex">\(|4-9|\)</span>.</li>
+<li value="1"><span class="arithmatex">\(-4\)</span> appartient-il à <span class="arithmatex">\(\mathbb N\)</span> ? à <span class="arithmatex">\(\mathbb Z\)</span> ?</li>
+<li value="2">Quel nombre est au milieu de <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(8\)</span> sur une droite graduée ?</li>
+<li value="3">Calculer <span class="arithmatex">\(-3+7-(-2)\)</span>.</li>
+<li value="4">Calculer <span class="arithmatex">\(3\times(-4)+5\)</span>.</li>
+<li value="5">Développer et réduire <span class="arithmatex">\(3-(x+2)\)</span>.</li>
+<li value="6">Tableau : donner l'image de <span class="arithmatex">\(2\)</span> et l'antécédent de <span class="arithmatex">\(-1\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Sur les négatifs, le plus proche de <span class="arithmatex">\(0\)</span> est le plus grand.</li><li>Pour comparer des fractions, utiliser un même dénominateur.</li><li>La valeur absolue est une distance.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une distance est toujours positive.</li><li>Arrondir au centième signifie garder deux décimales.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{-3&lt;-1}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\boxed{0{,}7=\dfrac{7}{10}}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\dfrac23=\dfrac{10}{15}\)</span> et <span class="arithmatex">\(\dfrac35=\dfrac{9}{15}\)</span>, donc <span class="arithmatex">\(\boxed{\dfrac23&gt;\dfrac35}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\boxed{3{,}48}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{|-6|=6}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{|4-9|=|-5|=5}\)</span>.</li>
+    <li value="1"><strong class="auto-resultat">non</strong> ; <strong class="auto-resultat">oui</strong> (N01 : ensembles de nombres)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{5}\)</span> (droite graduée)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{6}\)</span> (signes)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{-7}\)</span> (règle des signes)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{1-x}\)</span> (signe moins devant une parenthèse)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{f(2)=3}\)</span> ; antécédent : <span class="arithmatex">\(\boxed{0}\)</span> (lecture d'un tableau)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Comparer, arrondir et mesurer des distances sont trois gestes de base sur la droite numérique.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas supprimer la valeur absolue sans regarder le signe du nombre à l'intérieur.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(\frac{2+8}{2}\)</span>. Q3 : <span class="arithmatex">\(-3+7+2\)</span>. Q5 : <span class="arithmatex">\(3-x-2\)</span>. Q6 : l'image est lue sur la ligne de <span class="arithmatex">\(f(x)\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q5 : le signe moins change les deux termes de la parenthèse.</div>
 
 ## Série B — Intervalles : appartenance et écriture
 
