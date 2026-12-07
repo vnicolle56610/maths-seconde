@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Seconde (droites et équations dans
 [📖 Revoir la notion](../notions/N08-droites-equations.md){ .md-button }
 </div>
 
-## Série A — Réactivation : droites et calculs
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Les droites sont données dans un repère.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte. Tableau de valeurs de <span class="arithmatex">\(f\)</span> 4pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th><span class="arithmatex">\(x\)</span></th><th><span class="arithmatex">\(-2\)</span></th><th><span class="arithmatex">\(-1\)</span></th><th><span class="arithmatex">\(0\)</span></th><th><span class="arithmatex">\(1\)</span></th></tr><tr><th><span class="arithmatex">\(f(x)\)</span></th><td><span class="arithmatex">\(5\)</span></td><td><span class="arithmatex">\(2\)</span></td><td><span class="arithmatex">\(1\)</span></td><td><span class="arithmatex">\(2\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">Déterminer le coefficient directeur de la droite passant par <span class="arithmatex">\(A(1\,;\,2)\)</span> et <span class="arithmatex">\(B(3\,;\,6)\)</span>.</li>
-<li value="2">Donner un vecteur directeur de la droite <span class="arithmatex">\(y=3x-5\)</span>.</li>
-<li value="3">Le point <span class="arithmatex">\(M(2\,;\,1)\)</span> appartient-il à <span class="arithmatex">\(2x-y-3=0\)</span> ?</li>
-<li value="4">Résoudre <span class="arithmatex">\(2x+1=7\)</span>.</li>
-<li value="5">Donner un vecteur directeur de <span class="arithmatex">\(x-2y+4=0\)</span>.</li>
-<li value="6">Les droites <span class="arithmatex">\(y=2x+1\)</span> et <span class="arithmatex">\(y=2x-4\)</span> sont-elles parallèles ?</li>
+<li value="1"><span class="arithmatex">\(\vec u(2\,;\,-3)\)</span> et <span class="arithmatex">\(\vec v(-4\,;\,6)\)</span> sont-ils colinéaires ?</li>
+<li value="2">Résoudre <span class="arithmatex">\(3x-5=7-x\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\(|x-2|=3\)</span>.</li>
+<li value="4">Développer <span class="arithmatex">\((2x-3)^2\)</span>.</li>
+<li value="5">Réduire <span class="arithmatex">\(3x-2(x-4)+5\)</span>.</li>
+<li value="6">Tableau : donner <span class="arithmatex">\(f(-1)\)</span> et un antécédent de <span class="arithmatex">\(5\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Identifier la forme avant de calculer.</li><li>Écrire seulement les étapes utiles.</li><li>Contrôler le signe et les unités.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Tester un point : remplacer <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(y\)</span>.</li><li>Deux droites de même pente sont parallèles ou confondues.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(m=\)</span><wbr><span class="arithmatex">\(\dfrac{6-2}{3-1}=\)</span><wbr><span class="arithmatex">\(\boxed{2}\)</span>.</li>
-    <li value="2">Un vecteur directeur est <span class="arithmatex">\(\boxed{(1\,;\,3)}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(2\times2-1-3=0\)</span>, donc <span class="arithmatex">\(\boxed{\text{oui}}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(2x=6\)</span>, donc <span class="arithmatex">\(\boxed{x=3}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\((-b\,;\,a)=\)</span><wbr><span class="arithmatex">\(\boxed{(2\,;\,1)}\)</span>.</li>
-    <li value="6">Même coefficient directeur <span class="arithmatex">\(2\)</span>, donc <span class="arithmatex">\(\boxed{\text{oui}}\)</span>.</li>
+    <li value="1"><strong class="auto-resultat">oui</strong> : <span class="arithmatex">\(\vec v=-2\vec u\)</span> (N07 : colinéarité)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{x=3}\)</span> (N05 : équation du 1er degré)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-1}\)</span> et <span class="arithmatex">\(\boxed{5}\)</span> (N02 : distance)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{4x^2-12x+9}\)</span> (N04 : identité remarquable)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{x+13}\)</span> (calcul littéral)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{f(-1)=2}\)</span> ; antécédent : <span class="arithmatex">\(\boxed{-2}\)</span> (lecture d'un tableau)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour <span class="arithmatex">\(ax+by+c=0\)</span>, un vecteur directeur est <span class="arithmatex">\((-b\,;\,a)\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre coefficient directeur et ordonnée à l'origine.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q3 : <span class="arithmatex">\(x\)</span> est à la distance <span class="arithmatex">\(3\)</span> de <span class="arithmatex">\(2\)</span>. Q4 : <span class="arithmatex">\((a-b)^2=a^2-2ab+b^2\)</span>. Q5 : <span class="arithmatex">\(-2\times(-4)=+8\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q4 : ne pas oublier le double produit <span class="arithmatex">\(-12x\)</span>.</div>
 
 ## Série B — Équations de droites
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Seconde (droites et équations dans
 <li value="2">Un vecteur directeur de <span class="arithmatex">\(4x+2y-7=0\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((4\,;\,2)\)</span></li><li><span class="arithmatex">\((-2\,;\,4)\)</span></li><li><span class="arithmatex">\((2\,;\,4)\)</span></li><li><span class="arithmatex">\((7\,;\,0)\)</span></li></ol></li>
 <li value="3">L’intersection de <span class="arithmatex">\(y=x-1\)</span> et <span class="arithmatex">\(y=3\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((3\,;\,2)\)</span></li><li><span class="arithmatex">\((4\,;\,3)\)</span></li><li><span class="arithmatex">\((2\,;\,3)\)</span></li><li><span class="arithmatex">\((3\,;\,4)\)</span></li></ol></li>
 <li value="4">Les droites <span class="arithmatex">\(y=-2x+1\)</span> et <span class="arithmatex">\(4x+2y-5=0\)</span> sont :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(sécantes\)</span></li><li><span class="arithmatex">\(parallèles\)</span></li><li><span class="arithmatex">\(confondues\)</span></li><li><span class="arithmatex">\(verticales\)</span></li></ol></li>
-<li value="5">L’équation <span class="arithmatex">\(x=2\)</span> représente :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(une droite horizontale\)</span></li><li><span class="arithmatex">\(une droite verticale\)</span></li><li><span class="arithmatex">\(un point\)</span></li><li><span class="arithmatex">\(une parabole\)</span></li></ol></li>
-<li value="6">Deux droites parallèles distinctes donnent un système avec :<ol class="auto-choix" type="A"><li>aucune solution</li><li>une solution</li><li>deux solutions</li><li>une infinité</li></ol></li>
+<li value="5">Lequel de ces nombres est un diviseur de <span class="arithmatex">\(84\)</span> ?<ol class="auto-choix" type="A"><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(12\)</span></li><li><span class="arithmatex">\(15\)</span></li></ol></li>
+<li value="6"><span class="arithmatex">\(3/(x-5)\)</span> n'existe pas pour <span class="arithmatex">\(x=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(-5\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Seconde (droites et équations dans
     <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\((-2\,;\,4)\)</span></li>
     <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\((4\,;\,3)\)</span></li>
     <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(parallèles\)</span></li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(une droite verticale\)</span></li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : aucune solution</li>
+    <li value="5"><strong class="auto-resultat">Réponse C</strong> : (retour N03)</li>
+    <li value="6"><strong class="auto-resultat">Réponse C</strong> : (retour N05)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Le coefficient directeur donne une reconnaissance rapide de la position relative.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une équation cartésienne peut toujours être testée en remplaçant les coordonnées.</div>

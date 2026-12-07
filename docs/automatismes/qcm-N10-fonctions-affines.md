@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Écrire seulement l’étape qui sécurise le calcul.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N10-A1",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Simplifier <span class=\"arithmatex\">\\(3(x-2)+2x\\)<\/span>.",
+   "enonce": "Coefficient directeur de <span class=\"arithmatex\">\\((AB)\\)<\/span>, <span class=\"arithmatex\">\\(A(0\\,;\\,1)\\)<\/span> et <span class=\"arithmatex\">\\(B(2\\,;\\,7)\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3x-6+2x=\\boxed{5x-6}\\)<\/span>.",
-   "methode": "Identifier d’abord la nature de la tâche : réduire, factoriser, résoudre, calculer une image ou lire une pente."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> (N08 : pente)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\((-2)^2-3\\times(-2)=4+6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\((x_B-x_A\\,;\\,y_B-y_A)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N10-A2",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Factoriser <span class=\"arithmatex\">\\(5x+15\\)<\/span>.",
+   "enonce": "Soit <span class=\"arithmatex\">\\(f(x)=x^2-3x\\)<\/span>. Calculer l'image de <span class=\"arithmatex\">\\(-2\\)<\/span> par <span class=\"arithmatex\">\\(f\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(5x+15=5(x+3)\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{5(x+3)}\\)<\/span>.",
-   "methode": "Identifier d’abord la nature de la tâche : réduire, factoriser, résoudre, calculer une image ou lire une pente."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{10}\\)<\/span> (N09 : image)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\((-2)^2-3\\times(-2)=4+6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\((x_B-x_A\\,;\\,y_B-y_A)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N10-A3",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(2x-7=5\\)<\/span>.",
+   "enonce": "Donner les coordonnées de <span class=\"arithmatex\">\\(\\overrightarrow{AB}\\)<\/span>, <span class=\"arithmatex\">\\(A(2\\,;\\,-1)\\)<\/span> et <span class=\"arithmatex\">\\(B(-3\\,;\\,4)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2x=12\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{x=6}\\)<\/span>.",
-   "methode": "Identifier d’abord la nature de la tâche : réduire, factoriser, résoudre, calculer une image ou lire une pente."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(-5\\,;\\,5)}\\)<\/span> (N07 : coordonnées d'un vecteur)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\((-2)^2-3\\times(-2)=4+6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\((x_B-x_A\\,;\\,y_B-y_A)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N10-A4",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=4x-1\\)<\/span>, calculer <span class=\"arithmatex\">\\(f(3)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(\\dfrac{x+1}{2x-6}\\)<\/span> n'est pas définie pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(f(3)=\\)<\/span><wbr><span class=\"arithmatex\">\\(4\\times3-1=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{11}\\)<\/span>.",
-   "methode": "Identifier d’abord la nature de la tâche : réduire, factoriser, résoudre, calculer une image ou lire une pente."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=3}\\)<\/span> (N05 : valeur interdite)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\((-2)^2-3\\times(-2)=4+6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\((x_B-x_A\\,;\\,y_B-y_A)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N10-A5",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(\\dfrac{3}{4}+\\dfrac{1}{8}\\)<\/span>.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(3-2\\times(-4)+(-5)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{3}{4}+\\dfrac{1}{8}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{6}{8}+\\dfrac{1}{8}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{\\dfrac78}\\)<\/span>.",
-   "methode": "Identifier d’abord la nature de la tâche : réduire, factoriser, résoudre, calculer une image ou lire une pente."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{6}\\)<\/span> (priorités et signes)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\((-2)^2-3\\times(-2)=4+6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\((x_B-x_A\\,;\\,y_B-y_A)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N10-A6",
    "serie": "A",
-   "theme": "Réactivation — calculs et équations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Déterminer le coefficient directeur de la droite passant par <span class=\"arithmatex\">\\(A(1;2)\\)<\/span> et <span class=\"arithmatex\">\\(B(4;8)\\)<\/span>.",
+   "enonce": "L'égalité <span class=\"arithmatex\">\\(2(x-3)=3x-5\\)<\/span> est-elle vraie pour <span class=\"arithmatex\">\\(x=-1\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(m=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{8-2}{4-1}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>.",
-   "methode": "Identifier d’abord la nature de la tâche : réduire, factoriser, résoudre, calculer une image ou lire une pente."
+   "corrige": "<strong class=\"auto-resultat\">oui<\/strong> : <span class=\"arithmatex\">\\(-8=-8\\)<\/span> (test d'une égalité)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\((-2)^2-3\\times(-2)=4+6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\((x_B-x_A\\,;\\,y_B-y_A)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N10-B1",
@@ -336,6 +336,40 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    ],
    "bonne": 0,
    "corrige": "<span class=\"arithmatex\">\\(x+3=10\\)<\/span>, donc <span class=\"arithmatex\">\\(x=7\\)<\/span>.",
+   "methode": "Repérer le type de question : image, antécédent, coefficient directeur ou variation."
+  },
+  {
+   "id": "N10-D5",
+   "serie": "D",
+   "theme": "Type épreuve anticipée — QCM",
+   "type": "qcm",
+   "enonce": "<span class=\"arithmatex\">\\(2^3\\times2^4\\)<\/span> est égal à :",
+   "contexte": [],
+   "choix": [
+    "<span class=\"arithmatex\">\\(2^7\\)<\/span>",
+    "<span class=\"arithmatex\">\\(2^{12}\\)<\/span>",
+    "<span class=\"arithmatex\">\\(4^7\\)<\/span>",
+    "<span class=\"arithmatex\">\\(4^{12}\\)<\/span>"
+   ],
+   "bonne": 0,
+   "corrige": "(retour N04)",
+   "methode": "Repérer le type de question : image, antécédent, coefficient directeur ou variation."
+  },
+  {
+   "id": "N10-D6",
+   "serie": "D",
+   "theme": "Type épreuve anticipée — QCM",
+   "type": "qcm",
+   "enonce": "<span class=\"arithmatex\">\\(A(2\\,;\\,5)\\)<\/span> est sur :",
+   "contexte": [],
+   "choix": [
+    "<span class=\"arithmatex\">\\(y=2x+1\\)<\/span>",
+    "<span class=\"arithmatex\">\\(y=x+2\\)<\/span>",
+    "<span class=\"arithmatex\">\\(y=3x-2\\)<\/span>",
+    "<span class=\"arithmatex\">\\(y=-x+9\\)<\/span>"
+   ],
+   "bonne": 0,
+   "corrige": "(retour N08)",
    "methode": "Repérer le type de question : image, antécédent, coefficient directeur ou variation."
   }
  ]

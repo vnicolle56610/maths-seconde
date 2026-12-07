@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (fonctions : images, antéc
 [📖 Revoir la notion](../notions/N09-fonctions-registres.md){ .md-button }
 </div>
 
-## Série A — Réactivation : images et antécédents
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Préciser image ou antécédent.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Pour <span class="arithmatex">\(f(x)=2x-3\)</span>, calculer <span class="arithmatex">\(f(4)\)</span>.</li>
-<li value="2">Pour <span class="arithmatex">\(f(x)=2x-3\)</span>, déterminer l’antécédent de <span class="arithmatex">\(5\)</span>.</li>
-<li value="3">Si <span class="arithmatex">\(g(3)=0\)</span>, quelle est l’image de <span class="arithmatex">\(3\)</span> par <span class="arithmatex">\(g\)</span> ?</li>
-<li value="4">Pour <span class="arithmatex">\(h(x)=x^2+2x\)</span>, calculer <span class="arithmatex">\(h(-1)\)</span>.</li>
-<li value="5">Résoudre <span class="arithmatex">\(x+2=0\)</span>.</li>
-<li value="6">Donner l’ensemble de définition de <span class="arithmatex">\(k(x)=\dfrac{1}{x-4}\)</span>.</li>
+<li value="1">Factoriser <span class="arithmatex">\(6x+9\)</span>.</li>
+<li value="2">Coordonnées du symétrique de <span class="arithmatex">\(A(2\,;\,-3)\)</span> par rapport à l'axe des abscisses ?</li>
+<li value="3">Donner tous les diviseurs de <span class="arithmatex">\(18\)</span>.</li>
+<li value="4">Résoudre <span class="arithmatex">\(-2x+6&gt;0\)</span>.</li>
+<li value="5"><span class="arithmatex">\(ABC\)</span> est rectangle en <span class="arithmatex">\(A\)</span>, <span class="arithmatex">\(AB=6\)</span> et <span class="arithmatex">\(AC=8\)</span>. Calculer <span class="arithmatex">\(BC\)</span>.</li>
+<li value="6"><span class="arithmatex">\(5\)</span> stylos coûtent <span class="arithmatex">\(7{,}50\)</span> €. Donner le prix de <span class="arithmatex">\(8\)</span> stylos.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier la forme avant de calculer.</li><li>Écrire seulement les étapes utiles.</li><li>Contrôler le signe et les unités.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Image : on remplace <span class="arithmatex">\(x\)</span>.</li><li>Antécédent : on résout une équation.</li><li>Un dénominateur ne doit pas être nul.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(f(4)=\)</span><wbr><span class="arithmatex">\(2\times4-3=\)</span><wbr><span class="arithmatex">\(\boxed{5}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(2x-3=\)</span><wbr><span class="arithmatex">\(5\Rightarrow 2x=\)</span><wbr><span class="arithmatex">\(8\Rightarrow \boxed{x=4}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\boxed{0}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(h(-1)=1-2=\boxed{-1}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{x=-2}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{\mathbb{R}\setminus\{4\}}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{3(2x+3)}\)</span> (N04 : factoriser)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(2\,;\,3)}\)</span> (repère (collège))</li>
+    <li value="3"><span class="arithmatex">\(\boxed{1\,;\,2\,;\,3\,;\,6\,;\,9\,;\,18}\)</span> (N03 : diviseurs)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{x&lt;3}\)</span> (N05 : inéquation)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{BC=10}\)</span> (Pythagore)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{12\ \text{€}}\)</span> (quatrième proportionnelle)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Image et antécédent ne se lisent pas dans le même sens : l'image part de <span class="arithmatex">\(x\)</span>, l'antécédent part d'une valeur de <span class="arithmatex">\(f(x)\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> La valeur interdite vient toujours de l'annulation du dénominateur.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q4 : <span class="arithmatex">\(-2x&gt;-6\)</span>, on divise par <span class="arithmatex">\(-2\)</span> : le sens change. Q5 : <span class="arithmatex">\(BC^2=36+64=100\)</span>. Q6 : <span class="arithmatex">\(7{,}50\div5=1{,}50\)</span> par stylo.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q4 : diviser par un nombre négatif change le sens de l'inégalité.</div>
 
 ## Série B — Registres : tableau, formule, programme
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Seconde (fonctions : images, antéc
 <li value="2">Pour <span class="arithmatex">\(h(x)=x^2\)</span>, les antécédents de <span class="arithmatex">\(9\)</span> sont :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(-3\)</span></li><li><span class="arithmatex">\(-3\)</span> et <span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(81\)</span></li></ol></li>
 <li value="3">L'ensemble de définition de <span class="arithmatex">\(k(x)=\dfrac{1}{x+2}\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\mathbb R\)</span></li><li><span class="arithmatex">\(\mathbb R\setminus\{2\}\)</span></li><li><span class="arithmatex">\(\mathbb R\setminus\{-2\}\)</span></li><li><span class="arithmatex">\(\{ -2\}\)</span></li></ol></li>
 <li value="4">Pour <span class="arithmatex">\(f(x)=-2x+5\)</span>, l'image de <span class="arithmatex">\(-1\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(-7\)</span></li><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(-3\)</span></li></ol></li>
-<li value="5">Dans le tableau <span class="arithmatex">\(x:0;1;2\)</span>, <span class="arithmatex">\(f(x):3;5;7\)</span>, un antécédent de <span class="arithmatex">\(5\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(2\)</span></li><li><span class="arithmatex">\(7\)</span></li></ol></li>
-<li value="6">« Ajouter <span class="arithmatex">\(2\)</span>, puis élever au carré » correspond à :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(x^2+2\)</span></li><li><span class="arithmatex">\(x+4\)</span></li><li><span class="arithmatex">\((x+2)^2\)</span></li><li><span class="arithmatex">\(2x^2\)</span></li></ol></li>
+<li value="5">Milieu de <span class="arithmatex">\([AB]\)</span>, <span class="arithmatex">\(A(1;5)\)</span>, <span class="arithmatex">\(B(7;-1)\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((4;2)\)</span></li><li><span class="arithmatex">\((3;3)\)</span></li><li><span class="arithmatex">\((8;4)\)</span></li><li><span class="arithmatex">\((6;-6)\)</span></li></ol></li>
+<li value="6"><span class="arithmatex">\(\sqrt{9+16}=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(25\)</span></li><li><span class="arithmatex">\(12{,}5\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Seconde (fonctions : images, antéc
     <li value="2"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(-3\)</span> et <span class="arithmatex">\(3\)</span></li>
     <li value="3"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\mathbb R\setminus\{-2\}\)</span></li>
     <li value="4"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(7\)</span></li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1\)</span></li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\((x+2)^2\)</span></li>
+    <li value="5"><strong class="auto-resultat">Réponse A</strong> : (retour N07)</li>
+    <li value="6"><strong class="auto-resultat">Réponse B</strong> : (retour N04)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Un QCM de fonctions se traite souvent en traduisant d'abord l'énoncé en notation mathématique.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Attention aux carrés : deux nombres opposés peuvent avoir la même image.</div>

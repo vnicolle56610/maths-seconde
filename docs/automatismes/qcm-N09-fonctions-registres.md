@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — images et antécédents",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Préciser image ou antécédent.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N09-A1",
    "serie": "A",
-   "theme": "Réactivation — images et antécédents",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=2x-3\\)<\/span>, calculer <span class=\"arithmatex\">\\(f(4)\\)<\/span>.",
+   "enonce": "Factoriser <span class=\"arithmatex\">\\(6x+9\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(f(4)=\\)<\/span><wbr><span class=\"arithmatex\">\\(2\\times4-3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>.",
-   "methode": "Image et antécédent ne se lisent pas dans le même sens : l'image part de <span class=\"arithmatex\">\\(x\\)<\/span>, l'antécédent part d'une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3(2x+3)}\\)<\/span> (N04 : factoriser)",
+   "methode": "Q4 : <span class=\"arithmatex\">\\(-2x&gt;-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-2\\)<\/span> : le sens change. Q5 : <span class=\"arithmatex\">\\(BC^2=36+64=100\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo."
   },
   {
    "id": "N09-A2",
    "serie": "A",
-   "theme": "Réactivation — images et antécédents",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=2x-3\\)<\/span>, déterminer l’antécédent de <span class=\"arithmatex\">\\(5\\)<\/span>.",
+   "enonce": "Coordonnées du symétrique de <span class=\"arithmatex\">\\(A(2\\,;\\,-3)\\)<\/span> par rapport à l'axe des abscisses ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2x-3=\\)<\/span><wbr><span class=\"arithmatex\">\\(5\\Rightarrow 2x=\\)<\/span><wbr><span class=\"arithmatex\">\\(8\\Rightarrow \\boxed{x=4}\\)<\/span>.",
-   "methode": "Image et antécédent ne se lisent pas dans le même sens : l'image part de <span class=\"arithmatex\">\\(x\\)<\/span>, l'antécédent part d'une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(2\\,;\\,3)}\\)<\/span> (repère (collège))",
+   "methode": "Q4 : <span class=\"arithmatex\">\\(-2x&gt;-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-2\\)<\/span> : le sens change. Q5 : <span class=\"arithmatex\">\\(BC^2=36+64=100\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo."
   },
   {
    "id": "N09-A3",
    "serie": "A",
-   "theme": "Réactivation — images et antécédents",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(g(3)=0\\)<\/span>, quelle est l’image de <span class=\"arithmatex\">\\(3\\)<\/span> par <span class=\"arithmatex\">\\(g\\)<\/span> ?",
+   "enonce": "Donner tous les diviseurs de <span class=\"arithmatex\">\\(18\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span>.",
-   "methode": "Image et antécédent ne se lisent pas dans le même sens : l'image part de <span class=\"arithmatex\">\\(x\\)<\/span>, l'antécédent part d'une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1\\,;\\,2\\,;\\,3\\,;\\,6\\,;\\,9\\,;\\,18}\\)<\/span> (N03 : diviseurs)",
+   "methode": "Q4 : <span class=\"arithmatex\">\\(-2x&gt;-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-2\\)<\/span> : le sens change. Q5 : <span class=\"arithmatex\">\\(BC^2=36+64=100\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo."
   },
   {
    "id": "N09-A4",
    "serie": "A",
-   "theme": "Réactivation — images et antécédents",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(h(x)=x^2+2x\\)<\/span>, calculer <span class=\"arithmatex\">\\(h(-1)\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(-2x+6&gt;0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(h(-1)=1-2=\\boxed{-1}\\)<\/span>.",
-   "methode": "Image et antécédent ne se lisent pas dans le même sens : l'image part de <span class=\"arithmatex\">\\(x\\)<\/span>, l'antécédent part d'une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x&lt;3}\\)<\/span> (N05 : inéquation)",
+   "methode": "Q4 : <span class=\"arithmatex\">\\(-2x&gt;-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-2\\)<\/span> : le sens change. Q5 : <span class=\"arithmatex\">\\(BC^2=36+64=100\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo."
   },
   {
    "id": "N09-A5",
    "serie": "A",
-   "theme": "Réactivation — images et antécédents",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(x+2=0\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(ABC\\)<\/span> est rectangle en <span class=\"arithmatex\">\\(A\\)<\/span>, <span class=\"arithmatex\">\\(AB=6\\)<\/span> et <span class=\"arithmatex\">\\(AC=8\\)<\/span>. Calculer <span class=\"arithmatex\">\\(BC\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=-2}\\)<\/span>.",
-   "methode": "Image et antécédent ne se lisent pas dans le même sens : l'image part de <span class=\"arithmatex\">\\(x\\)<\/span>, l'antécédent part d'une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{BC=10}\\)<\/span> (Pythagore)",
+   "methode": "Q4 : <span class=\"arithmatex\">\\(-2x&gt;-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-2\\)<\/span> : le sens change. Q5 : <span class=\"arithmatex\">\\(BC^2=36+64=100\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo."
   },
   {
    "id": "N09-A6",
    "serie": "A",
-   "theme": "Réactivation — images et antécédents",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner l’ensemble de définition de <span class=\"arithmatex\">\\(k(x)=\\dfrac{1}{x-4}\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(5\\)<\/span> stylos coûtent <span class=\"arithmatex\">\\(7{,}50\\)<\/span> €. Donner le prix de <span class=\"arithmatex\">\\(8\\)<\/span> stylos.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathbb{R}\\setminus\\{4\\}}\\)<\/span>.",
-   "methode": "Image et antécédent ne se lisent pas dans le même sens : l'image part de <span class=\"arithmatex\">\\(x\\)<\/span>, l'antécédent part d'une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{12\\ \\text{€}}\\)<\/span> (quatrième proportionnelle)",
+   "methode": "Q4 : <span class=\"arithmatex\">\\(-2x&gt;-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-2\\)<\/span> : le sens change. Q5 : <span class=\"arithmatex\">\\(BC^2=36+64=100\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo."
   },
   {
    "id": "N09-B1",
@@ -349,18 +349,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM",
    "type": "qcm",
-   "enonce": "Dans le tableau <span class=\"arithmatex\">\\(x:0;1;2\\)<\/span>, <span class=\"arithmatex\">\\(f(x):3;5;7\\)<\/span>, un antécédent de <span class=\"arithmatex\">\\(5\\)<\/span> est :",
-   "contexte": [
-    "<strong>Q4.<\/strong> Pour <span class=\"arithmatex\">\\(f(x)=-2x+5\\)<\/span>, l'image de <span class=\"arithmatex\">\\(-1\\)<\/span> est :"
-   ],
+   "enonce": "Milieu de <span class=\"arithmatex\">\\([AB]\\)<\/span>, <span class=\"arithmatex\">\\(A(1;5)\\)<\/span>, <span class=\"arithmatex\">\\(B(7;-1)\\)<\/span> :",
+   "contexte": [],
    "choix": [
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(7\\)<\/span>"
+    "<span class=\"arithmatex\">\\((4;2)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((3;3)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((8;4)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((6;-6)\\)<\/span>"
    ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(1\\)<\/span>",
+   "bonne": 0,
+   "corrige": "(retour N07)",
    "methode": "Un QCM de fonctions se traite souvent en traduisant d'abord l'énoncé en notation mathématique."
   },
   {
@@ -368,16 +366,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM",
    "type": "qcm",
-   "enonce": "« Ajouter <span class=\"arithmatex\">\\(2\\)<\/span>, puis élever au carré » correspond à :",
+   "enonce": "<span class=\"arithmatex\">\\(\\sqrt{9+16}=\\)<\/span>",
    "contexte": [],
    "choix": [
-    "<span class=\"arithmatex\">\\(x^2+2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x+4\\)<\/span>",
-    "<span class=\"arithmatex\">\\((x+2)^2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2x^2\\)<\/span>"
+    "<span class=\"arithmatex\">\\(7\\)<\/span>",
+    "<span class=\"arithmatex\">\\(5\\)<\/span>",
+    "<span class=\"arithmatex\">\\(25\\)<\/span>",
+    "<span class=\"arithmatex\">\\(12{,}5\\)<\/span>"
    ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\((x+2)^2\\)<\/span>",
+   "bonne": 1,
+   "corrige": "(retour N04)",
    "methode": "Un QCM de fonctions se traite souvent en traduisant d'abord l'énoncé en notation mathématique."
   }
  ]

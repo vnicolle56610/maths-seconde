@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — droites et calculs",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Les droites sont données dans un repère.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte. Tableau de valeurs de <span class=\"arithmatex\">\\(f\\)<\/span> 4pt",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><span class=\"arithmatex\">\\(x\\)<\/span><\/th><th><span class=\"arithmatex\">\\(-2\\)<\/span><\/th><th><span class=\"arithmatex\">\\(-1\\)<\/span><\/th><th><span class=\"arithmatex\">\\(0\\)<\/span><\/th><th><span class=\"arithmatex\">\\(1\\)<\/span><\/th><\/tr><tr><th><span class=\"arithmatex\">\\(f(x)\\)<\/span><\/th><td><span class=\"arithmatex\">\\(5\\)<\/span><\/td><td><span class=\"arithmatex\">\\(2\\)<\/span><\/td><td><span class=\"arithmatex\">\\(1\\)<\/span><\/td><td><span class=\"arithmatex\">\\(2\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N08-A1",
    "serie": "A",
-   "theme": "Réactivation — droites et calculs",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Déterminer le coefficient directeur de la droite passant par <span class=\"arithmatex\">\\(A(1\\,;\\,2)\\)<\/span> et <span class=\"arithmatex\">\\(B(3\\,;\\,6)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u(2\\,;\\,-3)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v(-4\\,;\\,6)\\)<\/span> sont-ils colinéaires ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(m=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{6-2}{3-1}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>.",
-   "methode": "Pour <span class=\"arithmatex\">\\(ax+by+c=0\\)<\/span>, un vecteur directeur est <span class=\"arithmatex\">\\((-b\\,;\\,a)\\)<\/span>."
+   "corrige": "<strong class=\"auto-resultat\">oui<\/strong> : <span class=\"arithmatex\">\\(\\vec v=-2\\vec u\\)<\/span> (N07 : colinéarité)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(x\\)<\/span> est à la distance <span class=\"arithmatex\">\\(3\\)<\/span> de <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N08-A2",
    "serie": "A",
-   "theme": "Réactivation — droites et calculs",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner un vecteur directeur de la droite <span class=\"arithmatex\">\\(y=3x-5\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(3x-5=7-x\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Un vecteur directeur est <span class=\"arithmatex\">\\(\\boxed{(1\\,;\\,3)}\\)<\/span>.",
-   "methode": "Pour <span class=\"arithmatex\">\\(ax+by+c=0\\)<\/span>, un vecteur directeur est <span class=\"arithmatex\">\\((-b\\,;\\,a)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=3}\\)<\/span> (N05 : équation du 1er degré)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(x\\)<\/span> est à la distance <span class=\"arithmatex\">\\(3\\)<\/span> de <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N08-A3",
    "serie": "A",
-   "theme": "Réactivation — droites et calculs",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Le point <span class=\"arithmatex\">\\(M(2\\,;\\,1)\\)<\/span> appartient-il à <span class=\"arithmatex\">\\(2x-y-3=0\\)<\/span> ?",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(|x-2|=3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2\\times2-1-3=0\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{\\text{oui}}\\)<\/span>.",
-   "methode": "Pour <span class=\"arithmatex\">\\(ax+by+c=0\\)<\/span>, un vecteur directeur est <span class=\"arithmatex\">\\((-b\\,;\\,a)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (N02 : distance)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(x\\)<\/span> est à la distance <span class=\"arithmatex\">\\(3\\)<\/span> de <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N08-A4",
    "serie": "A",
-   "theme": "Réactivation — droites et calculs",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(2x+1=7\\)<\/span>.",
+   "enonce": "Développer <span class=\"arithmatex\">\\((2x-3)^2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2x=6\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{x=3}\\)<\/span>.",
-   "methode": "Pour <span class=\"arithmatex\">\\(ax+by+c=0\\)<\/span>, un vecteur directeur est <span class=\"arithmatex\">\\((-b\\,;\\,a)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4x^2-12x+9}\\)<\/span> (N04 : identité remarquable)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(x\\)<\/span> est à la distance <span class=\"arithmatex\">\\(3\\)<\/span> de <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N08-A5",
    "serie": "A",
-   "theme": "Réactivation — droites et calculs",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner un vecteur directeur de <span class=\"arithmatex\">\\(x-2y+4=0\\)<\/span>.",
+   "enonce": "Réduire <span class=\"arithmatex\">\\(3x-2(x-4)+5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((-b\\,;\\,a)=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{(2\\,;\\,1)}\\)<\/span>.",
-   "methode": "Pour <span class=\"arithmatex\">\\(ax+by+c=0\\)<\/span>, un vecteur directeur est <span class=\"arithmatex\">\\((-b\\,;\\,a)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x+13}\\)<\/span> (calcul littéral)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(x\\)<\/span> est à la distance <span class=\"arithmatex\">\\(3\\)<\/span> de <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N08-A6",
    "serie": "A",
-   "theme": "Réactivation — droites et calculs",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Les droites <span class=\"arithmatex\">\\(y=2x+1\\)<\/span> et <span class=\"arithmatex\">\\(y=2x-4\\)<\/span> sont-elles parallèles ?",
+   "enonce": "Tableau : donner <span class=\"arithmatex\">\\(f(-1)\\)<\/span> et un antécédent de <span class=\"arithmatex\">\\(5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Même coefficient directeur <span class=\"arithmatex\">\\(2\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{\\text{oui}}\\)<\/span>.",
-   "methode": "Pour <span class=\"arithmatex\">\\(ax+by+c=0\\)<\/span>, un vecteur directeur est <span class=\"arithmatex\">\\((-b\\,;\\,a)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(-1)=2}\\)<\/span> ; antécédent : <span class=\"arithmatex\">\\(\\boxed{-2}\\)<\/span> (lecture d'un tableau)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(x\\)<\/span> est à la distance <span class=\"arithmatex\">\\(3\\)<\/span> de <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-2\\times(-4)=+8\\)<\/span>."
   },
   {
    "id": "N08-B1",
@@ -346,16 +346,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM",
    "type": "qcm",
-   "enonce": "L’équation <span class=\"arithmatex\">\\(x=2\\)<\/span> représente :",
+   "enonce": "Lequel de ces nombres est un diviseur de <span class=\"arithmatex\">\\(84\\)<\/span> ?",
    "contexte": [],
    "choix": [
-    "<span class=\"arithmatex\">\\(une droite horizontale\\)<\/span>",
-    "<span class=\"arithmatex\">\\(une droite verticale\\)<\/span>",
-    "<span class=\"arithmatex\">\\(un point\\)<\/span>",
-    "<span class=\"arithmatex\">\\(une parabole\\)<\/span>"
+    "<span class=\"arithmatex\">\\(5\\)<\/span>",
+    "<span class=\"arithmatex\">\\(8\\)<\/span>",
+    "<span class=\"arithmatex\">\\(12\\)<\/span>",
+    "<span class=\"arithmatex\">\\(15\\)<\/span>"
    ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(une droite verticale\\)<\/span>",
+   "bonne": 2,
+   "corrige": "(retour N03)",
    "methode": "Le coefficient directeur donne une reconnaissance rapide de la position relative."
   },
   {
@@ -363,16 +363,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM",
    "type": "qcm",
-   "enonce": "Deux droites parallèles distinctes donnent un système avec :",
+   "enonce": "<span class=\"arithmatex\">\\(3/(x-5)\\)<\/span> n'existe pas pour <span class=\"arithmatex\">\\(x=\\)<\/span>",
    "contexte": [],
    "choix": [
-    "aucune solution",
-    "une solution",
-    "deux solutions",
-    "une infinité"
+    "<span class=\"arithmatex\">\\(3\\)<\/span>",
+    "<span class=\"arithmatex\">\\(0\\)<\/span>",
+    "<span class=\"arithmatex\">\\(5\\)<\/span>",
+    "<span class=\"arithmatex\">\\(-5\\)<\/span>"
    ],
-   "bonne": 0,
-   "corrige": "aucune solution",
+   "bonne": 2,
+   "corrige": "(retour N05)",
    "methode": "Le coefficient directeur donne une reconnaissance rapide de la position relative."
   }
  ]
