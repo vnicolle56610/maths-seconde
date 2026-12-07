@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — registres d'une fonction",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Passer rapidement d'un registre à l'autre : formule, tableau, graphique, verbal.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N14-synthese-fonctions-modelisation-613da28987.svg\" alt=\"Figure de la série A\" width=\"362\"><\/div>"
   },
   {
    "lettre": "B",
@@ -46,7 +46,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "lettre": "D",
    "theme": "Type épreuve anticipée — QCM fonctions",
    "duree": "5 min",
-   "consigne": "Choisir une seule réponse. Aucune justification n'est demandée.",
+   "consigne": "Une seule réponse ; aucune justification.",
    "qcm": true,
    "figure": ""
   }
@@ -55,78 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N14-A1",
    "serie": "A",
-   "theme": "Réactivation — registres d'une fonction",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=3x-2\\)<\/span>, calculer <span class=\"arithmatex\">\\(f(5)\\)<\/span>.",
+   "enonce": "Développer et réduire <span class=\"arithmatex\">\\(5-2(x-3)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(f(5)=\\)<\/span><wbr><span class=\"arithmatex\">\\(3\\times5-2=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{13}\\)<\/span>.",
-   "methode": "Une fonction peut être lue par formule, tableau, courbe ou phrase ; la question indique le registre utile."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{11-2x}\\)<\/span> (N04 : signe moins)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)=+6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3=-3\\times(-1)\\)<\/span> et <span class=\"arithmatex\">\\(-6=-3\\times2\\)<\/span>. Q5 : le maximum est une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N14-A2",
    "serie": "A",
-   "theme": "Réactivation — registres d'une fonction",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(3x-2=10\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u(3\\,;\\,-6)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v(-1\\,;\\,2)\\)<\/span> sont-ils colinéaires ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3x=12\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{x=4}\\)<\/span>.",
-   "methode": "Une fonction peut être lue par formule, tableau, courbe ou phrase ; la question indique le registre utile."
+   "corrige": "<strong class=\"auto-resultat\">oui<\/strong> : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span> (N07 : colinéarité)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)=+6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3=-3\\times(-1)\\)<\/span> et <span class=\"arithmatex\">\\(-6=-3\\times2\\)<\/span>. Q5 : le maximum est une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N14-A3",
    "serie": "A",
-   "theme": "Réactivation — registres d'une fonction",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Compléter : si <span class=\"arithmatex\">\\(f(1)=4\\)<\/span>, alors <span class=\"arithmatex\">\\(4\\)<\/span> est l'… de <span class=\"arithmatex\">\\(1\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> Pour <span class=\"arithmatex\">\\(f(x)=3x-2\\)<\/span>, calculer <span class=\"arithmatex\">\\(f(5)\\)<\/span>."
-   ],
+   "enonce": "Figure 1 : lire l'antécédent de <span class=\"arithmatex\">\\(2\\)<\/span> par <span class=\"arithmatex\">\\(f\\)<\/span>.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{image}}\\)<\/span>.",
-   "methode": "Une fonction peut être lue par formule, tableau, courbe ou phrase ; la question indique le registre utile."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span> (N09 : antécédent lu)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)=+6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3=-3\\times(-1)\\)<\/span> et <span class=\"arithmatex\">\\(-6=-3\\times2\\)<\/span>. Q5 : le maximum est une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N14-A4",
    "serie": "A",
-   "theme": "Réactivation — registres d'une fonction",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si une courbe passe par <span class=\"arithmatex\">\\(A(2;7)\\)<\/span>, que vaut <span class=\"arithmatex\">\\(f(2)\\)<\/span> ?",
-   "contexte": [
-    "<strong>Q1.<\/strong> Pour <span class=\"arithmatex\">\\(f(x)=3x-2\\)<\/span>, calculer <span class=\"arithmatex\">\\(f(5)\\)<\/span>."
-   ],
+   "enonce": "Donner le sens de variation de <span class=\"arithmatex\">\\(g(x)=-2x+5\\)<\/span>.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(2)=7}\\)<\/span>.",
-   "methode": "Une fonction peut être lue par formule, tableau, courbe ou phrase ; la question indique le registre utile."
+   "corrige": "<strong class=\"auto-resultat\">décroissante<\/strong> (N10 : sens de variation)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)=+6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3=-3\\times(-1)\\)<\/span> et <span class=\"arithmatex\">\\(-6=-3\\times2\\)<\/span>. Q5 : le maximum est une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N14-A5",
    "serie": "A",
-   "theme": "Réactivation — registres d'une fonction",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(g(x)=x^2-1\\)<\/span>, calculer <span class=\"arithmatex\">\\(g(-3)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f\\)<\/span> croît sur <span class=\"arithmatex\">\\([-3\\,;\\,1]\\)<\/span>, puis décroît sur <span class=\"arithmatex\">\\([1\\,;\\,4]\\)<\/span>, et <span class=\"arithmatex\">\\(f(1)=5\\)<\/span>. Donner le maximum de <span class=\"arithmatex\">\\(f\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(g(-3)=9-1=\\boxed{8}\\)<\/span>.",
-   "methode": "Une fonction peut être lue par formule, tableau, courbe ou phrase ; la question indique le registre utile."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (N12 : maximum)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)=+6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3=-3\\times(-1)\\)<\/span> et <span class=\"arithmatex\">\\(-6=-3\\times2\\)<\/span>. Q5 : le maximum est une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N14-A6",
    "serie": "A",
-   "theme": "Réactivation — registres d'une fonction",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner le domaine de définition de <span class=\"arithmatex\">\\(h(x)=\\dfrac{1}{x-4}\\)<\/span>.",
+   "enonce": "Donner le signe de <span class=\"arithmatex\">\\((x-2)(x+3)\\)<\/span> pour <span class=\"arithmatex\">\\(x=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathbb R\\setminus\\{4\\}}\\)<\/span>.",
-   "methode": "Une fonction peut être lue par formule, tableau, courbe ou phrase ; la question indique le registre utile."
+   "corrige": "<strong class=\"auto-resultat\">négatif<\/strong> : <span class=\"arithmatex\">\\(-2\\times3=-6\\)<\/span> (N13 : signe d'un produit)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)=+6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3=-3\\times(-1)\\)<\/span> et <span class=\"arithmatex\">\\(-6=-3\\times2\\)<\/span>. Q5 : le maximum est une valeur de <span class=\"arithmatex\">\\(f(x)\\)<\/span>."
   },
   {
    "id": "N14-B1",
@@ -279,16 +275,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM fonctions",
    "type": "qcm",
-   "enonce": "Le prix <span class=\"arithmatex\">\\(P(n)=8n+20\\)<\/span> contient :",
+   "enonce": "Un vecteur directeur de <span class=\"arithmatex\">\\(y=3x-2\\)<\/span> :",
    "contexte": [],
    "choix": [
-    "seulement une part fixe",
-    "une part fixe <span class=\"arithmatex\">\\(20\\)<\/span> et <span class=\"arithmatex\">\\(8\\)<\/span> par unité",
-    "<span class=\"arithmatex\">\\(20\\)<\/span> par unité",
-    "aucun coût fixe"
+    "<span class=\"arithmatex\">\\((1\\,;\\,3)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((3\\,;\\,-2)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((3\\,;\\,1)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((-2\\,;\\,3)\\)<\/span>"
    ],
-   "bonne": 1,
-   "corrige": "une part fixe <span class=\"arithmatex\">\\(20\\)<\/span> et <span class=\"arithmatex\">\\(8\\)<\/span> par unité",
+   "bonne": 0,
+   "corrige": "(retour N08)",
    "methode": "En modélisation, l'automatisme important est de reconnaître le rôle de chaque nombre."
   },
   {
@@ -296,16 +292,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM fonctions",
    "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f(3)=10\\)<\/span>, alors :",
+   "enonce": "Si <span class=\"arithmatex\">\\(-5&lt;-2&lt;0\\)<\/span> :",
    "contexte": [],
    "choix": [
-    "<span class=\"arithmatex\">\\(3\\)<\/span> est l'image de <span class=\"arithmatex\">\\(10\\)<\/span>",
-    "<span class=\"arithmatex\">\\(10\\)<\/span> est un antécédent de <span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(10\\)<\/span> est l'image de <span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f(10)=3\\)<\/span>"
+    "<span class=\"arithmatex\">\\((-5)^2&lt;(-2)^2\\)<\/span>",
+    "<span class=\"arithmatex\">\\((-5)^2&gt;(-2)^2\\)<\/span>",
+    "<span class=\"arithmatex\">\\((-5)^2=(-2)^2\\)<\/span>",
+    "<span class=\"arithmatex\">\\(\\text{impossible}\\)<\/span>"
    ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(10\\)<\/span> est l'image de <span class=\"arithmatex\">\\(3\\)<\/span>",
+   "bonne": 1,
+   "corrige": "(retour N11)",
    "methode": "En modélisation, l'automatisme important est de reconnaître le rôle de chaque nombre."
   },
   {
@@ -313,16 +309,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM fonctions",
    "type": "qcm",
-   "enonce": "Le domaine de <span class=\"arithmatex\">\\(\\dfrac{1}{x+2}\\)<\/span> est :",
+   "enonce": "<span class=\"arithmatex\">\\(-(x-4)=\\)<\/span>",
    "contexte": [],
    "choix": [
-    "<span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\mathbb R\\setminus\\{-2\\}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\mathbb R\\setminus\\{2\\}\\)<\/span>",
-    "<span class=\"arithmatex\">\\([0;+\\infty[\\)<\/span>"
+    "<span class=\"arithmatex\">\\(-x-4\\)<\/span>",
+    "<span class=\"arithmatex\">\\(-x+4\\)<\/span>",
+    "<span class=\"arithmatex\">\\(x-4\\)<\/span>",
+    "<span class=\"arithmatex\">\\(x+4\\)<\/span>"
    ],
    "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(\\mathbb R\\setminus\\{-2\\}\\)<\/span>",
+   "corrige": "(retour N04)",
    "methode": "En modélisation, l'automatisme important est de reconnaître le rôle de chaque nombre."
   },
   {
@@ -330,16 +326,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM fonctions",
    "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f-g\\leqslant0\\)<\/span>, alors :",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u(1\\,;\\,-2)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v(k\\,;\\,6)\\)<\/span> colinéaires si <span class=\"arithmatex\">\\(k=\\)<\/span>",
    "contexte": [],
    "choix": [
-    "<span class=\"arithmatex\">\\(f\\leqslant g\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f\\geqslant g\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f=g\\)<\/span>",
-    "<span class=\"arithmatex\">\\(fg\\leqslant0\\)<\/span>"
+    "<span class=\"arithmatex\">\\(3\\)<\/span>",
+    "<span class=\"arithmatex\">\\(-3\\)<\/span>",
+    "<span class=\"arithmatex\">\\(12\\)<\/span>",
+    "<span class=\"arithmatex\">\\(-12\\)<\/span>"
    ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(f\\leqslant g\\)<\/span>",
+   "bonne": 1,
+   "corrige": "(retour N07)",
    "methode": "En modélisation, l'automatisme important est de reconnaître le rôle de chaque nombre."
   },
   {
@@ -347,16 +343,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM fonctions",
    "type": "qcm",
-   "enonce": "Une hausse de <span class=\"arithmatex\">\\(12\\,\\%\\)<\/span> correspond au coefficient :",
+   "enonce": "<span class=\"arithmatex\">\\((x-1)(x+4)&lt;0\\)<\/span> sur",
    "contexte": [],
    "choix": [
-    "<span class=\"arithmatex\">\\(0{,}12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}88\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1{,}12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(12\\)<\/span>"
+    "<span class=\"arithmatex\">\\(]-\\infty;-4[\\)<\/span>",
+    "<span class=\"arithmatex\">\\(]-4;1[\\)<\/span>",
+    "<span class=\"arithmatex\">\\(]1;+\\infty[\\)<\/span>",
+    "<span class=\"arithmatex\">\\(]-\\infty;1[\\)<\/span>"
    ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(1{,}12\\)<\/span>",
+   "bonne": 1,
+   "corrige": "(retour N13)",
    "methode": "En modélisation, l'automatisme important est de reconnaître le rôle de chaque nombre."
   },
   {
@@ -364,16 +360,16 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM fonctions",
    "type": "qcm",
-   "enonce": "Un maximum lu dans un tableau de variations correspond à :",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=\\dfrac{x+1}{x-1}\\)<\/span> : <span class=\"arithmatex\">\\(f(3)=\\)<\/span>",
    "contexte": [],
    "choix": [
-    "la plus petite image",
-    "la plus grande image",
-    "un antécédent seulement",
-    "une valeur interdite"
+    "<span class=\"arithmatex\">\\(2\\)<\/span>",
+    "<span class=\"arithmatex\">\\(1\\)<\/span>",
+    "<span class=\"arithmatex\">\\(4\\)<\/span>",
+    "<span class=\"arithmatex\">\\(-2\\)<\/span>"
    ],
-   "bonne": 1,
-   "corrige": "la plus grande image",
+   "bonne": 0,
+   "corrige": "(retour N09)",
    "methode": "En modélisation, l'automatisme important est de reconnaître le rôle de chaque nombre."
   }
  ]

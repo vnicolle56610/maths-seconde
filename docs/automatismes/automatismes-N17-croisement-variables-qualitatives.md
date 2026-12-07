@@ -13,40 +13,37 @@ description: "23 questions d'automatismes de Seconde (tableaux croisés et varia
 [📖 Revoir la notion](../notions/N17-croisement-variables-qualitatives.md){ .md-button }
 </div>
 
-## Série A — Réactivation – proportions et tableaux
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Lire les informations du tableau. Distinguer effectif, fréquence et total.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte. Tableau de valeurs de <span class="arithmatex">\(g\)</span> 4pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th><span class="arithmatex">\(x\)</span></th><th><span class="arithmatex">\(0\)</span></th><th><span class="arithmatex">\(2\)</span></th><th><span class="arithmatex">\(4\)</span></th><th><span class="arithmatex">\(6\)</span></th></tr><tr><th><span class="arithmatex">\(g(x)\)</span></th><td><span class="arithmatex">\(7\)</span></td><td><span class="arithmatex">\(5\)</span></td><td><span class="arithmatex">\(3\)</span></td><td><span class="arithmatex">\(1\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">Dans un groupe de <span class="arithmatex">\(40\)</span> élèves, <span class="arithmatex">\(18\)</span> sont demi-pensionnaires. Donner la proportion.</li>
-<li value="2">Dans un tableau, une ligne totalise <span class="arithmatex">\(30\)</span> et une case vaut <span class="arithmatex">\(12\)</span>. Donner la fréquence dans la ligne.</li>
-<li value="3">Calculer <span class="arithmatex">\(35\,\%\)</span> de <span class="arithmatex">\(200\)</span>.</li>
-<li value="4">Une proportion vaut <span class="arithmatex">\(0{,}65\)</span>. L'écrire en pourcentage.</li>
-<li value="5">Compléter : si <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont deux conditions, <span class="arithmatex">\(A\cap B\)</span> signifie <span class="arithmatex">\(A\)</span> ... <span class="arithmatex">\(B\)</span>.</li>
-<li value="6">Compléter : <span class="arithmatex">\(A\cup B\)</span> signifie <span class="arithmatex">\(A\)</span> ... <span class="arithmatex">\(B\)</span>.</li>
+<li value="1">Sur <span class="arithmatex">\(40\)</span> élèves, <span class="arithmatex">\(14\)</span> portent des lunettes. Donner la fréquence en pourcentage.</li>
+<li value="2">Quelle proportion, en pourcentage, représentent <span class="arithmatex">\(18\)</span> élèves sur <span class="arithmatex">\(24\)</span> ?</li>
+<li value="3">Écrire <span class="arithmatex">\(-2&lt;x\leqslant5\)</span> sous forme d'intervalle.</li>
+<li value="4"><span class="arithmatex">\(\vec u(-2\,;\,5)\)</span> et <span class="arithmatex">\(\vec v(4\,;\,-10)\)</span> sont-ils colinéaires ?</li>
+<li value="5">Tableau : donner <span class="arithmatex">\(g(4)\)</span> et l'antécédent de <span class="arithmatex">\(5\)</span>.</li>
+<li value="6">Donner la médiane de <span class="arithmatex">\(3\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(4\)</span> ; <span class="arithmatex">\(12\)</span> ; <span class="arithmatex">\(7\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Bien repérer le total utilisé.</li><li>Une fréquence est toujours relative à un ensemble de référence.</li><li>Dans un tableau, le total peut être une ligne, une colonne ou le total général.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Le mot « parmi » indique souvent le total de référence.</li><li>Ne pas confondre ET et OU.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\dfrac{18}{40}=\)</span><wbr><span class="arithmatex">\(\dfrac{9}{20}=\)</span><wbr><span class="arithmatex">\(\boxed{45\,\%}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac{12}{30}=\)</span><wbr><span class="arithmatex">\(\dfrac25=\)</span><wbr><span class="arithmatex">\(\boxed{40\,\%}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(0{,}35\times200=\)</span><wbr><span class="arithmatex">\(\boxed{70}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(0{,}65=\boxed{65\,\%}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{\text{et}}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{\text{ou}}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{35\,\%}\)</span> (N16 : fréquence)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{75\,\%}\)</span> (proportion en pourcentage)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{]-2\,;\,5]}\)</span> (N02 : intervalle)</li>
+    <li value="4"><strong class="auto-resultat">oui</strong> : <span class="arithmatex">\(\vec v=-2\vec u\)</span> (N07 : colinéarité)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{g(4)=3}\)</span> ; antécédent : <span class="arithmatex">\(\boxed{2}\)</span> (lecture d'un tableau)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{7}\)</span> (médiane)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Repérer d'abord la population de référence : toute la population, une ligne, une colonne ou une sous-population.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Changer de total de référence change la fréquence obtenue.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\frac{14}{40}=\)</span><wbr><span class="arithmatex">\(\frac{35}{100}\)</span>. Q3 : crochet fermé pour <span class="arithmatex">\(\leqslant\)</span>. Q6 : ranger : <span class="arithmatex">\(3\)</span> ; <span class="arithmatex">\(4\)</span> ; <span class="arithmatex">\(7\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(12\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(-2\)</span> exclu (crochet ouvert), <span class="arithmatex">\(5\)</span> inclus. Q6 : ranger avant de choisir la valeur centrale.</div>
 
 ## Série B — Tableau croisé – effectifs
 
@@ -121,7 +118,7 @@ description: "23 questions d'automatismes de Seconde (tableaux croisés et varia
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Une seule réponse ; aucune justification.
 </div>
 
 <ol class="auto-questions">
@@ -129,8 +126,8 @@ description: "23 questions d'automatismes de Seconde (tableaux croisés et varia
 <li value="2">Total de ligne <span class="arithmatex">\(25\)</span>, case <span class="arithmatex">\(5\)</span>. Fréquence : A <span class="arithmatex">\(5\,\%\)</span> ; B <span class="arithmatex">\(20\,\%\)</span> ; C <span class="arithmatex">\(25\,\%\)</span> ; D <span class="arithmatex">\(50\,\%\)</span>.</li>
 <li value="3"><span class="arithmatex">\(A\cap B\)</span> signifie : A <span class="arithmatex">\(A\)</span> ou <span class="arithmatex">\(B\)</span>, B <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>, C pas <span class="arithmatex">\(A\)</span>, D pas <span class="arithmatex">\(B\)</span>.</li>
 <li value="4"><span class="arithmatex">\(A\cup B\)</span> signifie : A <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>, B ni <span class="arithmatex">\(A\)</span> ni <span class="arithmatex">\(B\)</span>, C <span class="arithmatex">\(A\)</span> ou <span class="arithmatex">\(B\)</span>, D seulement <span class="arithmatex">\(A\)</span>.</li>
-<li value="5">Le complémentaire de <span class="arithmatex">\(A\cup B\)</span> signifie : A ni <span class="arithmatex">\(A\)</span> ni <span class="arithmatex">\(B\)</span>, B <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>, C <span class="arithmatex">\(A\)</span> ou <span class="arithmatex">\(B\)</span>, D pas <span class="arithmatex">\(A\)</span> seulement.</li>
-<li value="6">Une fréquence est : A <span class="arithmatex">\(&gt;1\)</span>, B négative, C entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(1\)</span>, D un entier.</li>
+<li value="5"><span class="arithmatex">\(x^2=49\)</span> a pour solutions :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(-7\text{ et }7\)</span></li><li><span class="arithmatex">\(49\)</span></li><li><span class="arithmatex">\(24{,}5\)</span></li></ol></li>
+<li value="6"><span class="arithmatex">\(A(1\,;\,2)\)</span>, <span class="arithmatex">\(B(4\,;\,6)\)</span> : <span class="arithmatex">\(AB=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(25\)</span></li><li><span class="arithmatex">\(\sqrt7\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -145,8 +142,8 @@ description: "23 questions d'automatismes de Seconde (tableaux croisés et varia
     <li value="2"><strong class="auto-resultat">réponse B</strong> : <span class="arithmatex">\(5/25=1/5=20\,\%\)</span>.</li>
     <li value="3"><strong class="auto-resultat">réponse B</strong>.</li>
     <li value="4"><strong class="auto-resultat">réponse C</strong>.</li>
-    <li value="5"><strong class="auto-resultat">réponse A</strong>.</li>
-    <li value="6"><strong class="auto-resultat">réponse C</strong>.</li>
+    <li value="5"><strong class="auto-resultat">Réponse B</strong> : (retour N11)</li>
+    <li value="6"><strong class="auto-resultat">Réponse A</strong> : (retour N15)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Pour chaque question, repérer si elle porte sur une lecture, une fréquence ou une traduction logique.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le QCM teste souvent le sens des mots : parmi, et, ou, ni.</div>

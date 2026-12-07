@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation – pourcentages et évolutions",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Utiliser les coefficients multiplicateurs dès que possible.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N16-A1",
    "serie": "A",
-   "theme": "Réactivation – pourcentages et évolutions",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span> de <span class=\"arithmatex\">\\(450\\)<\/span>.",
+   "enonce": "Un article à <span class=\"arithmatex\">\\(80\\)<\/span> € baisse de <span class=\"arithmatex\">\\(15\\,\\%\\)<\/span>. Calculer le nouveau prix.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(0{,}20\\times450=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{90}\\)<\/span>.",
-   "methode": "Pour une évolution, remplacer l'expression longue par un coefficient multiplicateur. Pour un taux : <span class=\"arithmatex\">\\(\\dfrac{\\text{final}-\\text{initial}}{\\text{initial}}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{68}\\)<\/span> € (proportions)",
+   "methode": "Q1 : multiplier par <span class=\"arithmatex\">\\(0{,}85\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(x(x-5)=0\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule."
   },
   {
    "id": "N16-A2",
    "serie": "A",
-   "theme": "Réactivation – pourcentages et évolutions",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Augmenter <span class=\"arithmatex\">\\(80\\)<\/span> de <span class=\"arithmatex\">\\(15\\,\\%\\)<\/span>.",
+   "enonce": "Calculer la moyenne de <span class=\"arithmatex\">\\(6\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(13\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Coefficient <span class=\"arithmatex\">\\(1{,}15\\)<\/span>, donc <span class=\"arithmatex\">\\(80\\times1{,}15=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{92}\\)<\/span>.",
-   "methode": "Pour une évolution, remplacer l'expression longue par un coefficient multiplicateur. Pour un taux : <span class=\"arithmatex\">\\(\\dfrac{\\text{final}-\\text{initial}}{\\text{initial}}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{10}\\)<\/span> (moyenne (collège))",
+   "methode": "Q1 : multiplier par <span class=\"arithmatex\">\\(0{,}85\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(x(x-5)=0\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule."
   },
   {
    "id": "N16-A3",
    "serie": "A",
-   "theme": "Réactivation – pourcentages et évolutions",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Diminuer <span class=\"arithmatex\">\\(250\\)<\/span> de <span class=\"arithmatex\">\\(12\\,\\%\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(\\dfrac63\\)<\/span> appartient-il à <span class=\"arithmatex\">\\(\\mathbb N\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Coefficient <span class=\"arithmatex\">\\(0{,}88\\)<\/span>, donc <span class=\"arithmatex\">\\(250\\times0{,}88=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{220}\\)<\/span>.",
-   "methode": "Pour une évolution, remplacer l'expression longue par un coefficient multiplicateur. Pour un taux : <span class=\"arithmatex\">\\(\\dfrac{\\text{final}-\\text{initial}}{\\text{initial}}\\)<\/span>."
+   "corrige": "<strong class=\"auto-resultat\">oui<\/strong> : <span class=\"arithmatex\">\\(\\frac63=2\\)<\/span> (N01 : ensembles de nombres)",
+   "methode": "Q1 : multiplier par <span class=\"arithmatex\">\\(0{,}85\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(x(x-5)=0\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule."
   },
   {
    "id": "N16-A4",
    "serie": "A",
-   "theme": "Réactivation – pourcentages et évolutions",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Passer de <span class=\"arithmatex\">\\(0{,}37\\)<\/span> à un pourcentage.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(x^2-5x=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(0{,}37=\\boxed{37\\,\\%}\\)<\/span>.",
-   "methode": "Pour une évolution, remplacer l'expression longue par un coefficient multiplicateur. Pour un taux : <span class=\"arithmatex\">\\(\\dfrac{\\text{final}-\\text{initial}}{\\text{initial}}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (N05 : produit nul après factorisation)",
+   "methode": "Q1 : multiplier par <span class=\"arithmatex\">\\(0{,}85\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(x(x-5)=0\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule."
   },
   {
    "id": "N16-A5",
    "serie": "A",
-   "theme": "Réactivation – pourcentages et évolutions",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Un prix passe de <span class=\"arithmatex\">\\(40\\)<\/span> à <span class=\"arithmatex\">\\(50\\)<\/span> euros. Calculer le taux d'évolution.",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(45\\,000\\)<\/span> en notation scientifique.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{50-40}{40}=0{,}25\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{25\\,\\%}\\)<\/span>.",
-   "methode": "Pour une évolution, remplacer l'expression longue par un coefficient multiplicateur. Pour un taux : <span class=\"arithmatex\">\\(\\dfrac{\\text{final}-\\text{initial}}{\\text{initial}}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4{,}5\\times10^4}\\)<\/span> (puissances de 10)",
+   "methode": "Q1 : multiplier par <span class=\"arithmatex\">\\(0{,}85\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(x(x-5)=0\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule."
   },
   {
    "id": "N16-A6",
    "serie": "A",
-   "theme": "Réactivation – pourcentages et évolutions",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(75\\,\\%\\)<\/span> de <span class=\"arithmatex\">\\(64\\)<\/span>.",
+   "enonce": "Factoriser <span class=\"arithmatex\">\\(4x^2-8x\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(75\\,\\%=3/4\\)<\/span>, donc <span class=\"arithmatex\">\\(\\dfrac34\\times64=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{48}\\)<\/span>.",
-   "methode": "Pour une évolution, remplacer l'expression longue par un coefficient multiplicateur. Pour un taux : <span class=\"arithmatex\">\\(\\dfrac{\\text{final}-\\text{initial}}{\\text{initial}}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4x(x-2)}\\)<\/span> (factorisation)",
+   "methode": "Q1 : multiplier par <span class=\"arithmatex\">\\(0{,}85\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(x(x-5)=0\\)<\/span>. Q5 : un seul chiffre non nul avant la virgule."
   },
   {
    "id": "N16-B1",
@@ -322,24 +322,34 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "id": "N16-D5",
    "serie": "D",
    "theme": "Type épreuve anticipée – QCM statistiques",
-   "type": "flash",
-   "enonce": "Étendue de <span class=\"arithmatex\">\\(7;12;3;18\\)<\/span> : A <span class=\"arithmatex\">\\(21\\)<\/span> ; B <span class=\"arithmatex\">\\(15\\)<\/span> ; C <span class=\"arithmatex\">\\(11\\)<\/span> ; D <span class=\"arithmatex\">\\(18\\)<\/span>.",
+   "type": "qcm",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=-3x+2\\)<\/span> est :",
    "contexte": [],
-   "choix": [],
-   "bonne": null,
-   "corrige": "<strong class=\"auto-resultat\">réponse B<\/strong> : <span class=\"arithmatex\">\\(18-3=15\\)<\/span>.",
+   "choix": [
+    "<span class=\"arithmatex\">\\(\\text{croissante}\\)<\/span>",
+    "<span class=\"arithmatex\">\\(\\text{décroissante}\\)<\/span>",
+    "<span class=\"arithmatex\">\\(\\text{constante}\\)<\/span>",
+    "<span class=\"arithmatex\">\\(\\text{ni l'un ni l'autre}\\)<\/span>"
+   ],
+   "bonne": 1,
+   "corrige": "(retour N10)",
    "methode": "Le QCM demande surtout de reconnaître rapidement la bonne grandeur : coefficient, moyenne, médiane, étendue ou fréquence."
   },
   {
    "id": "N16-D6",
    "serie": "D",
    "theme": "Type épreuve anticipée – QCM statistiques",
-   "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(3\\)<\/span> élèves sur <span class=\"arithmatex\">\\(25\\)<\/span> : A <span class=\"arithmatex\">\\(3\\,\\%\\)<\/span> ; B <span class=\"arithmatex\">\\(12\\,\\%\\)<\/span> ; C <span class=\"arithmatex\">\\(25\\,\\%\\)<\/span> ; D <span class=\"arithmatex\">\\(75\\,\\%\\)<\/span>.",
+   "type": "qcm",
+   "enonce": "Signe de <span class=\"arithmatex\">\\((x+1)(x-3)\\)<\/span> pour <span class=\"arithmatex\">\\(x=1\\)<\/span> :",
    "contexte": [],
-   "choix": [],
-   "bonne": null,
-   "corrige": "<strong class=\"auto-resultat\">réponse B<\/strong> : <span class=\"arithmatex\">\\(3/25=12/100\\)<\/span>.",
+   "choix": [
+    "<span class=\"arithmatex\">\\(\\text{négatif}\\)<\/span>",
+    "<span class=\"arithmatex\">\\(\\text{nul}\\)<\/span>",
+    "<span class=\"arithmatex\">\\(\\text{positif}\\)<\/span>",
+    "<span class=\"arithmatex\">\\(\\text{impossible}\\)<\/span>"
+   ],
+   "bonne": 0,
+   "corrige": "(retour N13)",
    "methode": "Le QCM demande surtout de reconnaître rapidement la bonne grandeur : coefficient, moyenne, médiane, étendue ou fréquence."
   }
  ]

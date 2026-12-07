@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Seconde – Fonctions de référence : exercices corrigés et entraînement interactif"
-description: "22 questions d'automatismes de Seconde (fonctions de référence), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Seconde (fonctions de référence), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N11 — Fonctions de référence
 
-22 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N11-fonctions-reference.md){ .md-button .md-button--primary }
@@ -13,40 +13,37 @@ description: "22 questions d'automatismes de Seconde (fonctions de référence),
 [📖 Revoir la notion](../notions/N11-fonctions-reference.md){ .md-button }
 </div>
 
-## Série A — Réactivation : carrés, racines et inverse
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Garder les valeurs exactes.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
+<div class="auto-figure"><img src="../figures/N11-fonctions-reference-37a66008cf.svg" alt="Figure de la série A" width="358"></div>
+
 <ol class="auto-questions">
-<li value="1">Calculer <span class="arithmatex">\(2^2\)</span>.</li>
-<li value="2">Calculer <span class="arithmatex">\((-3)^2\)</span>.</li>
-<li value="3">Calculer <span class="arithmatex">\(\sqrt{49}\)</span>.</li>
-<li value="4">Résoudre <span class="arithmatex">\(x^2=9\)</span>.</li>
-<li value="5">Donner l’ensemble de définition de <span class="arithmatex">\(f(x)=\dfrac{1}{x+1}\)</span>.</li>
-<li value="6">Calculer <span class="arithmatex">\(|-5|\)</span>.</li>
+<li value="1">Soit <span class="arithmatex">\(g(x)=3x-5\)</span>. Calculer l'image de <span class="arithmatex">\(4\)</span> par <span class="arithmatex">\(g\)</span>.</li>
+<li value="2">Écrire <span class="arithmatex">\(\sqrt{12}\)</span> sous la forme <span class="arithmatex">\(a\sqrt3\)</span>.</li>
+<li value="3">Vrai ou faux : « tout multiple de <span class="arithmatex">\(3\)</span> est impair » ? Donner un contre-exemple.</li>
+<li value="4">Écrire <span class="arithmatex">\(2^5\times2^{-3}\)</span> sous la forme d'une puissance de <span class="arithmatex">\(2\)</span>.</li>
+<li value="5">Figure 1 : lire <span class="arithmatex">\(f(1)\)</span> et un antécédent de <span class="arithmatex">\(4\)</span>.</li>
+<li value="6">Calculer le périmètre d'un rectangle de longueur <span class="arithmatex">\(7\)</span> et de largeur <span class="arithmatex">\(3\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Un carré est toujours positif ou nul.</li><li>Une racine carrée désigne le nombre positif.</li><li>Un dénominateur ne doit pas être nul.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li><span class="arithmatex">\(x^2=9\)</span> a deux solutions.</li><li><span class="arithmatex">\(\sqrt{9}=3\)</span>, pas <span class="arithmatex">\(-3\)</span>.</li><li>La valeur absolue est une distance.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{4}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\boxed{9}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\boxed{7}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\boxed{x=-3\ \text{ou}\ x=3}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(x+1\neq0\)</span>, donc <span class="arithmatex">\(\boxed{\mathbb R\setminus\{-1\}}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{5}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{7}\)</span> (N09 : image)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{2\sqrt3}\)</span> (N04 : racines)</li>
+    <li value="3">faux : <span class="arithmatex">\(\boxed{6}\)</span> est pair (N01 : contre-exemple)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{2^2}\)</span> (N04 : puissances)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{f(1)=3}\)</span> ; antécédent : <span class="arithmatex">\(\boxed{2}\)</span> (lecture graphique)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{20}\)</span> (périmètre (collège))</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour les fonctions de référence, les calculs rapides reposent sur les définitions : carré, racine, inverse et valeur absolue.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre équation <span class="arithmatex">\(x^2=a\)</span> et racine carrée <span class="arithmatex">\(\sqrt a\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(3\times4-5\)</span>. Q2 : <span class="arithmatex">\(12=4\times3\)</span>. Q4 : on additionne les exposants. Q6 : <span class="arithmatex">\(2\times(7+3)\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q4 : <span class="arithmatex">\(5+(-3)=2\)</span>. Q5 : image = ordonnée ; antécédent = abscisse.</div>
 
 ## Série B — Fonctions de référence : images
 
@@ -131,6 +128,8 @@ description: "22 questions d'automatismes de Seconde (fonctions de référence),
 <li value="2"><span class="arithmatex">\(\sqrt{64}=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(-8\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(\pm8\)</span></li><li><span class="arithmatex">\(32\)</span></li></ol></li>
 <li value="3">Domaine de <span class="arithmatex">\(x\mapsto\sqrt{x-2}\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\([2;+\infty[\)</span></li><li><span class="arithmatex">\(]-\infty;2]\)</span></li><li><span class="arithmatex">\(\mathbb R\)</span></li><li><span class="arithmatex">\(\mathbb R\setminus\{2\}\)</span></li></ol></li>
 <li value="4">Pour <span class="arithmatex">\(x&gt;0\)</span>, si <span class="arithmatex">\(x\)</span> augmente, <span class="arithmatex">\(\dfrac1x\)</span> :<ol class="auto-choix" type="A"><li>augmente</li><li>diminue</li><li>reste constant</li><li>devient nul</li></ol></li>
+<li value="5">Droite <span class="arithmatex">\(y=-2x+3\)</span> : sa pente est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-2\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(2\)</span></li><li><span class="arithmatex">\(-3\)</span></li></ol></li>
+<li value="6"><span class="arithmatex">\(\vec u(2\,;\,3)\)</span> et <span class="arithmatex">\(\vec v(4\,;\,k)\)</span> sont colinéaires si <span class="arithmatex">\(k=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(12\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -145,6 +144,8 @@ description: "22 questions d'automatismes de Seconde (fonctions de référence),
     <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\sqrt{64}=8\)</span>.</li>
     <li value="3"><strong class="auto-resultat">Réponse A</strong> : il faut <span class="arithmatex">\(x-2\geqslant0\)</span>.</li>
     <li value="4"><strong class="auto-resultat">Réponse B</strong> : la fonction inverse décroit sur <span class="arithmatex">\(]0;+\infty[\)</span>.</li>
+    <li value="5"><strong class="auto-resultat">Réponse A</strong> : (retour N08)</li>
+    <li value="6"><strong class="auto-resultat">Réponse B</strong> : (retour N07)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Éliminer les réponses qui contredisent le domaine ou le signe attendu.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> La racine carrée est le nombre positif dont le carré vaut le nombre donné.</div>

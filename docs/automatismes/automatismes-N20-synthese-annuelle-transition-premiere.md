@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (synthèse annuelle et tran
 [📖 Revoir la notion](../notions/N20-synthese-annuelle-transition-premiere.md){ .md-button }
 </div>
 
-## Série A — Calculs et équations – bilan annuel
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Réactiver les réflexes de calcul et de résolution sans calculatrice.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Développer <span class="arithmatex">\((x+4)^2\)</span>.</li>
-<li value="2">Factoriser <span class="arithmatex">\(x^2-25\)</span>.</li>
-<li value="3">Résoudre <span class="arithmatex">\(3x-12=0\)</span>.</li>
-<li value="4">Résoudre <span class="arithmatex">\(2x+5&lt;9\)</span>.</li>
-<li value="5">Calculer <span class="arithmatex">\(\dfrac34+\dfrac16\)</span>.</li>
-<li value="6">Donner l'écriture décimale de <span class="arithmatex">\(15\,\%\)</span>.</li>
+<li value="1">Donner le sens de variation de <span class="arithmatex">\(h(x)=4-3x\)</span>.</li>
+<li value="2">Comparer <span class="arithmatex">\(\dfrac13\)</span> et <span class="arithmatex">\(\dfrac15\)</span>.</li>
+<li value="3">Le point le plus bas d'une courbe est <span class="arithmatex">\((-2\,;\,-3)\)</span>. Donner le minimum de <span class="arithmatex">\(f\)</span>.</li>
+<li value="4">Donner le projeté orthogonal de <span class="arithmatex">\(B(-4\,;\,5)\)</span> sur l'axe des ordonnées.</li>
+<li value="5">Donner la moyenne et la médiane de <span class="arithmatex">\(2\)</span> ; <span class="arithmatex">\(4\)</span> ; <span class="arithmatex">\(4\)</span> ; <span class="arithmatex">\(10\)</span> ; <span class="arithmatex">\(15\)</span>.</li>
+<li value="6"><span class="arithmatex">\(P(A)=0{,}35\)</span>. Calculer <span class="arithmatex">\(P(\overline A)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Chercher une identité remarquable avant de développer.</li><li>Pour les fractions, chercher un dénominateur commun.</li><li>Une équation se résout par équivalences.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas oublier le double produit.</li><li>Sur une inéquation, le sens change seulement si l'on multiplie ou divise par un négatif.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\((x+4)^2=x^2+8x+16\)</span>, donc <span class="arithmatex">\(\boxed{x^2+8x+16}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(x^2-25=\)</span><wbr><span class="arithmatex">\(x^2-5^2=\)</span><wbr><span class="arithmatex">\(\boxed{(x-5)(x+5)}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(3x-12=0 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( 3x=12 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( \boxed{x=4}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(2x+5&lt;9 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( 2x&lt;4 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( \boxed{x&lt;2}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\dfrac34+\dfrac16=\)</span><wbr><span class="arithmatex">\(\dfrac{9}{12}+\dfrac{2}{12}=\)</span><wbr><span class="arithmatex">\(\boxed{\dfrac{11}{12}}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(15\,\%=\)</span><wbr><span class="arithmatex">\(\dfrac{15}{100}=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}15}\)</span>.</li>
+    <li value="1"><strong class="auto-resultat">décroissante</strong> (N10 : coefficient négatif)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{\dfrac13&gt;\dfrac15}\)</span> (N11 : inverses)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-3}\)</span> (N12 : minimum)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{(0\,;\,5)}\)</span> (N15 : projeté orthogonal)</li>
+    <li value="5">moyenne <span class="arithmatex">\(\boxed{7}\)</span>, médiane <span class="arithmatex">\(\boxed{4}\)</span> (N16 : moyenne et médiane)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{0{,}65}\)</span> (N18 : événement contraire)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Reconnaître la forme avant de calculer : identité remarquable, équation du premier degré ou fraction.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le signe <span class="arithmatex">\(\Longleftrightarrow\)</span> indique que l'ensemble des solutions est conservé.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : sur <span class="arithmatex">\(]0\,;+\infty[\)</span>, l'inverse inverse l'ordre. Q5 : somme <span class="arithmatex">\(35\)</span>, divisée par <span class="arithmatex">\(5\)</span> ; valeur centrale.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : le minimum est une ordonnée. Q4 : on garde l'ordonnée, l'abscisse devient <span class="arithmatex">\(0\)</span>.</div>
 
 ## Série B — Fonctions, droites et vecteurs
 
@@ -123,16 +122,16 @@ description: "24 questions d'automatismes de Seconde (synthèse annuelle et tran
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Une seule réponse ; aucune justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\((x-3)^2=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(x^2-9\)</span></li><li><span class="arithmatex">\(x^2-6x+9\)</span></li><li><span class="arithmatex">\(x^2+6x+9\)</span></li><li><span class="arithmatex">\(x^2-3x+9\)</span></li></ol></li>
-<li value="2">La fonction <span class="arithmatex">\(x\mapsto -2x+5\)</span> est :<ol class="auto-choix" type="A"><li>croissante</li><li>décroissante</li><li>constante</li><li>paire</li></ol></li>
-<li value="3">Le vecteur <span class="arithmatex">\(\overrightarrow{AB}\)</span> avec <span class="arithmatex">\(A(1;2)\)</span>, <span class="arithmatex">\(B(4;6)\)</span> a pour coordonnées :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((5;8)\)</span></li><li><span class="arithmatex">\((3;4)\)</span></li><li><span class="arithmatex">\((-3;-4)\)</span></li><li><span class="arithmatex">\((4;6)\)</span></li></ol></li>
-<li value="4">Si <span class="arithmatex">\(P(A)=0{,}6\)</span>, alors <span class="arithmatex">\(P(\overline A)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}6\)</span></li><li><span class="arithmatex">\(0{,}4\)</span></li><li><span class="arithmatex">\(1{,}6\)</span></li><li><span class="arithmatex">\(-0{,}4\)</span></li></ol></li>
-<li value="5">L'équation <span class="arithmatex">\(x^2=16\)</span> a pour solutions :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(-4\)</span></li><li><span class="arithmatex">\(-4\)</span> et <span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(8\)</span></li></ol></li>
-<li value="6">Une baisse de <span class="arithmatex">\(15\,\%\)</span> correspond au coefficient :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1{,}15\)</span></li><li><span class="arithmatex">\(0{,}15\)</span></li><li><span class="arithmatex">\(0{,}85\)</span></li><li><span class="arithmatex">\(15\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(f(x)&gt;1\)</span> pour <span class="arithmatex">\(x\)</span> dans <span class="arithmatex">\(]-2\,;\,3[\)</span> (lecture graphique). Solutions de <span class="arithmatex">\(f(x)&gt;1\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(]-2\,;\,3[\)</span></li><li><span class="arithmatex">\([-2\,;\,3]\)</span></li><li><span class="arithmatex">\(]3\,;\,+\infty[\)</span></li><li><span class="arithmatex">\(x&lt;-2\)</span></li></ol></li>
+<li value="2"><span class="arithmatex">\(80\)</span> élèves dont <span class="arithmatex">\(50\)</span> filles ; <span class="arithmatex">\(20\)</span> filles externes. Fréquence des externes parmi les filles :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\frac25\)</span></li><li><span class="arithmatex">\(\frac14\)</span></li><li><span class="arithmatex">\(\frac12\)</span></li><li><span class="arithmatex">\(\frac15\)</span></li></ol></li>
+<li value="3">On sait que <span class="arithmatex">\(-3&lt;-1\)</span>. Alors <span class="arithmatex">\((-3)^2\)</span> <span class="arithmatex">\(\ldots\)</span> <span class="arithmatex">\((-1)^2\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(&lt;\)</span></li><li><span class="arithmatex">\(&gt;\)</span></li><li><span class="arithmatex">\(=\)</span></li><li><span class="arithmatex">\(\text{impossible}\)</span></li></ol></li>
+<li value="4"><span class="arithmatex">\(g(x)=0{,}5x-7\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\text{croissante}\)</span></li><li><span class="arithmatex">\(\text{décroissante}\)</span></li><li><span class="arithmatex">\(\text{constante}\)</span></li><li><span class="arithmatex">\(\text{non monotone}\)</span></li></ol></li>
+<li value="5">Médiane de <span class="arithmatex">\(3\)</span> ; <span class="arithmatex">\(8\)</span> ; <span class="arithmatex">\(5\)</span> ; <span class="arithmatex">\(12\)</span> ; <span class="arithmatex">\(9\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(7{,}4\)</span></li></ol></li>
+<li value="6"><span class="arithmatex">\(P(A)=\dfrac25\)</span>. Alors <span class="arithmatex">\(P(\overline A)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(\frac25\)</span></li><li><span class="arithmatex">\(\frac35\)</span></li><li><span class="arithmatex">\(\frac15\)</span></li><li><span class="arithmatex">\(\frac52\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -143,12 +142,12 @@ description: "24 questions d'automatismes de Seconde (synthèse annuelle et tran
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\((x-3)^2=x^2-6x+9\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : Le coefficient directeur est négatif.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\((4-1;6-2)=(3;4)\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1-0{,}6=0{,}4\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : Deux nombres ont pour carré <span class="arithmatex">\(16\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(1-0{,}15=0{,}85\)</span>.</li>
+    <li value="1"><strong class="auto-resultat">Réponse A</strong> : (retour N13)</li>
+    <li value="2"><strong class="auto-resultat">Réponse A</strong> : 20 sur 50 (retour N17)</li>
+    <li value="3"><strong class="auto-resultat">Réponse B</strong> : 9 &gt; 1 (retour N11)</li>
+    <li value="4"><strong class="auto-resultat">Réponse A</strong> : (retour N10)</li>
+    <li value="5"><strong class="auto-resultat">Réponse B</strong> : 3 ; 5 ; 8 ; 9 ; 12 (retour N16)</li>
+    <li value="6"><strong class="auto-resultat">Réponse B</strong> : (retour N18)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Un QCM se traite par reconnaissance de structure, calcul court et élimination des réponses impossibles.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le piège le plus fréquent est d'oublier un signe ou une deuxième solution.</div>

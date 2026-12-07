@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (information chiffrée et s
 [📖 Revoir la notion](../notions/N16-information-chiffree-statistiques.md){ .md-button }
 </div>
 
-## Série A — Réactivation – pourcentages et évolutions
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Utiliser les coefficients multiplicateurs dès que possible.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Calculer <span class="arithmatex">\(20\,\%\)</span> de <span class="arithmatex">\(450\)</span>.</li>
-<li value="2">Augmenter <span class="arithmatex">\(80\)</span> de <span class="arithmatex">\(15\,\%\)</span>.</li>
-<li value="3">Diminuer <span class="arithmatex">\(250\)</span> de <span class="arithmatex">\(12\,\%\)</span>.</li>
-<li value="4">Passer de <span class="arithmatex">\(0{,}37\)</span> à un pourcentage.</li>
-<li value="5">Un prix passe de <span class="arithmatex">\(40\)</span> à <span class="arithmatex">\(50\)</span> euros. Calculer le taux d'évolution.</li>
-<li value="6">Calculer <span class="arithmatex">\(75\,\%\)</span> de <span class="arithmatex">\(64\)</span>.</li>
+<li value="1">Un article à <span class="arithmatex">\(80\)</span> € baisse de <span class="arithmatex">\(15\,\%\)</span>. Calculer le nouveau prix.</li>
+<li value="2">Calculer la moyenne de <span class="arithmatex">\(6\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(12\)</span> ; <span class="arithmatex">\(13\)</span>.</li>
+<li value="3"><span class="arithmatex">\(\dfrac63\)</span> appartient-il à <span class="arithmatex">\(\mathbb N\)</span> ?</li>
+<li value="4">Résoudre <span class="arithmatex">\(x^2-5x=0\)</span>.</li>
+<li value="5">Écrire <span class="arithmatex">\(45\,000\)</span> en notation scientifique.</li>
+<li value="6">Factoriser <span class="arithmatex">\(4x^2-8x\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Hausse de <span class="arithmatex">\(t\,\%\)</span> : multiplier par <span class="arithmatex">\(1+\frac{t}{100}\)</span>.</li><li>Baisse de <span class="arithmatex">\(t\,\%\)</span> : multiplier par <span class="arithmatex">\(1-\frac{t}{100}\)</span>.</li><li>Pour un taux, comparer l'écart à la valeur initiale.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Le taux d'évolution se calcule toujours par rapport à la valeur de départ.</li><li>Ne pas confondre <span class="arithmatex">\(15\,\%\)</span> et le coefficient <span class="arithmatex">\(1{,}15\)</span>.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(0{,}20\times450=\)</span><wbr><span class="arithmatex">\(\boxed{90}\)</span>.</li>
-    <li value="2">Coefficient <span class="arithmatex">\(1{,}15\)</span>, donc <span class="arithmatex">\(80\times1{,}15=\)</span><wbr><span class="arithmatex">\(\boxed{92}\)</span>.</li>
-    <li value="3">Coefficient <span class="arithmatex">\(0{,}88\)</span>, donc <span class="arithmatex">\(250\times0{,}88=\)</span><wbr><span class="arithmatex">\(\boxed{220}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(0{,}37=\boxed{37\,\%}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\dfrac{50-40}{40}=0{,}25\)</span>, donc <span class="arithmatex">\(\boxed{25\,\%}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(75\,\%=3/4\)</span>, donc <span class="arithmatex">\(\dfrac34\times64=\)</span><wbr><span class="arithmatex">\(\boxed{48}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{68}\)</span> € (proportions)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{10}\)</span> (moyenne (collège))</li>
+    <li value="3"><strong class="auto-resultat">oui</strong> : <span class="arithmatex">\(\frac63=2\)</span> (N01 : ensembles de nombres)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{0}\)</span> et <span class="arithmatex">\(\boxed{5}\)</span> (N05 : produit nul après factorisation)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{4{,}5\times10^4}\)</span> (puissances de 10)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{4x(x-2)}\)</span> (factorisation)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour une évolution, remplacer l'expression longue par un coefficient multiplicateur. Pour un taux : <span class="arithmatex">\(\dfrac{\text{final}-\text{initial}}{\text{initial}}\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une baisse de <span class="arithmatex">\(12\,\%\)</span> ne signifie pas soustraire <span class="arithmatex">\(12\)</span>, mais soustraire <span class="arithmatex">\(12\,\%\)</span> de la valeur de départ.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : multiplier par <span class="arithmatex">\(0{,}85\)</span>. Q4 : <span class="arithmatex">\(x(x-5)=0\)</span>. Q5 : un seul chiffre non nul avant la virgule.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q4 : ne pas perdre la solution <span class="arithmatex">\(x=0\)</span>. Q6 : facteur commun <span class="arithmatex">\(4x\)</span>.</div>
 
 ## Série B — Statistiques – moyenne, médiane, étendue
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Seconde (information chiffrée et s
 <li value="2">Baisse de <span class="arithmatex">\(30\,\%\)</span> : A <span class="arithmatex">\(0{,}30\)</span> ; B <span class="arithmatex">\(0{,}70\)</span> ; C <span class="arithmatex">\(1{,}30\)</span> ; D <span class="arithmatex">\(-0{,}30\)</span>.</li>
 <li value="3">Moyenne de <span class="arithmatex">\(4;10;16\)</span> : A <span class="arithmatex">\(10\)</span> ; B <span class="arithmatex">\(12\)</span> ; C <span class="arithmatex">\(30\)</span> ; D <span class="arithmatex">\(8\)</span>.</li>
 <li value="4">Médiane de <span class="arithmatex">\(2;5;9;13;20\)</span> : A <span class="arithmatex">\(5\)</span> ; B <span class="arithmatex">\(9\)</span> ; C <span class="arithmatex">\(13\)</span> ; D <span class="arithmatex">\(20\)</span>.</li>
-<li value="5">Étendue de <span class="arithmatex">\(7;12;3;18\)</span> : A <span class="arithmatex">\(21\)</span> ; B <span class="arithmatex">\(15\)</span> ; C <span class="arithmatex">\(11\)</span> ; D <span class="arithmatex">\(18\)</span>.</li>
-<li value="6"><span class="arithmatex">\(3\)</span> élèves sur <span class="arithmatex">\(25\)</span> : A <span class="arithmatex">\(3\,\%\)</span> ; B <span class="arithmatex">\(12\,\%\)</span> ; C <span class="arithmatex">\(25\,\%\)</span> ; D <span class="arithmatex">\(75\,\%\)</span>.</li>
+<li value="5"><span class="arithmatex">\(f(x)=-3x+2\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\text{croissante}\)</span></li><li><span class="arithmatex">\(\text{décroissante}\)</span></li><li><span class="arithmatex">\(\text{constante}\)</span></li><li><span class="arithmatex">\(\text{ni l'un ni l'autre}\)</span></li></ol></li>
+<li value="6">Signe de <span class="arithmatex">\((x+1)(x-3)\)</span> pour <span class="arithmatex">\(x=1\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\text{négatif}\)</span></li><li><span class="arithmatex">\(\text{nul}\)</span></li><li><span class="arithmatex">\(\text{positif}\)</span></li><li><span class="arithmatex">\(\text{impossible}\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Seconde (information chiffrée et s
     <li value="2"><strong class="auto-resultat">réponse B</strong> : <span class="arithmatex">\(1-0{,}30=0{,}70\)</span>.</li>
     <li value="3"><strong class="auto-resultat">réponse A</strong> : <span class="arithmatex">\((4+10+16)/3=10\)</span>.</li>
     <li value="4"><strong class="auto-resultat">réponse B</strong> : la valeur centrale est <span class="arithmatex">\(9\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">réponse B</strong> : <span class="arithmatex">\(18-3=15\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">réponse B</strong> : <span class="arithmatex">\(3/25=12/100\)</span>.</li>
+    <li value="5"><strong class="auto-resultat">Réponse B</strong> : (retour N10)</li>
+    <li value="6"><strong class="auto-resultat">Réponse A</strong> : (retour N13)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Le QCM demande surtout de reconnaître rapidement la bonne grandeur : coefficient, moyenne, médiane, étendue ou fréquence.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Un résultat numérique peut être exact mais répondre à une autre question.</div>

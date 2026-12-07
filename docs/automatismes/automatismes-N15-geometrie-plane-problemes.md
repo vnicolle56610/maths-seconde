@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Seconde (géométrie plane : probl�
 [📖 Revoir la notion](../notions/N15-geometrie-plane-problemes.md){ .md-button }
 </div>
 
-## Série A — Réactivation : géométrie du collège
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre sans calculatrice. Donner la formule ou le résultat exact.
+**Consigne.** Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Dans un triangle rectangle, les côtés de l'angle droit mesurent <span class="arithmatex">\(6\)</span> et <span class="arithmatex">\(8\)</span>. Donner l'hypoténuse.</li>
-<li value="2">Un rectangle mesure <span class="arithmatex">\(7\)</span> cm sur <span class="arithmatex">\(4\)</span> cm. Donner son aire.</li>
-<li value="3">Un disque a pour rayon <span class="arithmatex">\(3\)</span> cm. Donner son aire exacte.</li>
-<li value="4">Si deux triangles sont en configuration de Thalès avec rapport <span class="arithmatex">\(0{,}4\)</span>, une longueur de <span class="arithmatex">\(15\)</span> devient quoi ?</li>
-<li value="5">Dans un triangle rectangle, <span class="arithmatex">\(\cos(\widehat A)=\)</span><wbr><span class="arithmatex">\(\dfrac{\text{côté adjacent}}{\ldots}\)</span>. Compléter.</li>
-<li value="6">Le milieu de <span class="arithmatex">\(A(2;5)\)</span> et <span class="arithmatex">\(B(8;1)\)</span> a pour coordonnées ?</li>
+<li value="1">Calculer les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>, <span class="arithmatex">\(A(3\,;\,-1)\)</span> et <span class="arithmatex">\(B(-2\,;\,4)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(ABC\)</span> est rectangle en <span class="arithmatex">\(A\)</span>, <span class="arithmatex">\(AB=5\)</span> et <span class="arithmatex">\(AC=12\)</span>. Calculer <span class="arithmatex">\(BC\)</span>.</li>
+<li value="3">Donner tous les diviseurs de <span class="arithmatex">\(20\)</span>.</li>
+<li value="4">Développer <span class="arithmatex">\(-3(2x-5)\)</span>.</li>
+<li value="5">Calculer la moyenne de <span class="arithmatex">\(8\)</span> ; <span class="arithmatex">\(12\)</span> ; <span class="arithmatex">\(13\)</span> ; <span class="arithmatex">\(15\)</span>.</li>
+<li value="6"><span class="arithmatex">\(7\)</span> élèves sur <span class="arithmatex">\(20\)</span> : quel pourcentage ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Pythagore : hypoténuse au carré = somme des carrés.</li><li>Aire du disque : <span class="arithmatex">\(\pi r^2\)</span>.</li><li>Milieu : moyenne des coordonnées.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas confondre rayon et diamètre.</li><li>Dans Thalès, toutes les longueurs correspondantes sont multipliées par le même rapport.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(6^2+8^2=36+64=100\)</span>, donc l'hypoténuse vaut <span class="arithmatex">\(\boxed{10}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(7\times4=\)</span><wbr><span class="arithmatex">\(\boxed{28}\ \mathrm{cm}^2\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\pi\times3^2=\)</span><wbr><span class="arithmatex">\(\boxed{9\pi}\ \mathrm{cm}^2\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(15\times0{,}4=\boxed{6}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\cos(\widehat A)=\)</span><wbr><span class="arithmatex">\(\dfrac{\text{adjacent}}{\boxed{\text{hypoténuse}}}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\left(\dfrac{2+8}{2};\dfrac{5+1}{2}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{(5;3)}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{(-5\,;\,5)}\)</span> (N07 : coordonnées d'un vecteur)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{13}\)</span> (Pythagore)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{1\,;\,2\,;\,4\,;\,5\,;\,10\,;\,20}\)</span> (N03 : diviseurs)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{-6x+15}\)</span> (N04 : signe moins)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{12}\)</span> (moyenne)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{35\,\%}\)</span> (proportion en pourcentage)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les automatismes géométriques reposent sur la reconnaissance de la configuration.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une longueur, une aire et une coordonnée n'ont pas la même unité ni la même signification.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\((x_B-x_A\,;\,y_B-y_A)\)</span>. Q2 : <span class="arithmatex">\(BC^2=25+144=169\)</span>. Q5 : <span class="arithmatex">\(48\div4\)</span>. Q6 : <span class="arithmatex">\(\frac7{20}=\)</span><wbr><span class="arithmatex">\(\frac{35}{100}\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : <span class="arithmatex">\(-2-3=-5\)</span> et <span class="arithmatex">\(4-(-1)=5\)</span>. Q4 : <span class="arithmatex">\(-3\times(-5)=+15\)</span>.</div>
 
 ## Série B — Projetés et triangles rectangles
 
@@ -123,7 +122,7 @@ description: "24 questions d'automatismes de Seconde (géométrie plane : probl�
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Une seule réponse ; aucune justification.
 </div>
 
 <ol class="auto-questions">
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Seconde (géométrie plane : probl�
 <li value="2">L'aire d'un triangle de base <span class="arithmatex">\(8\)</span> et hauteur <span class="arithmatex">\(5\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(13\)</span></li><li><span class="arithmatex">\(40\)</span></li><li><span class="arithmatex">\(20\)</span></li><li><span class="arithmatex">\(80\)</span></li></ol></li>
 <li value="3">Le projeté orthogonal d'un point sur une droite se construit avec :<ol class="auto-choix" type="A"><li>une parallèle</li><li>une perpendiculaire</li><li>une médiane</li><li>un cercle seulement</li></ol></li>
 <li value="4">Si <span class="arithmatex">\(A(1;1)\)</span>, <span class="arithmatex">\(B(4;5)\)</span>, alors <span class="arithmatex">\(\overrightarrow{AB}\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((5;6)\)</span></li><li><span class="arithmatex">\((3;4)\)</span></li><li><span class="arithmatex">\((-3;-4)\)</span></li><li><span class="arithmatex">\((4;5)\)</span></li></ol></li>
-<li value="5">Le point <span class="arithmatex">\(M(2;3)\)</span> appartient à <span class="arithmatex">\(y=x+1\)</span> ?<ol class="auto-choix" type="A"><li>oui</li><li>non</li><li>seulement si <span class="arithmatex">\(x=3\)</span></li><li>impossible à savoir</li></ol></li>
-<li value="6">Optimiser une aire dépendant de <span class="arithmatex">\(x\)</span>, c'est chercher :<ol class="auto-choix" type="A"><li>une valeur interdite</li><li>un maximum ou minimum</li><li>uniquement une pente</li><li>une équation de droite</li></ol></li>
+<li value="5"><span class="arithmatex">\(f(-2)=5\)</span>, <span class="arithmatex">\(f(0)=3\)</span>, <span class="arithmatex">\(f(1)=0\)</span>. Antécédent de <span class="arithmatex">\(3\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-2\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(5\)</span></li></ol></li>
+<li value="6"><span class="arithmatex">\(f\)</span> croît puis décroît ; <span class="arithmatex">\(f(-2)=0\)</span>, <span class="arithmatex">\(f(1)=4\)</span>, <span class="arithmatex">\(f(5)=1\)</span>. Maximum :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(5\)</span></li></ol></li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Seconde (géométrie plane : probl�
     <li value="2"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\dfrac{8\times5}{2}=20\)</span>.</li>
     <li value="3"><strong class="auto-resultat">Réponse B</strong> : une perpendiculaire</li>
     <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(B-A=(3;4)\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(2+1=3\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : un maximum ou minimum</li>
+    <li value="5"><strong class="auto-resultat">Réponse B</strong> : (retour N09)</li>
+    <li value="6"><strong class="auto-resultat">Réponse B</strong> : (retour N12)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Le QCM de géométrie se traite par reconnaissance de formule ou test rapide.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une figure peut orienter la méthode, mais le calcul valide la réponse.</div>

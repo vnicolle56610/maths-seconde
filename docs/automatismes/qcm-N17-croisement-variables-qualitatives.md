@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation – proportions et tableaux",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Lire les informations du tableau. Distinguer effectif, fréquence et total.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte. Tableau de valeurs de <span class=\"arithmatex\">\\(g\\)<\/span> 4pt",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><span class=\"arithmatex\">\\(x\\)<\/span><\/th><th><span class=\"arithmatex\">\\(0\\)<\/span><\/th><th><span class=\"arithmatex\">\\(2\\)<\/span><\/th><th><span class=\"arithmatex\">\\(4\\)<\/span><\/th><th><span class=\"arithmatex\">\\(6\\)<\/span><\/th><\/tr><tr><th><span class=\"arithmatex\">\\(g(x)\\)<\/span><\/th><td><span class=\"arithmatex\">\\(7\\)<\/span><\/td><td><span class=\"arithmatex\">\\(5\\)<\/span><\/td><td><span class=\"arithmatex\">\\(3\\)<\/span><\/td><td><span class=\"arithmatex\">\\(1\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -46,7 +46,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "lettre": "D",
    "theme": "Type épreuve anticipée – QCM tableaux",
    "duree": "5 min",
-   "consigne": "Choisir une seule réponse. Aucune justification n'est demandée.",
+   "consigne": "Une seule réponse ; aucune justification.",
    "qcm": false,
    "figure": ""
   }
@@ -55,76 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N17-A1",
    "serie": "A",
-   "theme": "Réactivation – proportions et tableaux",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans un groupe de <span class=\"arithmatex\">\\(40\\)<\/span> élèves, <span class=\"arithmatex\">\\(18\\)<\/span> sont demi-pensionnaires. Donner la proportion.",
+   "enonce": "Sur <span class=\"arithmatex\">\\(40\\)<\/span> élèves, <span class=\"arithmatex\">\\(14\\)<\/span> portent des lunettes. Donner la fréquence en pourcentage.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{18}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{9}{20}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{45\\,\\%}\\)<\/span>.",
-   "methode": "Repérer d'abord la population de référence : toute la population, une ligne, une colonne ou une sous-population."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{35\\,\\%}\\)<\/span> (N16 : fréquence)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{14}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{35}{100}\\)<\/span>. Q3 : crochet fermé pour <span class=\"arithmatex\">\\(\\leqslant\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N17-A2",
    "serie": "A",
-   "theme": "Réactivation – proportions et tableaux",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans un tableau, une ligne totalise <span class=\"arithmatex\">\\(30\\)<\/span> et une case vaut <span class=\"arithmatex\">\\(12\\)<\/span>. Donner la fréquence dans la ligne.",
+   "enonce": "Quelle proportion, en pourcentage, représentent <span class=\"arithmatex\">\\(18\\)<\/span> élèves sur <span class=\"arithmatex\">\\(24\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{12}{30}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac25=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{40\\,\\%}\\)<\/span>.",
-   "methode": "Repérer d'abord la population de référence : toute la population, une ligne, une colonne ou une sous-population."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{75\\,\\%}\\)<\/span> (proportion en pourcentage)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{14}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{35}{100}\\)<\/span>. Q3 : crochet fermé pour <span class=\"arithmatex\">\\(\\leqslant\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N17-A3",
    "serie": "A",
-   "theme": "Réactivation – proportions et tableaux",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(35\\,\\%\\)<\/span> de <span class=\"arithmatex\">\\(200\\)<\/span>.",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(-2&lt;x\\leqslant5\\)<\/span> sous forme d'intervalle.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(0{,}35\\times200=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{70}\\)<\/span>.",
-   "methode": "Repérer d'abord la population de référence : toute la population, une ligne, une colonne ou une sous-population."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-2\\,;\\,5]}\\)<\/span> (N02 : intervalle)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{14}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{35}{100}\\)<\/span>. Q3 : crochet fermé pour <span class=\"arithmatex\">\\(\\leqslant\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N17-A4",
    "serie": "A",
-   "theme": "Réactivation – proportions et tableaux",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Une proportion vaut <span class=\"arithmatex\">\\(0{,}65\\)<\/span>. L'écrire en pourcentage.",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u(-2\\,;\\,5)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v(4\\,;\\,-10)\\)<\/span> sont-ils colinéaires ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(0{,}65=\\boxed{65\\,\\%}\\)<\/span>.",
-   "methode": "Repérer d'abord la population de référence : toute la population, une ligne, une colonne ou une sous-population."
+   "corrige": "<strong class=\"auto-resultat\">oui<\/strong> : <span class=\"arithmatex\">\\(\\vec v=-2\\vec u\\)<\/span> (N07 : colinéarité)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{14}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{35}{100}\\)<\/span>. Q3 : crochet fermé pour <span class=\"arithmatex\">\\(\\leqslant\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N17-A5",
    "serie": "A",
-   "theme": "Réactivation – proportions et tableaux",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Compléter : si <span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span> sont deux conditions, <span class=\"arithmatex\">\\(A\\cap B\\)<\/span> signifie <span class=\"arithmatex\">\\(A\\)<\/span> ... <span class=\"arithmatex\">\\(B\\)<\/span>.",
+   "enonce": "Tableau : donner <span class=\"arithmatex\">\\(g(4)\\)<\/span> et l'antécédent de <span class=\"arithmatex\">\\(5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{et}}\\)<\/span>.",
-   "methode": "Repérer d'abord la population de référence : toute la population, une ligne, une colonne ou une sous-population."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{g(4)=3}\\)<\/span> ; antécédent : <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (lecture d'un tableau)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{14}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{35}{100}\\)<\/span>. Q3 : crochet fermé pour <span class=\"arithmatex\">\\(\\leqslant\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N17-A6",
    "serie": "A",
-   "theme": "Réactivation – proportions et tableaux",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Compléter : <span class=\"arithmatex\">\\(A\\cup B\\)<\/span> signifie <span class=\"arithmatex\">\\(A\\)<\/span> ... <span class=\"arithmatex\">\\(B\\)<\/span>.",
-   "contexte": [
-    "<strong>Q5.<\/strong> Compléter : si <span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span> sont deux conditions, <span class=\"arithmatex\">\\(A\\cap B\\)<\/span> signifie <span class=\"arithmatex\">\\(A\\)<\/span> ... <span class=\"arithmatex\">\\(B\\)<\/span>."
-   ],
+   "enonce": "Donner la médiane de <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span>.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{ou}}\\)<\/span>.",
-   "methode": "Repérer d'abord la population de référence : toute la population, une ligne, une colonne ou une sous-population."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span> (médiane)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{14}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{35}{100}\\)<\/span>. Q3 : crochet fermé pour <span class=\"arithmatex\">\\(\\leqslant\\)<\/span>. Q6 : ranger : <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N17-B1",
@@ -317,27 +315,34 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "id": "N17-D5",
    "serie": "D",
    "theme": "Type épreuve anticipée – QCM tableaux",
-   "type": "flash",
-   "enonce": "Le complémentaire de <span class=\"arithmatex\">\\(A\\cup B\\)<\/span> signifie : A ni <span class=\"arithmatex\">\\(A\\)<\/span> ni <span class=\"arithmatex\">\\(B\\)<\/span>, B <span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span>, C <span class=\"arithmatex\">\\(A\\)<\/span> ou <span class=\"arithmatex\">\\(B\\)<\/span>, D pas <span class=\"arithmatex\">\\(A\\)<\/span> seulement.",
-   "contexte": [
-    "<strong>Q3.<\/strong> <span class=\"arithmatex\">\\(A\\cap B\\)<\/span> signifie : A <span class=\"arithmatex\">\\(A\\)<\/span> ou <span class=\"arithmatex\">\\(B\\)<\/span>, B <span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span>, C pas <span class=\"arithmatex\">\\(A\\)<\/span>, D pas <span class=\"arithmatex\">\\(B\\)<\/span>.",
-    "<strong>Q4.<\/strong> <span class=\"arithmatex\">\\(A\\cup B\\)<\/span> signifie : A <span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span>, B ni <span class=\"arithmatex\">\\(A\\)<\/span> ni <span class=\"arithmatex\">\\(B\\)<\/span>, C <span class=\"arithmatex\">\\(A\\)<\/span> ou <span class=\"arithmatex\">\\(B\\)<\/span>, D seulement <span class=\"arithmatex\">\\(A\\)<\/span>."
+   "type": "qcm",
+   "enonce": "<span class=\"arithmatex\">\\(x^2=49\\)<\/span> a pour solutions :",
+   "contexte": [],
+   "choix": [
+    "<span class=\"arithmatex\">\\(7\\)<\/span>",
+    "<span class=\"arithmatex\">\\(-7\\text{ et }7\\)<\/span>",
+    "<span class=\"arithmatex\">\\(49\\)<\/span>",
+    "<span class=\"arithmatex\">\\(24{,}5\\)<\/span>"
    ],
-   "choix": [],
-   "bonne": null,
-   "corrige": "<strong class=\"auto-resultat\">réponse A<\/strong>.",
+   "bonne": 1,
+   "corrige": "(retour N11)",
    "methode": "Pour chaque question, repérer si elle porte sur une lecture, une fréquence ou une traduction logique."
   },
   {
    "id": "N17-D6",
    "serie": "D",
    "theme": "Type épreuve anticipée – QCM tableaux",
-   "type": "flash",
-   "enonce": "Une fréquence est : A <span class=\"arithmatex\">\\(&gt;1\\)<\/span>, B négative, C entre <span class=\"arithmatex\">\\(0\\)<\/span> et <span class=\"arithmatex\">\\(1\\)<\/span>, D un entier.",
+   "type": "qcm",
+   "enonce": "<span class=\"arithmatex\">\\(A(1\\,;\\,2)\\)<\/span>, <span class=\"arithmatex\">\\(B(4\\,;\\,6)\\)<\/span> : <span class=\"arithmatex\">\\(AB=\\)<\/span>",
    "contexte": [],
-   "choix": [],
-   "bonne": null,
-   "corrige": "<strong class=\"auto-resultat\">réponse C<\/strong>.",
+   "choix": [
+    "<span class=\"arithmatex\">\\(5\\)<\/span>",
+    "<span class=\"arithmatex\">\\(7\\)<\/span>",
+    "<span class=\"arithmatex\">\\(25\\)<\/span>",
+    "<span class=\"arithmatex\">\\(\\sqrt7\\)<\/span>"
+   ],
+   "bonne": 0,
+   "corrige": "(retour N15)",
    "methode": "Pour chaque question, repérer si elle porte sur une lecture, une fréquence ou une traduction logique."
   }
  ]

@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — lire des variations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "On sait que <span class=\"arithmatex\">\\(f\\)<\/span> est croissante sur <span class=\"arithmatex\">\\([-2;1]\\)<\/span>, décroissante sur <span class=\"arithmatex\">\\([1;4]\\)<\/span>, avec <span class=\"arithmatex\">\\(f(-2)=0\\)<\/span>, <span class=\"arithmatex\">\\(f(1)=5\\)<\/span>, <span class=\"arithmatex\">\\(f(4)=2\\)<\/span>. Répondre rapidement.",
+   "consigne": "Notions des chapitres précédents. Répondre rapidement ; seul le résultat compte.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N12-A1",
    "serie": "A",
-   "theme": "Réactivation — lire des variations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner le maximum de <span class=\"arithmatex\">\\(f\\)<\/span> sur <span class=\"arithmatex\">\\([-2;4]\\)<\/span>.",
+   "enonce": "La fonction carré est-elle croissante ou décroissante sur <span class=\"arithmatex\">\\(]-\\infty\\,;\\,0]\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Le maximum vaut <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>.",
-   "methode": "Un tableau de variations donne des sens de variation, des comparaisons et parfois des extremums."
+   "corrige": "<strong class=\"auto-resultat\">décroissante<\/strong> (N11 : fonction carré)",
+   "methode": "Q3 : on multiplie les trois membres par <span class=\"arithmatex\">\\(3\\)<\/span>, puis on ajoute <span class=\"arithmatex\">\\(1\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(3x-6=0\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N12-A2",
    "serie": "A",
-   "theme": "Réactivation — lire des variations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour quelles valeurs de <span class=\"arithmatex\">\\(x\\)<\/span> ce maximum est-il atteint ?",
+   "enonce": "Donner le sens de variation de <span class=\"arithmatex\">\\(f(x)=-3x+7\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Il est atteint pour <span class=\"arithmatex\">\\(\\boxed{x=1}\\)<\/span>.",
-   "methode": "Un tableau de variations donne des sens de variation, des comparaisons et parfois des extremums."
+   "corrige": "<strong class=\"auto-resultat\">décroissante<\/strong> (N10 : pente négative)",
+   "methode": "Q3 : on multiplie les trois membres par <span class=\"arithmatex\">\\(3\\)<\/span>, puis on ajoute <span class=\"arithmatex\">\\(1\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(3x-6=0\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N12-A3",
    "serie": "A",
-   "theme": "Réactivation — lire des variations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner le minimum de <span class=\"arithmatex\">\\(f\\)<\/span> sur <span class=\"arithmatex\">\\([-2;4]\\)<\/span>.",
+   "enonce": "Sachant que <span class=\"arithmatex\">\\(2\\leqslant x\\leqslant5\\)<\/span>, encadrer <span class=\"arithmatex\">\\(3x+1\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Le minimum vaut <span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span>.",
-   "methode": "Un tableau de variations donne des sens de variation, des comparaisons et parfois des extremums."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7\\leqslant3x+1\\leqslant16}\\)<\/span> (N02 : encadrement)",
+   "methode": "Q3 : on multiplie les trois membres par <span class=\"arithmatex\">\\(3\\)<\/span>, puis on ajoute <span class=\"arithmatex\">\\(1\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(3x-6=0\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N12-A4",
    "serie": "A",
-   "theme": "Réactivation — lire des variations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Comparer <span class=\"arithmatex\">\\(f(0)\\)<\/span> et <span class=\"arithmatex\">\\(f(1)\\)<\/span>.",
+   "enonce": "Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> l'expression <span class=\"arithmatex\">\\(\\dfrac{x+2}{3x-6}\\)<\/span> n'est-elle pas définie ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Comme <span class=\"arithmatex\">\\(0&lt;1\\)<\/span> et <span class=\"arithmatex\">\\(f\\)<\/span> est croissante sur <span class=\"arithmatex\">\\([-2;1]\\)<\/span>, <span class=\"arithmatex\">\\(\\boxed{f(0)&lt;f(1)}\\)<\/span>.",
-   "methode": "Un tableau de variations donne des sens de variation, des comparaisons et parfois des extremums."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=2}\\)<\/span> (N05 : valeur interdite)",
+   "methode": "Q3 : on multiplie les trois membres par <span class=\"arithmatex\">\\(3\\)<\/span>, puis on ajoute <span class=\"arithmatex\">\\(1\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(3x-6=0\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N12-A5",
    "serie": "A",
-   "theme": "Réactivation — lire des variations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Comparer <span class=\"arithmatex\">\\(f(2)\\)<\/span> et <span class=\"arithmatex\">\\(f(4)\\)<\/span>.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(15\\,\\%\\)<\/span> de <span class=\"arithmatex\">\\(80\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Comme <span class=\"arithmatex\">\\(2&lt;4\\)<\/span> et <span class=\"arithmatex\">\\(f\\)<\/span> est décroissante sur <span class=\"arithmatex\">\\([1;4]\\)<\/span>, <span class=\"arithmatex\">\\(\\boxed{f(2)&gt;f(4)}\\)<\/span>.",
-   "methode": "Un tableau de variations donne des sens de variation, des comparaisons et parfois des extremums."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{12}\\)<\/span> (pourcentage d'une quantité)",
+   "methode": "Q3 : on multiplie les trois membres par <span class=\"arithmatex\">\\(3\\)<\/span>, puis on ajoute <span class=\"arithmatex\">\\(1\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(3x-6=0\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N12-A6",
    "serie": "A",
-   "theme": "Réactivation — lire des variations",
+   "theme": "Réactivation : notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Peut-on affirmer que <span class=\"arithmatex\">\\(f(3)=3\\)<\/span> ?",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\dfrac34-\\dfrac16\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{non}}\\)<\/span> : les variations ne donnent pas cette valeur exacte.",
-   "methode": "Un tableau de variations donne des sens de variation, des comparaisons et parfois des extremums."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac7{12}}\\)<\/span> (calcul fractionnaire)",
+   "methode": "Q3 : on multiplie les trois membres par <span class=\"arithmatex\">\\(3\\)<\/span>, puis on ajoute <span class=\"arithmatex\">\\(1\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(3x-6=0\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N12-B1",
@@ -334,6 +334,40 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    ],
    "bonne": 2,
    "corrige": "<span class=\"arithmatex\">\\((x+1)^2\\geq0\\)<\/span>, donc le minimum est <span class=\"arithmatex\">\\(4\\)<\/span>.",
+   "methode": "En QCM de variations, vérifier la nature de la réponse : image, antécédent, sens de variation ou encadrement."
+  },
+  {
+   "id": "N12-D5",
+   "serie": "D",
+   "theme": "Type épreuve anticipée — QCM",
+   "type": "qcm",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2-4x\\)<\/span> : <span class=\"arithmatex\">\\(f(3)=\\)<\/span>",
+   "contexte": [],
+   "choix": [
+    "<span class=\"arithmatex\">\\(-3\\)<\/span>",
+    "<span class=\"arithmatex\">\\(21\\)<\/span>",
+    "<span class=\"arithmatex\">\\(3\\)<\/span>",
+    "<span class=\"arithmatex\">\\(-9\\)<\/span>"
+   ],
+   "bonne": 0,
+   "corrige": "(retour N09)",
+   "methode": "En QCM de variations, vérifier la nature de la réponse : image, antécédent, sens de variation ou encadrement."
+  },
+  {
+   "id": "N12-D6",
+   "serie": "D",
+   "theme": "Type épreuve anticipée — QCM",
+   "type": "qcm",
+   "enonce": "Point de la droite <span class=\"arithmatex\">\\(y=2x-1\\)<\/span> :",
+   "contexte": [],
+   "choix": [
+    "<span class=\"arithmatex\">\\((1\\,;\\,2)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((2\\,;\\,3)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((3\\,;\\,4)\\)<\/span>",
+    "<span class=\"arithmatex\">\\((0\\,;\\,1)\\)<\/span>"
+   ],
+   "bonne": 1,
+   "corrige": "(retour N08)",
    "methode": "En QCM de variations, vérifier la nature de la réponse : image, antécédent, sens de variation ou encadrement."
   }
  ]
