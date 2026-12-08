@@ -57,4 +57,6 @@ Corrigés destinés aux élèves, classés par notion.
 - [Corrigé parcours guidé N07 — Fiche 1 — Un vecteur, c'est un déplacement](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1_CORRIGE.pdf)
 - [Corrigé parcours guidé N07 — Fiche 2 — Additionner des vecteurs](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2_CORRIGE.pdf)
 - [Corrigé parcours guidé N07 — Fiche 3 — Coordonnées d'un vecteur](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3_CORRIGE.pdf)
+- [Corrigé parcours guidé N07 — Fiche 4 — Norme, distance et milieu](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_4_CORRIGE.pdf)
+- [Corrigé parcours guidé N07 — Fiche 5 — Colinéarité, alignement, parallélisme](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_5_CORRIGE.pdf)
 <!-- AUTO-DOCS:END -->
