@@ -33,6 +33,22 @@ Une fonction associe une grandeur de départ à une grandeur d’arrivée. Les r
 - ⚡ [Automatismes N09 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N09-fonctions-registres.md)
 <!-- AUTOMATISMES-WEB:END -->
 
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Comprendre et calculer](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_1.pdf) : Lire le langage des fonctions, calculer des images et rechercher des antécédents.
+- 📝 [Fiche 2 — Lire et exploiter une courbe](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_2.pdf) : Lire images et antécédents sur une courbe et vérifier l’appartenance d’un point.
+- 📝 [Fiche 3 — Déterminer un domaine](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_3.pdf) : Déterminer et représenter les domaines simples des quotients et racines carrées.
+- 📝 [Fiche 4 — Changer de registre](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_4.pdf) : Traduire des programmes de calcul et Python, construire des tableaux et placer les points.
+- 📝 [Fiche passerelle — Choisir le bon registre](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_5.pdf) : Choisir une méthode, justifier une réponse et vérifier la cohérence de représentations.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
+
 ## Notions essentielles
 
 !!! essentiel ""
