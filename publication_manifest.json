@@ -194,6 +194,13 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N08_DROITES_DU_PLAN.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N08_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N08_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N08_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N08_FICHE_4.pdf",
+        "PARCOURS_GUIDE_N08_FICHE_5.pdf"
       ]
     },
     "N09": {

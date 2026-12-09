@@ -37,6 +37,22 @@ Une droite peut être décrite par un point, une direction, une pente ou une éq
 - ⚡ [Automatismes N08 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N08-droites-equations.md)
 <!-- AUTOMATISMES-WEB:END -->
 
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Reconnaître et décrire une droite](../parcours-guide/PARCOURS_GUIDE_N08_FICHE_1.pdf) : lire un vecteur directeur, relier équation et direction, reconnaître une droite verticale ou horizontale, tester l'appartenance d'un point.
+- 📝 [Fiche 2 — Construire une équation cartésienne](../parcours-guide/PARCOURS_GUIDE_N08_FICHE_2.pdf) : calculer le vecteur entre deux points, utiliser le déterminant pour écrire une équation cartésienne, vérifier qu'une équation convient.
+- 📝 [Fiche 3 — Équation réduite et pente](../parcours-guide/PARCOURS_GUIDE_N08_FICHE_3.pdf) : passer d'une équation cartésienne à la forme réduite, lire pente et ordonnée à l'origine, calculer une pente et revenir à la forme cartésienne.
+- 📝 [Fiche 4 — Alignement, parallélisme, intersection](../parcours-guide/PARCOURS_GUIDE_N08_FICHE_4.pdf) : justifier l'alignement avec le déterminant, reconnaître le parallélisme, puis trouver une intersection de deux droites sécantes.
+- 📝 [Fiche passerelle — Choisir la bonne méthode](../parcours-guide/PARCOURS_GUIDE_N08_FICHE_5.pdf) : choisir entre substitution, déterminant et résolution d'équations, puis justifier seul sa stratégie pour retrouver la classe.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
+
 ## Notions essentielles
 
 !!! essentiel ""
