@@ -34,10 +34,10 @@ hide:
   <div class="maths-news-box">
     <h3>🆕 Nouveautés</h3>
     <ul class="maths-news-list">
+      <li><span class="maths-news-date">09/12</span><span><strong>Parcours guidé</strong> : <a href="notions/N08-droites-equations/#parcours-guide">N08 Droites et équations dans le plan</a></span></li>
       <li><span class="maths-news-date">08/12</span><span><strong>Corrigés du parcours guidé</strong> : <a href="notions/N07-vecteurs-du-plan/#parcours-guide">N07 Vecteurs du plan</a></span></li>
       <li><span class="maths-news-date">04/12</span><span><strong>Corrigé du TD</strong> : <a href="notions/N07-vecteurs-du-plan/">N07 Vecteurs du plan</a></span></li>
       <li><span class="maths-news-date">03/12</span><span><strong>Corrigés du parcours guidé</strong> : <a href="notions/N07-vecteurs-du-plan/#parcours-guide">N07 Vecteurs du plan</a></span></li>
-      <li><span class="maths-news-date">02/12</span><span><strong>Devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
     </ul>
   </div>
   <div class="maths-news-box maths-news-box--revise">
