@@ -83,7 +83,7 @@ markdown_extensions:
       generic: true
 extra_css:
   - stylesheets/level-navigation.css?v=2026-12-06
-  - stylesheets/extra.css?v=2026-11-15c
+  - stylesheets/extra.css?v=2026-12-10
   - stylesheets/automatismes.css?v=2026-11-11d
 extra_javascript:
   - javascripts/level-navigation.js?v=2026-12-06

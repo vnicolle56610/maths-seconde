@@ -40,6 +40,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import filecmp
+import html
 import re
 import shutil
 import subprocess
@@ -625,9 +626,96 @@ def mettre_a_jour_accueil(devoirs: list[DevoirBlanc], aujourd_hui: dt.date, rapp
     if not ACCUEIL_PATH.is_file():
         return
     texte = ACCUEIL_PATH.read_text(encoding="utf-8")
-    if ZONE_START not in texte:
-        return
-    ecrire_si_change(ACCUEIL_PATH, remplacer_zone(texte, contenu_accueil(devoirs, aujourd_hui), None), rapport, dry_run)
+    if ZONE_START in texte:
+        texte = remplacer_zone(texte, contenu_accueil(devoirs, aujourd_hui), None)
+    debut, fin = "<!-- AUTO-NOW:START -->", "<!-- AUTO-NOW:END -->"
+    if debut in texte or fin in texte:
+        if texte.count(debut) != 1 or texte.count(fin) != 1 or texte.index(fin) < texte.index(debut):
+            raise ValueError("zone AUTO-NOW mal formée")
+        avant, reste = texte.split(debut)
+        _, apres = reste.split(fin)
+        texte = f"{avant}{debut}\n{contenu_travail_du_moment(devoirs, aujourd_hui)}\n{fin}{apres}"
+    ecrire_si_change(ACCUEIL_PATH, texte, rapport, dry_run)
+
+
+def contenu_travail_du_moment(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) -> str:
+    """Accès directs depuis l'accueil, exclusivement vers les ressources déjà publiées.
+
+    Les notions sont celles de la prochaine évaluation annoncée : elles ne sont
+    jamais présentées comme le chapitre actuellement enseigné. La régénération
+    suit le même calendrier et les mêmes états que la rubrique de préparation.
+    """
+    prochains = sorted(
+        (d for d in devoirs if d.etat not in ("non_publie", SANS_DEVOIR_BLANC) and d.date >= aujourd_hui),
+        key=lambda d: d.date,
+    )
+    lignes = [
+        '<section class="maths-now" id="en-ce-moment" aria-labelledby="travail-du-moment">',
+        '  <h2 id="travail-du-moment">En ce moment</h2>',
+    ]
+    if not prochains:
+        return "\n".join(lignes + [
+            '  <p>Choisissez une notion à reprendre ou un entraînement court.</p>',
+            '  <div class="maths-actions">',
+            '    <a class="maths-button" href="#acces-rapide">Retrouver les cours et TD</a>',
+            '    <a class="maths-now-link" href="automatismes/">Faire des automatismes</a>',
+            '  </div>',
+            '</section>',
+        ])
+    prochain = prochains[0]
+    preparation = f"{RUBRIQUE}/#{prochain.ancre}"
+    lignes += [
+        '  <div class="maths-now-grid">',
+        '    <div class="maths-now-evaluation">',
+        '      <p class="maths-now-label">Prochaine évaluation</p>',
+        f'      <h3>{html.escape(prochain.titre)}</h3>',
+        f'      <p class="maths-now-date">{html.escape(prochain.libelle_date())}</p>',
+        f'      <p class="maths-now-meta">{html.escape(prochain.duree)} · Calculatrice {html.escape(prochain.calculatrice)}</p>',
+        '      <div class="maths-now-actions">',
+    ]
+    # L'état « annonce » ne doit jamais exposer de PDF encore non publié.
+    if prochain.sujet in prochain.fichiers_publies and destination(prochain, prochain.sujet).is_file():
+        lien = f"{RUBRIQUE}/{prochain.annee_scolaire}/{prochain.sujet}"
+        lignes.append(f'        <a class="maths-button" href="{html.escape(lien, quote=True)}">Ouvrir le devoir blanc</a>')
+    else:
+        lignes.append(f'        <a class="maths-button" href="{preparation}">Voir la préparation</a>')
+    lignes += [
+        f'        <a class="maths-now-link" href="{preparation}">Savoir quoi réviser →</a>',
+        '      </div>',
+    ]
+    if prochain.corrige in prochain.fichiers_publies and destination(prochain, prochain.corrige).is_file():
+        lien = f"{RUBRIQUE}/{prochain.annee_scolaire}/{prochain.corrige}"
+        lignes.append(f'      <p class="maths-now-note"><a href="{html.escape(lien, quote=True)}">Corrigé et auto-évaluation</a> — après avoir cherché.</p>')
+    elif prochain.etat == "sujet" and prochain.corrige_prevu:
+        lignes.append(f'      <p class="maths-now-note">Corrigé prévu le {date_longue(prochain.corrige_prevu)}.</p>')
+    elif prochain.etat == "annonce" and prochain.sujet_prevu:
+        lignes.append(f'      <p class="maths-now-note">Devoir blanc prévu le {date_longue(prochain.sujet_prevu)}.</p>')
+    lignes += [
+        '    </div>',
+        '    <div class="maths-now-revisions">',
+        '      <p class="maths-now-label">Notions à réviser</p>',
+        '      <ul class="maths-now-topics">',
+    ]
+    for code in prochain.notions:
+        page = page_notion(code)
+        if page is None:
+            continue
+        titre = re.sub(r"^N\d{2}\s*[—–-]\s*", "", titre_notion(page))
+        lien = f"notions/{page.stem}/"
+        lignes += [
+            '        <li>',
+            f'          <a class="maths-now-topic" href="{lien}">{html.escape(titre)}</a>',
+            '          <div class="maths-now-resources">',
+            f'            <a href="{lien}#documents" aria-label="Cours et TD : {html.escape(titre, quote=True)}">Cours et TD</a>',
+        ]
+        exercices = sorted((DOCS_ROOT / "automatismes").glob(f"qcm-{code}-*.md"))
+        if len(exercices) == 1:
+            lignes.append(f'            <a href="automatismes/{exercices[0].stem}/" aria-label="Entraînement court : {html.escape(titre, quote=True)}">Entraînement court</a>')
+        if "](../parcours-guide/" in page.read_text(encoding="utf-8"):
+            lignes.append(f'            <a href="{lien}#parcours-guide" aria-label="Parcours guidé : {html.escape(titre, quote=True)}">Parcours guidé</a>')
+        lignes += ['          </div>', '        </li>']
+    lignes += ['      </ul>', '    </div>', '  </div>', '</section>']
+    return "\n".join(lignes)
 
 
 def verifier_calendrier(devoirs: list[DevoirBlanc], aujourd_hui: dt.date, rapport: Rapport) -> None:

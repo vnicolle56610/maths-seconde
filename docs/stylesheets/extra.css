@@ -780,3 +780,59 @@
   .carte-progression-cadre.carte-ouverte { display: block; }
   .carte-progression-cadre.carte-ouverte .carte-progression { width: 210vw; margin: 0; }
 }
+
+/* Accueil : travail du moment et accès sur téléphone — 10/12/2026. */
+.maths-now {
+  margin: 0 0 1.1rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid #c9ded1;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(13, 27, 42, .05);
+  scroll-margin-top: 5rem;
+}
+.maths-home .maths-now h2 {
+  margin: 0 0 .85rem;
+  color: var(--maths-ink);
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.maths-now-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 1.4rem; align-items: start; }
+.maths-now-evaluation { padding: .9rem 1rem; border-radius: .75rem; background: var(--maths-green-soft); }
+.maths-now-label { margin: 0 0 .4rem !important; color: var(--maths-green); font-size: .73rem; font-weight: 800; text-transform: uppercase; letter-spacing: .045em; }
+.maths-home .maths-now h3 { margin: 0; color: var(--maths-ink); font-size: 1.15rem; font-weight: 800; line-height: 1.3; }
+.maths-now-date { margin: .25rem 0 !important; color: var(--maths-ink); font-size: .95rem; }
+.maths-now-meta, .maths-now-note { margin: .35rem 0 0 !important; color: var(--maths-muted); font-size: .76rem; line-height: 1.5; }
+.maths-now-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .8rem; margin-top: .65rem; }
+.maths-now-actions .maths-button { min-height: 44px; padding: .6rem .8rem; font-size: .8rem; }
+.maths-now-link { display: inline-flex; align-items: center; min-height: 38px; color: var(--maths-green) !important; font-size: .8rem; font-weight: 700; }
+.maths-home .maths-now-topics { margin: 0 !important; padding: 0 !important; list-style: none; }
+.maths-now-topics > li { margin: 0 !important; padding: .5rem 0; border-top: 1px solid var(--maths-border); }
+.maths-now-topics > li:first-child { padding-top: 0; border-top: 0; }
+.maths-now-topic { color: var(--maths-ink) !important; font-size: .95rem; font-weight: 750; }
+.maths-now-resources { display: flex; flex-wrap: wrap; gap: 0 .85rem; }
+.maths-now-resources a { display: inline-flex; align-items: center; min-height: 34px; color: var(--maths-green) !important; font-size: .76rem; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.maths-now a:focus-visible { outline: 3px solid var(--maths-green); outline-offset: 3px; }
+@media (max-width: 760px) {
+  .maths-now-grid { grid-template-columns: 1fr; gap: .9rem; }
+}
+@media (max-width: 640px) {
+  .md-main__inner:has(.maths-home) { margin-top: .65rem; }
+  .maths-brand { margin: .2rem 0 .8rem; }
+  .maths-brand p:last-child { font-size: .82rem; line-height: 1.4; }
+  .maths-now { padding: .85rem; }
+  .maths-home .maths-now h2 { font-size: 1.15rem; margin-bottom: .65rem; }
+  .maths-now-evaluation { padding: .75rem; }
+  .maths-hero { grid-template-columns: minmax(0, 1fr) 112px; gap: .85rem; padding: .85rem; border-radius: 1rem; }
+  .maths-hero h2 { font-size: 1rem; white-space: normal; }
+  .maths-hero p { font-size: .8rem; line-height: 1.5; }
+  .maths-hero .maths-actions { gap: .5rem; margin-top: .65rem; }
+  .maths-hero .maths-button { min-height: 44px; padding: .55rem .65rem; font-size: .76rem; }
+  .maths-hero .maths-link-button { min-height: 34px; font-size: .76rem; }
+  .maths-illustration { align-self: center; }
+}
+@media (max-width: 360px) {
+  .maths-hero { grid-template-columns: 1fr; }
+  .maths-illustration { width: 112px; }
+}
