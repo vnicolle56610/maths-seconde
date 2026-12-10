@@ -1211,6 +1211,11 @@ def update_notion_pages(
                 updated_text = replace_parcours_zone(
                     updated_text, parcours_content, newline
                 )
+            # Les pages existantes sont activées par la migration dédiée ;
+            # une publication inchangée ne réécrit pas les anciennes pages.
+            if "<!-- CHOIX-RESSOURCES:START -->" in updated_text or not original_bytes:
+                from guider_ressources import actualiser_orientation
+                updated_text = actualiser_orientation(updated_text, markdown_page)
         except ValueError as error:
             report.warnings.append(f"{markdown_page}: {error}")
             continue

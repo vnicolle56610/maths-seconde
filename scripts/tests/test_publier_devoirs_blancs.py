@@ -158,7 +158,7 @@ class SansDevoirBlancTest(unittest.TestCase):
             sujet_prevu=None, corrige_prevu=None, etat="sujet",
         )
         index = pdb.contenu_index([*devoirs, mt2], jour)
-        self.assertLess(index.index("### Mini-test 2"), index.index("### Mini-test 1"))
+        self.assertLess(index.index("Mini-test 2"), index.index("Mini-test 1"))
 
     def test_rien_tant_que_apres_non_publie(self) -> None:
         jour = dt.date(2026, 11, 16)

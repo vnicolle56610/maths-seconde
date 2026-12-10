@@ -83,9 +83,10 @@ markdown_extensions:
       generic: true
 extra_css:
   - stylesheets/level-navigation.css?v=2026-12-06
-  - stylesheets/extra.css?v=2026-12-10
+  - stylesheets/extra.css?v=2026-12-10-p3
   - stylesheets/automatismes.css?v=2026-11-11d
 extra_javascript:
+  - javascripts/archives-evaluations.js?v=2026-12-10
   - javascripts/level-navigation.js?v=2026-12-06
   - javascripts/pdf-new-tab.js
   - javascripts/toutatice-header.js

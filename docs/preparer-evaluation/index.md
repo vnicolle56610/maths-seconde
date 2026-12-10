@@ -38,7 +38,12 @@ Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md) · [N08
 
 Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
 
-### DS1 — mardi 24 novembre 2026 {#ds1-2026-2027}
+<details class="evaluation-archive" id="ds1-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">DS1 — mardi 24 novembre 2026</span>
+<span class="evaluation-archive-notions">N02 — Nombres réels, intervalles et valeur absolue · N03 — Arithmétique · N04 — Calcul littéral · N05 — Équations et inéquations</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
 
 **Devoir surveillé · 50 min · calculatrice interdite**  
 Notions : [N02 — Nombres réels, intervalles et valeur absolue](../notions/N02-nombres-reels-intervalles.md) · [N03 — Arithmétique](../notions/N03-arithmetique.md) · [N04 — Calcul littéral](../notions/N04-calcul-litteral.md) · [N05 — Équations et inéquations](../notions/N05-equations-inequations.md)
@@ -54,7 +59,14 @@ Notions : [N02 — Nombres réels, intervalles et valeur absolue](../notions/N02
 
 > La fiche de reprise travaille l'erreur la plus fréquente du DS : perdre une solution en divisant par une expression qui contient x. Quand le même facteur est dans les deux membres, je transpose tout à gauche, je factorise, puis j'utilise le produit nul. Ne lisez le corrigé qu'après avoir cherché.
 
-### Mini-test 2 — mercredi 4 ou jeudi 5 novembre 2026 {#mt2-2026-2027}
+</details>
+
+<details class="evaluation-archive" id="mt2-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">Mini-test 2 — mercredi 4 ou jeudi 5 novembre 2026</span>
+<span class="evaluation-archive-notions">N04 — Calcul littéral</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N04 — Calcul littéral](../notions/N04-calcul-litteral.md)
@@ -71,7 +83,14 @@ Notions : [N04 — Calcul littéral](../notions/N04-calcul-litteral.md)
 
 > Quelle fiche prendre ? Faites d'abord le recto, commun à tous, puis le verso du parcours indiqué en classe. Si vous n'étiez pas là, commencez par R et passez au parcours suivant si c'est facile. Ne lisez le corrigé qu'après avoir cherché.
 
-### Mini-test 1 — lundi 28 septembre 2026 {#mt1-2026-2027}
+</details>
+
+<details class="evaluation-archive" id="mt1-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">Mini-test 1 — lundi 28 septembre 2026</span>
+<span class="evaluation-archive-notions">N02 — Nombres réels, intervalles et valeur absolue · N03 — Arithmétique</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N02 — Nombres réels, intervalles et valeur absolue](../notions/N02-nombres-reels-intervalles.md) · [N03 — Arithmétique](../notions/N03-arithmetique.md)
@@ -86,4 +105,6 @@ Pas de devoir blanc pour cette évaluation.
 - 👥 Pour les enseignants : [présentation du dispositif (3 pages)](2026-2027/apres-mt1/PRESENTATION_REMEDIATION_MT1_2nde.pdf)
 
 > Pour vous entraîner : faites le sujet de l'autre version que la vôtre, en 30 minutes, sans calculatrice, puis corrigez-vous avec le corrigé. Pour retravailler : faites d'abord le recto de la fiche (commun à tous), puis le verso du parcours indiqué en classe ; si vous n'avez pas de parcours, commencez par D. Ne lisez le corrigé qu'après avoir cherché. Les questions sur la distance et la preuve reviennent au DS1.
+
+</details>
 <!-- AUTO-EVAL:END -->

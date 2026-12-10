@@ -502,7 +502,22 @@ def contenu_index(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) -> str:
             "",
         ]
         for devoir in passes:
-            lignes += lignes_entree(devoir, aujourd_hui)
+            notions = []
+            for code in devoir.notions:
+                page = page_notion(code)
+                notions.append(titre_notion(page) if page else code)
+            lignes += [
+                f'<details class="evaluation-archive" id="{devoir.ancre}" markdown="1">',
+                '<summary>',
+                f'<span class="evaluation-archive-title">{html.escape(devoir.titre)} — {html.escape(devoir.libelle_date(avec_annee=True))}</span>',
+                f'<span class="evaluation-archive-notions">{html.escape(" · ".join(notions))}</span>',
+                '<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>',
+                '</summary>',
+                '',
+                *lignes_entree(devoir, aujourd_hui)[2:],
+                '</details>',
+                '',
+            ]
     return "\n".join(lignes).rstrip("\n")
 
 
@@ -593,7 +608,9 @@ def mettre_a_jour_notions(devoirs: list[DevoirBlanc], aujourd_hui: dt.date, rapp
                     )
         texte = page.read_text(encoding="utf-8")
         contenu = "\n".join(lignes) if lignes else None
-        ecrire_si_change(page, remplacer_zone(texte, contenu, AUTO_DOCS_END), rapport, dry_run)
+        from guider_ressources import actualiser_orientation
+        nouveau = remplacer_zone(texte, contenu, AUTO_DOCS_END)
+        ecrire_si_change(page, actualiser_orientation(nouveau, page), rapport, dry_run)
 
 
 def contenu_accueil(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) -> str:

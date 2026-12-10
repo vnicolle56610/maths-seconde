@@ -11,6 +11,24 @@ description: Révisions de fin de Seconde pour réinvestir les acquis essentiels
 </nav>
 <!-- NOTION-NAV:END -->
 
+<!-- CHOIX-RESSOURCES:START -->
+<nav class="notion-work" aria-labelledby="choisir-mon-travail">
+  <h2 id="choisir-mon-travail">Par où commencer ?</h2>
+  <div class="notion-work-grid">
+    <a class="notion-work-card" href="../../cours/COURS_N20_SYNTHESE_ANNUELLE_TRANSITION_PREMIERE.pdf">
+      <strong>Je découvre</strong>
+      <span class="notion-work-advice">Lire le cours et ses exemples.</span>
+      <span class="notion-work-action">Ouvrir le cours <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="../../automatismes/qcm-N20-synthese-annuelle-transition-premiere/">
+      <strong>Je m’entraîne</strong>
+      <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
+      <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</nav>
+<!-- CHOIX-RESSOURCES:END -->
+
 La synthèse annuelle reprend les outils essentiels de Seconde dans des exercices transversaux. Les ressources font réactiver calcul, fonctions, géométrie, statistiques et probabilités selon les besoins. L’objectif est de consolider les méthodes installées pendant l’année et d’aborder la Première avec des repères plus stables.
 
 ## Objectifs

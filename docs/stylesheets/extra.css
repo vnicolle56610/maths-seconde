@@ -836,3 +836,46 @@
   .maths-hero { grid-template-columns: 1fr; }
   .maths-illustration { width: 112px; }
 }
+
+/* Aiguillage par besoin et archives des évaluations — 10/12/2026. */
+.notion-work { padding: .9rem; margin: 1.1rem 0; border: 1px solid #c9ded1; border-radius: .85rem; background: #f7fbf8; }
+.md-typeset .notion-work h2 { margin: 0 0 .7rem; font-size: 1.05rem; font-weight: 750; color: var(--maths-ink); }
+.notion-work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.md-typeset a.notion-work-card { display: flex; flex-direction: column; min-width: 0; padding: .8rem; border: 1px solid #dce5df; border-radius: .65rem; background: #fff; color: var(--maths-ink); text-decoration: none; transition: border-color .15s, background-color .15s; }
+.md-typeset a.notion-work-card:hover { border-color: var(--maths-green); background: #f0f8f2; }
+.notion-work-card strong { display: block; font-size: .88rem; line-height: 1.35; }
+.notion-work-advice { display: block; margin: .35rem 0 .55rem; color: var(--maths-muted); font-size: .76rem; line-height: 1.45; }
+.notion-work-action { display: block; margin-top: auto; color: #117844; font-size: .76rem; font-weight: 700; }
+.notion-work-card:focus-visible, .evaluation-archive > summary:focus-visible { outline: 3px solid #147c4b; outline-offset: 3px; }
+.md-typeset details.evaluation-archive { margin: .8rem 0; padding: 0 1rem .7rem; border: 1px solid #d7e2dc; border-radius: .75rem; background: #fff; box-shadow: none; font-size: .8rem; overflow: visible; }
+.md-typeset details.evaluation-archive:not([open]) { padding-bottom: 0; }
+.md-typeset .evaluation-archive > summary { position: relative; margin: 0 -1rem; padding: .9rem 2.4rem .9rem 1rem; border: 0; border-radius: .75rem; background: #f4f8f5; color: var(--maths-ink); cursor: pointer; list-style: none; }
+.md-typeset .evaluation-archive > summary::-webkit-details-marker { display: none; }
+.md-typeset .evaluation-archive > summary::before { display: none; }
+.md-typeset .evaluation-archive > summary::after { position: absolute; top: .8rem; right: 1rem; content: '+'; width: auto; height: auto; margin: 0; padding: 0; color: #117844; font-size: 1.2rem; background: none; mask: none; -webkit-mask: none; transform: none; }
+.md-typeset .evaluation-archive[open] > summary::after { content: '−'; transform: none; }
+.evaluation-archive-title, .evaluation-archive-notions, .evaluation-archive-hint { display: block; }
+.evaluation-archive-title { font-size: .9rem; font-weight: 750; }
+.evaluation-archive-notions { margin-top: .35rem; color: var(--maths-muted); font-size: .74rem; font-weight: 400; line-height: 1.5; }
+.evaluation-archive-hint { margin-top: .4rem; color: #117844; font-size: .72rem; font-weight: 650; }
+.evaluation-archive { scroll-margin-top: 6rem; }
+@media (max-width: 640px) {
+  .notion-nav { gap: .5rem; }
+  .notion-nav__btn { padding-inline: .55rem; gap: .4rem; }
+  .notion-nav__icon { width: 1.4rem; height: 1.4rem; }
+  .notion-nav__text small { font-size: .56rem; letter-spacing: .02em; word-break: normal; overflow-wrap: normal; }
+  .notion-work { padding: .65rem; }
+  .notion-work-grid { gap: .5rem; }
+  .md-typeset a.notion-work-card { padding: .65rem; }
+  .notion-work-card strong { font-size: .8rem; }
+  .notion-work-advice, .notion-work-action { font-size: .7rem; }
+}
+@media (max-width: 350px) {
+  .notion-work-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset a.notion-work-card { transition: none; } }
+@media print {
+  .notion-work { display: none; }
+  .md-typeset details.evaluation-archive { box-shadow: none; break-inside: auto; }
+  .evaluation-archive-hint { display: none; }
+}

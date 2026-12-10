@@ -12,6 +12,24 @@ description: Cours et exercices de Seconde sur les fonctions affines, le coeffic
 </nav>
 <!-- NOTION-NAV:END -->
 
+<!-- CHOIX-RESSOURCES:START -->
+<nav class="notion-work" aria-labelledby="choisir-mon-travail">
+  <h2 id="choisir-mon-travail">Par où commencer ?</h2>
+  <div class="notion-work-grid">
+    <a class="notion-work-card" href="../../cours/COURS_N10_FONCTIONS_AFFINES.pdf">
+      <strong>Je découvre</strong>
+      <span class="notion-work-advice">Lire le cours et ses exemples.</span>
+      <span class="notion-work-action">Ouvrir le cours <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="../../automatismes/qcm-N10-fonctions-affines/">
+      <strong>Je m’entraîne</strong>
+      <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
+      <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</nav>
+<!-- CHOIX-RESSOURCES:END -->
+
 Une fonction affine modélise une évolution à rythme constant. Les documents relient la formule f(x)=mx+p à sa droite représentative, au coefficient directeur et au signe de la fonction. Les exercices font aussi interpréter une situation affine, ce qui prolonge les lectures graphiques.
 
 ## Objectifs
