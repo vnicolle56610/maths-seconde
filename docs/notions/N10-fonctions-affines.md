@@ -26,6 +26,11 @@ description: Cours et exercices de Seconde sur les fonctions affines, le coeffic
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -50,6 +55,22 @@ Une fonction affine modélise une évolution à rythme constant. Les documents r
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N10 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N10-fonctions-affines.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Expression et droite](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_1.pdf) : Reconnaître une fonction affine, lire son expression sur une droite et tracer sa représentation.
+- 📝 [Fiche 2 — Retrouver une expression](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_2.pdf) : Calculer le coefficient directeur puis déterminer une expression affine à partir de données.
+- 📝 [Fiche 3 — Variations et signe](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_3.pdf) : Justifier les variations, chercher une racine et dresser un tableau de signes.
+- 📝 [Fiche 4 — Résoudre une inéquation](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_4.pdf) : Résoudre algébriquement et graphiquement des inéquations affines.
+- 📝 [Fiche passerelle — Modéliser et interpréter](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_5.pdf) : Construire un modèle affine et choisir seul la méthode adaptée à une question concrète.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
