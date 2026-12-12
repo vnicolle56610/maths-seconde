@@ -172,3 +172,67 @@ devoirs_blancs:
     sujet_prevu: 2027-01-11
     corrige_prevu: 2027-01-18
     etat: annonce
+
+  # 12/12/2026 : progression réorganisée (alternance fonctions / stats-probas
+  # après N10) ; dates MT4, MT5, DS3, MT6 et DS4 validées par Vincent le 12/12
+  # et annoncées. Sujets MT5 à DS4 encore à écrire (brouillons de septembre =
+  # réservoirs de types de tâches seulement).
+  - id: MT4
+    date: 2027-02-10
+    duree: 30 min
+    calculatrice: interdite
+    notions: [N09, N10]
+    dossier: Evaluations/MINITESTS/MT4_N09_N10_2027_02_10
+    sujet: DEVOIR_BLANC_MT4_2nde.pdf
+    corrige: CORRIGE_DEVOIR_BLANC_MT4_2nde.pdf
+    sujet_prevu: 2027-02-01
+    corrige_prevu: 2027-02-08
+    etat: annonce
+
+  - id: MT5
+    date: 2027-03-17
+    duree: 30 min
+    calculatrice: interdite
+    notions: [N16]
+    dossier: Evaluations/MINITESTS/MT5_N16_2027_03_17
+    sujet: DEVOIR_BLANC_MT5_2nde.pdf
+    corrige: CORRIGE_DEVOIR_BLANC_MT5_2nde.pdf
+    sujet_prevu: 2027-03-08
+    corrige_prevu: 2027-03-15
+    etat: annonce
+
+  - id: DS3
+    date: 2027-04-07
+    duree: 50 min
+    calculatrice: interdite
+    notions: [N09, N10, N11, N16]
+    dossier: Evaluations/DS/DS3_N09_N11_N16_2027_04_07
+    sujet: DEVOIR_BLANC_DS3_2nde.pdf
+    corrige: CORRIGE_DEVOIR_BLANC_DS3_2nde.pdf
+    sujet_prevu: 2027-03-26
+    corrige_prevu: 2027-04-05
+    etat: annonce
+
+  - id: MT6
+    date: 2027-05-19
+    duree: 30 min
+    calculatrice: interdite
+    notions: [N17, N18]
+    dossier: Evaluations/MINITESTS/MT6_N17_N18_2027_05_19
+    sujet: DEVOIR_BLANC_MT6_2nde.pdf
+    corrige: CORRIGE_DEVOIR_BLANC_MT6_2nde.pdf
+    sujet_prevu: 2027-05-10
+    corrige_prevu: 2027-05-14
+    etat: annonce
+
+  - id: DS4
+    date: 2027-06-02
+    duree: 50 min
+    calculatrice: interdite
+    notions: [N12, N13, N14, N15]
+    dossier: Evaluations/DS/DS4_N12_N15_2027_06_02
+    sujet: DEVOIR_BLANC_DS4_2nde.pdf
+    corrige: CORRIGE_DEVOIR_BLANC_DS4_2nde.pdf
+    sujet_prevu: 2027-05-24
+    corrige_prevu: 2027-05-31
+    etat: annonce

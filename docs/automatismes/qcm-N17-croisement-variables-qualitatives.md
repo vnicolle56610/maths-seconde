@@ -342,7 +342,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
     "<span class=\"arithmatex\">\\(\\sqrt7\\)<\/span>"
    ],
    "bonne": 0,
-   "corrige": "(retour N15)",
+   "corrige": "<span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}=5\\)<\/span> (retour N07)",
    "methode": "Pour chaque question, repérer si elle porte sur une lecture, une fréquence ou une traduction logique."
   }
  ]

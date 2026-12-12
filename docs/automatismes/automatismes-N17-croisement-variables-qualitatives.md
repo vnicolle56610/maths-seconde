@@ -143,7 +143,7 @@ description: "23 questions d'automatismes de Seconde (tableaux croisés et varia
     <li value="3"><strong class="auto-resultat">réponse B</strong>.</li>
     <li value="4"><strong class="auto-resultat">réponse C</strong>.</li>
     <li value="5"><strong class="auto-resultat">Réponse B</strong> : (retour N11)</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : (retour N15)</li>
+    <li value="6"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\sqrt{3^2+4^2}=5\)</span> (retour N07)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Pour chaque question, repérer si elle porte sur une lecture, une fréquence ou une traduction logique.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le QCM teste souvent le sens des mots : parmi, et, ou, ni.</div>
