@@ -34,6 +34,41 @@ Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md) · [N08
 
 - 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 11 janvier.
 
+### Mini-test 4 — mercredi 10 février {#mt4-2026-2027}
+
+**Mini-test · 30 min · calculatrice interdite**  
+Notions : [N09 — Fonctions : images, antécédents et registres](../notions/N09-fonctions-registres.md) · [N10 — Fonctions affines](../notions/N10-fonctions-affines.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 1 février.
+
+### Mini-test 5 — mercredi 17 mars {#mt5-2026-2027}
+
+**Mini-test · 30 min · calculatrice interdite**  
+Notions : [N16 — Information chiffrée et statistiques](../notions/N16-information-chiffree-statistiques.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 8 mars.
+
+### DS3 — mercredi 7 avril {#ds3-2026-2027}
+
+**Devoir surveillé · 50 min · calculatrice interdite**  
+Notions : [N09 — Fonctions : images, antécédents et registres](../notions/N09-fonctions-registres.md) · [N10 — Fonctions affines](../notions/N10-fonctions-affines.md) · [N11 — Fonctions de référence](../notions/N11-fonctions-reference.md) · [N16 — Information chiffrée et statistiques](../notions/N16-information-chiffree-statistiques.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le vendredi 26 mars.
+
+### Mini-test 6 — mercredi 19 mai {#mt6-2026-2027}
+
+**Mini-test · 30 min · calculatrice interdite**  
+Notions : [N17 — Tableaux croisés et variables qualitatives](../notions/N17-croisement-variables-qualitatives.md) · [N18 — Probabilités et échantillonnage](../notions/N18-probabilites-echantillonnage.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 10 mai.
+
+### DS4 — mercredi 2 juin {#ds4-2026-2027}
+
+**Devoir surveillé · 50 min · calculatrice interdite**  
+Notions : [N12 — Variations et extremums](../notions/N12-variations-extremums.md) · [N13 — Équations et inéquations avec fonctions](../notions/N13-equations-inequations-fonctions.md) · [N14 — Synthèse fonctions et modélisation](../notions/N14-synthese-fonctions-modelisation.md) · [N15 — Géométrie plane : problèmes et méthodes](../notions/N15-geometrie-plane-problemes.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 24 mai.
+
 ## Pour réviser — évaluations passées
 
 Les devoirs blancs des évaluations passées restent en ligne pour les révisions.

@@ -28,6 +28,11 @@ Les probabilités transforment une situation aléatoire en modèle calculable. L
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#mt6-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -46,6 +51,10 @@ Les probabilités transforment une situation aléatoire en modèle calculable. L
 - [Cours N18 — Probabilités et échantillonnage](../cours/COURS_N18_PROBABILITES_ECHANTILLONNAGE.pdf)
 - [TD N18 — Probabilités et échantillonnage](../td/TD_N18_PROBABILITES_ECHANTILLONNAGE.pdf)
 <!-- AUTO-DOCS:END -->
+
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au mini-test 6 du mercredi 19 mai : [devoir blanc en ligne le lundi 10 mai](../preparer-evaluation/index.md#mt6-2026-2027)
+<!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N18 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N18-probabilites-echantillonnage.md)

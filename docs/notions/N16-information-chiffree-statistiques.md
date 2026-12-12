@@ -28,6 +28,11 @@ L’information chiffrée demande de savoir ce que l’on mesure et par rapport 
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#mt5-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -46,6 +51,11 @@ L’information chiffrée demande de savoir ce que l’on mesure et par rapport 
 - [Cours N16 — Information chiffrée et statistiques](../cours/COURS_N16_INFORMATION_CHIFFREE_STATISTIQUES.pdf)
 - [TD N16 — Information chiffrée et statistiques](../td/TD_N16_INFORMATION_CHIFFREE_STATISTIQUES.pdf)
 <!-- AUTO-DOCS:END -->
+
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au mini-test 5 du mercredi 17 mars : [devoir blanc en ligne le lundi 8 mars](../preparer-evaluation/index.md#mt5-2026-2027)
+- 🎯 Évaluée au DS3 du mercredi 7 avril : [devoir blanc en ligne le vendredi 26 mars](../preparer-evaluation/index.md#ds3-2026-2027)
+<!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N16 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N16-information-chiffree-statistiques.md)

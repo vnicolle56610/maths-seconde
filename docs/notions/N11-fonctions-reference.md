@@ -28,6 +28,11 @@ Les fonctions de référence forment un répertoire de courbes et de comportemen
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#ds3-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -46,6 +51,10 @@ Les fonctions de référence forment un répertoire de courbes et de comportemen
 - [Cours N11 — Fonctions de référence](../cours/COURS_N11_FONCTIONS_REFERENCE.pdf)
 - [TD N11 — Fonctions de référence](../td/TD_N11_FONCTIONS_REFERENCE.pdf)
 <!-- AUTO-DOCS:END -->
+
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au DS3 du mercredi 7 avril : [devoir blanc en ligne le vendredi 26 mars](../preparer-evaluation/index.md#ds3-2026-2027)
+<!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N11 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N11-fonctions-reference.md)

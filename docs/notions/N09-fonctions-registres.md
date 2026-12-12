@@ -33,6 +33,11 @@ Une fonction associe une grandeur de départ à une grandeur d’arrivée. Les r
       <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
       <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#mt4-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -51,6 +56,11 @@ Une fonction associe une grandeur de départ à une grandeur d’arrivée. Les r
 - [Cours N09 — Fonctions : images, antécédents et registres](../cours/COURS_N09_FONCTIONS_REGISTRES.pdf)
 - [TD N09 — Fonctions : images, antécédents et registres](../td/TD_N09_FONCTIONS_REGISTRES.pdf)
 <!-- AUTO-DOCS:END -->
+
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au mini-test 4 du mercredi 10 février : [devoir blanc en ligne le lundi 1 février](../preparer-evaluation/index.md#mt4-2026-2027)
+- 🎯 Évaluée au DS3 du mercredi 7 avril : [devoir blanc en ligne le vendredi 26 mars](../preparer-evaluation/index.md#ds3-2026-2027)
+<!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N09 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N09-fonctions-registres.md)

@@ -28,6 +28,11 @@ Les équations et inéquations de fonctions se lisent sur une courbe ou se réso
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#ds4-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -46,6 +51,10 @@ Les équations et inéquations de fonctions se lisent sur une courbe ou se réso
 - [Cours N13 — Équations et inéquations avec fonctions](../cours/COURS_N13_EQUATIONS_INEQUATIONS_FONCTIONS.pdf)
 - [TD N13 — Équations et inéquations avec fonctions](../td/TD_N13_EQUATIONS_INEQUATIONS_FONCTIONS.pdf)
 <!-- AUTO-DOCS:END -->
+
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au DS4 du mercredi 2 juin : [devoir blanc en ligne le lundi 24 mai](../preparer-evaluation/index.md#ds4-2026-2027)
+<!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N13 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N13-equations-inequations-fonctions.md)

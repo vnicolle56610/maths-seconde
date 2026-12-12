@@ -28,6 +28,11 @@ Un tableau croisé organise deux variables qualitatives dans une même lecture. 
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#mt6-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -46,6 +51,10 @@ Un tableau croisé organise deux variables qualitatives dans une même lecture. 
 - [Cours N17 — Tableaux croisés et variables qualitatives](../cours/COURS_N17_CROISEMENT_VARIABLES_QUALITATIVES.pdf)
 - [TD N17 — Tableaux croisés et variables qualitatives](../td/TD_N17_CROISEMENT_VARIABLES_QUALITATIVES.pdf)
 <!-- AUTO-DOCS:END -->
+
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au mini-test 6 du mercredi 19 mai : [devoir blanc en ligne le lundi 10 mai](../preparer-evaluation/index.md#mt6-2026-2027)
+<!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N17 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N17-croisement-variables-qualitatives.md)

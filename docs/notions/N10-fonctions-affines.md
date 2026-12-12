@@ -31,6 +31,11 @@ description: Cours et exercices de Seconde sur les fonctions affines, le coeffic
       <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
       <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#mt4-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -51,6 +56,11 @@ Une fonction affine modélise une évolution à rythme constant. Les documents r
 - [Cours N10 — Fonctions affines](../cours/COURS_N10_FONCTIONS_AFFINES.pdf)
 - [TD N10 — Fonctions affines](../td/TD_N10_FONCTIONS_AFFINES.pdf)
 <!-- AUTO-DOCS:END -->
+
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au mini-test 4 du mercredi 10 février : [devoir blanc en ligne le lundi 1 février](../preparer-evaluation/index.md#mt4-2026-2027)
+- 🎯 Évaluée au DS3 du mercredi 7 avril : [devoir blanc en ligne le vendredi 26 mars](../preparer-evaluation/index.md#ds3-2026-2027)
+<!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N10 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N10-fonctions-affines.md)
