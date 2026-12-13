@@ -28,6 +28,11 @@ Les variations décrivent comment les valeurs d’une fonction évoluent sur un 
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
     <a class="notion-work-card" href="../../preparer-evaluation/#ds4-2026-2027">
       <strong>Je prépare un contrôle</strong>
       <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
@@ -59,6 +64,21 @@ Les variations décrivent comment les valeurs d’une fonction évoluent sur un 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N12 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N12-variations-extremums.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Lire une courbe](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_1.pdf) : Je décris les variations sur une courbe. Je lis les extremums et leurs lieux d’atteinte. Je passe de la courbe au tableau de variations.
+- 📝 [Fiche 2 — Exploiter un tableau de variations](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_2.pdf) : Je lis les variations et les extremums dans un tableau. Je compare deux images en justifiant ma réponse. J’encadre une image sur un intervalle.
+- 📝 [Fiche 3 — Construire et conjecturer](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_3.pdf) : Je construis un tableau à partir d’un texte. Je trace une courbe compatible avec un tableau. Je conjecture des variations et un extremum.
+- 📝 [Fiche passerelle — Optimiser une grandeur](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_4.pdf) : Je choisis une variable, son domaine et une formule. J’interprète le meilleur résultat observé avec ses unités. Je choisis seul une démarche pour optimiser une grandeur.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
