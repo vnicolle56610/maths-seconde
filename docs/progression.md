@@ -15,7 +15,7 @@ La carte ci-dessous montre les notions de Seconde, regroupées par domaine, et l
 <button type="button" class="carte-fermer" aria-label="Fermer la carte agrandie">✕ Fermer</button>
 <div class="carte-progression" markdown="1" style="--ratio:1.7768">
 
-![Progression spiralée en Seconde mathématiques](assets/images/Progression_Seconde.png)
+![Progression en Seconde mathématiques](assets/images/Progression_Seconde.png)
 
 [N01 – Rentrée, logique, ensembles](notions/N01-logique-ensembles.md){.bulle-progression style="left:14.47%;top:7.97%;width:9.03%;height:8.93%" title="N01 – Rentrée, logique, ensembles"}
 [N02 – Nombres réels, intervalles](notions/N02-nombres-reels-intervalles.md){.bulle-progression style="left:15.13%;top:19.77%;width:8.01%;height:8.93%" title="N02 – Nombres réels, intervalles"}
