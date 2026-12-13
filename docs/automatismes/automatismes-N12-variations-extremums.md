@@ -126,7 +126,7 @@ description: "24 questions d'automatismes de Seconde (variations et extremums), 
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(f\)</span> est croissante et <span class="arithmatex">\(2&lt;5\)</span>, alors :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(f(2)&gt;f(5)\)</span></li><li><span class="arithmatex">\(f(2)&lt;f(5)\)</span></li><li><span class="arithmatex">\(f(2)=f(5)\)</span></li><li>impossible</li></ol></li>
+<li value="1">Si <span class="arithmatex">\(f\)</span> est croissante et <span class="arithmatex">\(2&lt;5\)</span>, alors :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(f(2)&gt;f(5)\)</span></li><li><span class="arithmatex">\(f(2)\leqslant f(5)\)</span></li><li><span class="arithmatex">\(f(2)=f(5)\)</span></li><li>impossible</li></ol></li>
 <li value="2">Le maximum d’une fonction est :<ol class="auto-choix" type="A"><li>une abscisse</li><li>une ordonnée</li><li>un intervalle</li><li>une courbe</li></ol></li>
 <li value="3">La fonction <span class="arithmatex">\(x\mapsto x^2\)</span> est décroissante sur :<ol class="auto-choix" type="A"><li><span class="arithmatex">\([0;+\infty[\)</span></li><li><span class="arithmatex">\(]-\infty;0]\)</span></li><li><span class="arithmatex">\(\mathbb R\)</span></li><li><span class="arithmatex">\([1;+\infty[\)</span></li></ol></li>
 <li value="4">Minimum évident de <span class="arithmatex">\((x+1)^2+4\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-1\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(5\)</span></li></ol></li>
@@ -142,7 +142,7 @@ description: "24 questions d'automatismes de Seconde (variations et extremums), 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : une fonction croissante conserve l’ordre.</li>
+    <li value="1"><strong class="auto-resultat">Réponse B</strong> : une fonction croissante conserve l’ordre (au sens large : <span class="arithmatex">\(f(2)=f(5)\)</span> n’est pas exclu, par exemple si <span class="arithmatex">\(f\)</span> est constante).</li>
     <li value="2"><strong class="auto-resultat">Réponse B</strong> : le maximum est une valeur atteinte.</li>
     <li value="3"><strong class="auto-resultat">Réponse B</strong> : le carré décroît sur <span class="arithmatex">\(]-\infty;0]\)</span>.</li>
     <li value="4"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\((x+1)^2\geq0\)</span>, donc le minimum est <span class="arithmatex">\(4\)</span>.</li>
