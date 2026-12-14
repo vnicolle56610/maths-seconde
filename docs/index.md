@@ -66,10 +66,10 @@ hide:
   <div class="maths-news-box">
     <h3>🆕 Nouveautés</h3>
     <ul class="maths-news-list">
+      <li><span class="maths-news-date">14/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
       <li><span class="maths-news-date">13/12</span><span><strong>Parcours guidé</strong> : <a href="notions/N12-variations-extremums/#parcours-guide">N12 Variations et extremums</a></span></li>
       <li><span class="maths-news-date">12/12</span><span><strong>Parcours guidé</strong> : <a href="notions/N10-fonctions-affines/#parcours-guide">N10 Fonctions affines</a></span></li>
       <li><span class="maths-news-date">10/12</span><span><strong>Parcours guidé</strong> : <a href="notions/N09-fonctions-registres/#parcours-guide">N09 Fonctions</a></span></li>
-      <li><span class="maths-news-date">09/12</span><span><strong>Parcours guidé</strong> : <a href="notions/N08-droites-equations/#parcours-guide">N08 Droites et équations dans le plan</a></span></li>
     </ul>
   </div>
   <div class="maths-news-box maths-news-box--revise">
