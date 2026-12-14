@@ -86,6 +86,7 @@ extra_css:
   - stylesheets/extra.css?v=2026-12-10-p3
   - stylesheets/automatismes.css?v=2026-11-11d
 extra_javascript:
+  - javascripts/calendrier.js?v=2026-12-15
   - javascripts/archives-evaluations.js?v=2026-12-10
   - javascripts/level-navigation.js?v=2026-12-06
   - javascripts/pdf-new-tab.js

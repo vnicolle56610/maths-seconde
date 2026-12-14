@@ -20,6 +20,7 @@
     ouvrirCible();
   }
   window.addEventListener('hashchange', ouvrirCible);
+  document.addEventListener('maths:calendrier', ouvrirCible);
   if (typeof document$ !== 'undefined') document$.subscribe(ouvrirCible);
   var repliees = [];
   window.addEventListener('beforeprint', function () {

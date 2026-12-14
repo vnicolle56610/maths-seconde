@@ -17,6 +17,8 @@ Après certaines évaluations, le sujet, des **fiches pour retravailler** et leu
 4. Apporter une question précise au cours suivant.
 
 <!-- AUTO-EVAL:START -->
+<div id="calendrier-evaluations" markdown="1">
+
 ## À venir
 
 ### Mini-test 3 — mercredi 16 décembre {#mt3-2026-2027}
@@ -142,4 +144,5 @@ Pas de devoir blanc pour cette évaluation.
 > Pour vous entraîner : faites le sujet de l'autre version que la vôtre, en 30 minutes, sans calculatrice, puis corrigez-vous avec le corrigé. Pour retravailler : faites d'abord le recto de la fiche (commun à tous), puis le verso du parcours indiqué en classe ; si vous n'avez pas de parcours, commencez par D. Ne lisez le corrigé qu'après avoir cherché. Les questions sur la distance et la preuve reviennent au DS1.
 
 </details>
+</div>
 <!-- AUTO-EVAL:END -->

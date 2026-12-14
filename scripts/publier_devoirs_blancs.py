@@ -45,6 +45,7 @@ import re
 import shutil
 import subprocess
 import sys
+from zoneinfo import ZoneInfo
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -562,7 +563,7 @@ def mettre_a_jour_index(devoirs: list[DevoirBlanc], aujourd_hui: dt.date, rappor
         if INDEX_PATH.is_file()
         else INDEX_INITIAL.format(start=ZONE_START, end=ZONE_END)
     )
-    ecrire_si_change(INDEX_PATH, remplacer_zone(texte, contenu_index(devoirs, aujourd_hui), None), rapport, dry_run)
+    ecrire_si_change(INDEX_PATH, remplacer_zone(texte, '<div id="calendrier-evaluations" markdown="1">\n\n' + contenu_index(devoirs, aujourd_hui) + '\n</div>', None), rapport, dry_run)
 
 
 def mettre_a_jour_notions(devoirs: list[DevoirBlanc], aujourd_hui: dt.date, rapport: Rapport, dry_run: bool) -> None:
@@ -789,7 +790,7 @@ def main() -> int:
     parser.add_argument("--date", help="date du jour simulée (AAAA-MM-JJ), pour tester")
     args = parser.parse_args()
 
-    aujourd_hui = dt.date.fromisoformat(args.date) if args.date else dt.date.today()
+    aujourd_hui = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(ZoneInfo("Europe/Paris")).date()
     config = charger_configuration(PROJECT_ROOT / "config_site.yaml")
     print(f"Devoirs blancs : {DECLARATION_PATH.relative_to(PROJECT_ROOT)} (source {config.source})")
 
@@ -802,6 +803,8 @@ def main() -> int:
         mettre_a_jour_notions(devoirs, aujourd_hui, rapport, args.dry_run)
         mettre_a_jour_accueil(devoirs, aujourd_hui, rapport, args.dry_run)
         verifier_calendrier(devoirs, aujourd_hui, rapport)
+        from calendrier_public import exporter
+        exporter(sys.modules[__name__], devoirs, aujourd_hui, rapport, args.dry_run)
     except (DeclarationError, OSError, ValueError, yaml.YAMLError) as error:
         print(f"\nERREUR : {error}")
         return 1

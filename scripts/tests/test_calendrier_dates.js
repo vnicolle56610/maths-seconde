@@ -1,0 +1,11 @@
+const assert = require('node:assert/strict');
+const {jourParis, choisir} = require('../../docs/javascripts/calendrier.js');
+assert.equal(jourParis(new Date('2026-12-14T22:59:59Z')), '2026-12-14');
+assert.equal(jourParis(new Date('2026-12-14T23:00:00Z')), '2026-12-15');
+assert.equal(jourParis(new Date('2027-07-14T22:00:00Z')), '2027-07-15');
+const versions = [{a_partir_du: '2026-12-14'}, {a_partir_du: '2026-12-15'}];
+assert.equal(choisir(versions, '2026-12-14'), versions[0]);
+assert.equal(choisir(versions, '2026-12-15'), versions[1]);
+assert.equal(choisir(versions, '2030-01-01'), versions[1]);
+assert.equal(choisir(versions, '2026-12-13'), undefined);
+console.log('Dates de Paris et expiration : OK');
