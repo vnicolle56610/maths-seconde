@@ -27,7 +27,7 @@ hide:
         <a class="maths-button" href="preparer-evaluation/2026-2027/DEVOIR_BLANC_MT3_N07.pdf">Ouvrir le devoir blanc</a>
         <a class="maths-now-link" href="preparer-evaluation/#mt3-2026-2027">Savoir quoi réviser →</a>
       </div>
-      <p class="maths-now-note">Corrigé prévu le lundi 14 décembre.</p>
+      <p class="maths-now-note"><a href="preparer-evaluation/2026-2027/CORRIGE_DEVOIR_BLANC_MT3_N07.pdf">Corrigé et auto-évaluation</a> — après avoir cherché.</p>
     </div>
     <div class="maths-now-revisions">
       <p class="maths-now-label">Notions à réviser</p>
@@ -117,7 +117,7 @@ hide:
     </div>
     <p>Devoirs blancs et corrigés pour s'entraîner avant chaque mini-test et chaque DS.</p>
 <!-- AUTO-EVAL:START -->
-    <p class="maths-card-next">Prochaine évaluation : <strong>Mini-test 3</strong>, mercredi 16 décembre — devoir blanc en ligne.</p>
+    <p class="maths-card-next">Prochaine évaluation : <strong>Mini-test 3</strong>, mercredi 16 décembre — devoir blanc et corrigé en ligne.</p>
 <!-- AUTO-EVAL:END -->
     <span class="maths-card-arrow">→</span>
   </a>
