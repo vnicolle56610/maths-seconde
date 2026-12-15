@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "source": "PRONOTE",
+  "annee": "2026-2027",
+  "groupes": [
+    {
+      "id": "S06",
+      "libelle": "Seconde 6"
+    },
+    {
+      "id": "S19",
+      "libelle": "Seconde 19"
+    }
+  ],
+  "lectures": {
+    "S06": {
+      "date": "2026-12-15",
+      "titre": "N07 Vecteurs du plan : Je prépare le mini-test 3",
+      "releve_le": "2026-12-15T01:29:58+01:00",
+      "ressources": [
+        {
+          "libelle": "Cours et TD",
+          "lien": "notions/N07-vecteurs-du-plan/#documents"
+        },
+        {
+          "libelle": "Entraînement court",
+          "lien": "automatismes/qcm-N07-vecteurs-du-plan/"
+        },
+        {
+          "libelle": "Parcours guidé",
+          "lien": "notions/N07-vecteurs-du-plan/#parcours-guide"
+        }
+      ],
+      "devoirs": [
+        {
+          "date": "2026-12-16",
+          "texte": "mini-test 3 (30 min, sans calculatrice). Savoir : écrire la formule avant chaque calcul ; conclure par une phrase."
+        }
+      ],
+      "fiche_seance": {
+        "lien": "seances/2026-2027/S06/2026-12-15.pdf?v=15490bbc27d5",
+        "date": "2026-12-15",
+        "titre": "Je prépare le mini-test 3"
+      }
+    },
+    "S19": {
+      "date": "2026-12-10",
+      "titre": "N07 Vecteurs du plan : Synthèse",
+      "releve_le": "2026-12-15T01:33:54+01:00",
+      "ressources": [
+        {
+          "libelle": "Cours et TD",
+          "lien": "notions/N07-vecteurs-du-plan/#documents"
+        },
+        {
+          "libelle": "Entraînement court",
+          "lien": "automatismes/qcm-N07-vecteurs-du-plan/"
+        },
+        {
+          "libelle": "Parcours guidé",
+          "lien": "notions/N07-vecteurs-du-plan/#parcours-guide"
+        }
+      ],
+      "devoirs": [
+        {
+          "date": "2026-12-15",
+          "texte": "le devoir blanc du mini-test 3 (seul, sans le cours, en 30 min) avant le lundi 14/12 ; le corriger avec le corrigé publié le 14/12 au soir et remplir la grille d'auto-évaluation. Savoir : § 5, « À retenir »."
+        }
+      ],
+      "fiche_seance": {
+        "lien": "seances/2026-2027/S19/2026-12-10.pdf?v=ee73e743549e",
+        "date": "2026-12-10",
+        "titre": "Synthèse"
+      }
+    }
+  }
+}

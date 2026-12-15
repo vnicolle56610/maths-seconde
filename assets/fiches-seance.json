@@ -5,15 +5,15 @@
     {
       "id": "S06",
       "libelle": "Seconde 6",
-      "date_pronote": null,
+      "date_pronote": "2026-12-15",
       "fiches": [
         {
           "date": "2026-12-04",
           "notion": "N07",
           "numero": 2,
           "titre": "Milieu d’un segment",
-          "lien": "seances/2026-2027/S06/2026-12-04.pdf?v=66fab4efb53e",
-          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "lien": "seances/2026-2027/S06/2026-12-04.pdf?v=0140364a665e",
+          "empreinte_document": "5504429ff955a35e7e8b7f2c8ceed8cdadc03300ed3596f9ba65497d7748f6b9",
           "page_document": 1
         },
         {
@@ -21,8 +21,8 @@
           "notion": "N07",
           "numero": 3,
           "titre": "Déterminant et colinéarité",
-          "lien": "seances/2026-2027/S06/2026-12-08.pdf?v=1e93bad92508",
-          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "lien": "seances/2026-2027/S06/2026-12-08.pdf?v=4c5c705b190c",
+          "empreinte_document": "5504429ff955a35e7e8b7f2c8ceed8cdadc03300ed3596f9ba65497d7748f6b9",
           "page_document": 2
         },
         {
@@ -30,8 +30,8 @@
           "notion": "N07",
           "numero": 4,
           "titre": "Colinéarité : je",
-          "lien": "seances/2026-2027/S06/2026-12-09.pdf?v=bd55a38836c0",
-          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "lien": "seances/2026-2027/S06/2026-12-09.pdf?v=b30339f8d702",
+          "empreinte_document": "5504429ff955a35e7e8b7f2c8ceed8cdadc03300ed3596f9ba65497d7748f6b9",
           "page_document": 3
         },
         {
@@ -39,8 +39,8 @@
           "notion": "N07",
           "numero": 5,
           "titre": "Alignement et parallélisme",
-          "lien": "seances/2026-2027/S06/2026-12-10.pdf?v=5b901c1a07cd",
-          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "lien": "seances/2026-2027/S06/2026-12-10.pdf?v=666fe30fe965",
+          "empreinte_document": "5504429ff955a35e7e8b7f2c8ceed8cdadc03300ed3596f9ba65497d7748f6b9",
           "page_document": 4
         },
         {
@@ -48,8 +48,8 @@
           "notion": "N07",
           "numero": 6,
           "titre": "Synthèse",
-          "lien": "seances/2026-2027/S06/2026-12-11.pdf?v=0e4a4efda397",
-          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "lien": "seances/2026-2027/S06/2026-12-11.pdf?v=d212cc555e3e",
+          "empreinte_document": "5504429ff955a35e7e8b7f2c8ceed8cdadc03300ed3596f9ba65497d7748f6b9",
           "page_document": 5
         },
         {
@@ -57,8 +57,8 @@
           "notion": "N07",
           "numero": 7,
           "titre": "Je prépare le mini-test 3",
-          "lien": "seances/2026-2027/S06/2026-12-15.pdf?v=37989062768a",
-          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "lien": "seances/2026-2027/S06/2026-12-15.pdf?v=15490bbc27d5",
+          "empreinte_document": "5504429ff955a35e7e8b7f2c8ceed8cdadc03300ed3596f9ba65497d7748f6b9",
           "page_document": 6
         },
         {
@@ -174,15 +174,15 @@
     {
       "id": "S19",
       "libelle": "Seconde 19",
-      "date_pronote": null,
+      "date_pronote": "2026-12-10",
       "fiches": [
         {
           "date": "2026-12-07",
           "notion": "N07",
           "numero": 3,
           "titre": "Déterminant et colinéarité",
-          "lien": "seances/2026-2027/S19/2026-12-07.pdf?v=083f7309e588",
-          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "lien": "seances/2026-2027/S19/2026-12-07.pdf?v=af98123207dd",
+          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
           "page_document": 1
         },
         {
@@ -190,8 +190,8 @@
           "notion": "N07",
           "numero": 4,
           "titre": "Colinéarité : je m’entraîne",
-          "lien": "seances/2026-2027/S19/2026-12-08.pdf?v=8bc25297ab25",
-          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "lien": "seances/2026-2027/S19/2026-12-08.pdf?v=29af24b73a2c",
+          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
           "page_document": 2
         },
         {
@@ -199,8 +199,8 @@
           "notion": "N07",
           "numero": 5,
           "titre": "Alignement et",
-          "lien": "seances/2026-2027/S19/2026-12-09.pdf?v=10edf64fe286",
-          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "lien": "seances/2026-2027/S19/2026-12-09.pdf?v=b7ba2da6ff25",
+          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
           "page_document": 3
         },
         {
@@ -208,8 +208,8 @@
           "notion": "N07",
           "numero": 6,
           "titre": "Synthèse",
-          "lien": "seances/2026-2027/S19/2026-12-10.pdf?v=1cb3693bf859",
-          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "lien": "seances/2026-2027/S19/2026-12-10.pdf?v=ee73e743549e",
+          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
           "page_document": 4
         },
         {
@@ -217,8 +217,8 @@
           "notion": "N07",
           "numero": 7,
           "titre": "Je prépare le mini-test 3",
-          "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=f3f5227d4fc2",
-          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=13a357c98f5c",
+          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
           "page_document": 5
         },
         {
