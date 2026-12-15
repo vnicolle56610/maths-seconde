@@ -1,0 +1,10 @@
+.maths-travail { margin-bottom: 1.5rem; }
+.maths-travail-choix { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; margin-bottom: 1rem; }
+.maths-travail-choix[hidden] { display: none; }
+.maths-travail-choix label { font-weight: 700; }
+.maths-travail-choix select { border: 1px solid #b8c9c1; border-radius: .4rem; padding: .45rem .7rem; font: inherit; background: white; color: #102130; max-width: 100%; }
+.maths-travail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem; padding: 1rem; background: #eef8f3; border-radius: .7rem; }
+.maths-travail-grid h3 { margin-top: 0; color: #16834f; font-size: 1rem; }
+.maths-travail-titre { font-weight: 700; }
+.maths-travail-source { font-size: .75rem; color: #536477; }
+@media (max-width: 650px) { .maths-travail-grid { grid-template-columns: 1fr; } }

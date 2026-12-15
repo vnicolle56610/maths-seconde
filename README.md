@@ -34,8 +34,12 @@ il est appelé par `scripts/lancer_publication.sh`. Les recueils A4, documents
 professeurs et fichiers non déclarés ne sont pas publiés par ce circuit.
 
 La mention « fiche prévue » distingue le planning d’une séance réellement relevée.
-Pour le groupe A de Première, PRONOTE prime : le PDF est recalé avant l’export,
+Pour les cinq classes (S06, S19, P14, 1S_A, 1S_B), PRONOTE prime : le PDF est recalé avant l’export,
 et la fiche principale reste celle de la dernière séance réellement renseignée.
 La date seule ne fait jamais avancer le cours. L’outil PRONOTE enchaîne lecture,
 recalage, compilation et préparation du site ; la publication passe ensuite par
-le circuit habituel. Le lecteur est encore limité à ce groupe pilote.
+le circuit habituel. Dans « Cahier de textes à copier », le bouton « Adapter les fiches depuis PRONOTE » retrouve la classe et la date sélectionnées, ouvre la connexion au besoin, puis recale les fiches (anciens livrets compris). Enregistrez d’abord les retouches dans PRONOTE ; les retouches locales seules ne remplacent pas cette source.
+
+Le travail collectif relevé dans PRONOTE est aussi affiché par classe via
+`docs/assets/travail-classe.json`, préparé par `../../pronote_notes/pilote_cahier_site.py`.
+La synchronisation est déclenchée depuis l’outil ; le site n’est pas connecté directement à PRONOTE.
