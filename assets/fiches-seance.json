@@ -174,15 +174,15 @@
     {
       "id": "S19",
       "libelle": "Seconde 19",
-      "date_pronote": "2026-12-10",
+      "date_pronote": "2026-12-15",
       "fiches": [
         {
           "date": "2026-12-07",
           "notion": "N07",
           "numero": 3,
           "titre": "Déterminant et colinéarité",
-          "lien": "seances/2026-2027/S19/2026-12-07.pdf?v=af98123207dd",
-          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
+          "lien": "seances/2026-2027/S19/2026-12-07.pdf?v=323440f4d349",
+          "empreinte_document": "4e4f9d2e20f2bce57965c5b982b0647728038f56d6ed590861f49dc3190045ca",
           "page_document": 1
         },
         {
@@ -190,8 +190,8 @@
           "notion": "N07",
           "numero": 4,
           "titre": "Colinéarité : je m’entraîne",
-          "lien": "seances/2026-2027/S19/2026-12-08.pdf?v=29af24b73a2c",
-          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
+          "lien": "seances/2026-2027/S19/2026-12-08.pdf?v=9f85c2c31564",
+          "empreinte_document": "4e4f9d2e20f2bce57965c5b982b0647728038f56d6ed590861f49dc3190045ca",
           "page_document": 2
         },
         {
@@ -199,8 +199,8 @@
           "notion": "N07",
           "numero": 5,
           "titre": "Alignement et",
-          "lien": "seances/2026-2027/S19/2026-12-09.pdf?v=b7ba2da6ff25",
-          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
+          "lien": "seances/2026-2027/S19/2026-12-09.pdf?v=748c5e43d6c0",
+          "empreinte_document": "4e4f9d2e20f2bce57965c5b982b0647728038f56d6ed590861f49dc3190045ca",
           "page_document": 3
         },
         {
@@ -208,8 +208,8 @@
           "notion": "N07",
           "numero": 6,
           "titre": "Synthèse",
-          "lien": "seances/2026-2027/S19/2026-12-10.pdf?v=ee73e743549e",
-          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
+          "lien": "seances/2026-2027/S19/2026-12-10.pdf?v=8074a04b9646",
+          "empreinte_document": "4e4f9d2e20f2bce57965c5b982b0647728038f56d6ed590861f49dc3190045ca",
           "page_document": 4
         },
         {
@@ -217,8 +217,8 @@
           "notion": "N07",
           "numero": 7,
           "titre": "Je prépare le mini-test 3",
-          "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=13a357c98f5c",
-          "empreinte_document": "fb5a0093bd4dfd8c19dcb8cc48032b3b8d5e3a39898d66bddeb56114bc021110",
+          "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=affc515509ab",
+          "empreinte_document": "4e4f9d2e20f2bce57965c5b982b0647728038f56d6ed590861f49dc3190045ca",
           "page_document": 5
         },
         {
