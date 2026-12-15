@@ -1,0 +1,6 @@
+.maths-fiches { margin: 0 0 1.4rem; }
+.maths-fiches-classes { display: flex; flex-wrap: wrap; gap: 1rem; }
+.maths-fiche-classe { display: flex; flex-direction: column; gap: .5rem; flex: 1 1 240px; }
+.maths-fiche-classe-bouton { display: block; border: 1px solid #b8cfc0; border-radius: .6rem; padding: .8rem 1rem; background: #eef8f3; color: #102130 !important; font-weight: 700; }
+.maths-fiche-classe-bouton:hover, .maths-fiche-classe-bouton:focus-visible { background: #def1e5; border-color: #16834f; }
+.maths-fiche-prochaine { font-size: .8rem; }

@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "annee": "2026-2027",
+  "classes": [
+    {
+      "id": "S06",
+      "libelle": "Seconde 6",
+      "date_pronote": null,
+      "fiches": [
+        {
+          "date": "2026-12-04",
+          "notion": "N07",
+          "numero": 2,
+          "titre": "Milieu d’un segment",
+          "lien": "seances/2026-2027/S06/2026-12-04.pdf?v=66fab4efb53e",
+          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "page_document": 1
+        },
+        {
+          "date": "2026-12-08",
+          "notion": "N07",
+          "numero": 3,
+          "titre": "Déterminant et colinéarité",
+          "lien": "seances/2026-2027/S06/2026-12-08.pdf?v=1e93bad92508",
+          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "page_document": 2
+        },
+        {
+          "date": "2026-12-09",
+          "notion": "N07",
+          "numero": 4,
+          "titre": "Colinéarité : je",
+          "lien": "seances/2026-2027/S06/2026-12-09.pdf?v=bd55a38836c0",
+          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "page_document": 3
+        },
+        {
+          "date": "2026-12-10",
+          "notion": "N07",
+          "numero": 5,
+          "titre": "Alignement et parallélisme",
+          "lien": "seances/2026-2027/S06/2026-12-10.pdf?v=5b901c1a07cd",
+          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "page_document": 4
+        },
+        {
+          "date": "2026-12-11",
+          "notion": "N07",
+          "numero": 6,
+          "titre": "Synthèse",
+          "lien": "seances/2026-2027/S06/2026-12-11.pdf?v=0e4a4efda397",
+          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "page_document": 5
+        },
+        {
+          "date": "2026-12-15",
+          "notion": "N07",
+          "numero": 7,
+          "titre": "Je prépare le mini-test 3",
+          "lien": "seances/2026-2027/S06/2026-12-15.pdf?v=37989062768a",
+          "empreinte_document": "acbc5c223fbaac302416fc31f9bb02d21bbae2de39ff6d1d322b377c4b6bc1a5",
+          "page_document": 6
+        },
+        {
+          "date": "2026-12-16",
+          "notion": "N08",
+          "numero": 1,
+          "titre": "Une droite : un point et une direction",
+          "lien": "seances/2026-2027/S06/2026-12-16.pdf?v=f5ee8ed5b25c",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 1
+        },
+        {
+          "date": "2026-12-17",
+          "notion": "N08",
+          "numero": 2,
+          "titre": "Un point est-il sur la droite ?",
+          "lien": "seances/2026-2027/S06/2026-12-17.pdf?v=04781c7123b5",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 2
+        },
+        {
+          "date": "2026-12-18",
+          "notion": "N08",
+          "numero": 3,
+          "titre": "Équation cartésienne avec le déterminant",
+          "lien": "seances/2026-2027/S06/2026-12-18.pdf?v=d1fb0d29a4d9",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 3
+        },
+        {
+          "date": "2027-01-05",
+          "notion": "N08",
+          "numero": 4,
+          "titre": "Vecteur directeur et droite par deux points",
+          "lien": "seances/2026-2027/S06/2027-01-05.pdf?v=473937183f45",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 4
+        },
+        {
+          "date": "2027-01-06",
+          "notion": "N08",
+          "numero": 5,
+          "titre": "Équation réduite et pente",
+          "lien": "seances/2026-2027/S06/2027-01-06.pdf?v=caee46524811",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 5
+        },
+        {
+          "date": "2027-01-07",
+          "notion": "N08",
+          "numero": 6,
+          "titre": "Pente entre deux points",
+          "lien": "seances/2026-2027/S06/2027-01-07.pdf?v=b25807a7d20c",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 6
+        },
+        {
+          "date": "2027-01-08",
+          "notion": "N08",
+          "numero": 7,
+          "titre": "Alignement et parallélisme",
+          "lien": "seances/2026-2027/S06/2027-01-08.pdf?v=37a38252e410",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 7
+        },
+        {
+          "date": "2027-01-12",
+          "notion": "N08",
+          "numero": 8,
+          "titre": "Intersection de deux droites",
+          "lien": "seances/2026-2027/S06/2027-01-12.pdf?v=3101b4ee8519",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 8
+        },
+        {
+          "date": "2027-01-13",
+          "notion": "N08",
+          "numero": 9,
+          "titre": "Choisir le bon outil",
+          "lien": "seances/2026-2027/S06/2027-01-13.pdf?v=0c6ff8eb7509",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 9
+        },
+        {
+          "date": "2027-01-14",
+          "notion": "N08",
+          "numero": 10,
+          "titre": "Je révise les vecteurs (N07)",
+          "lien": "seances/2026-2027/S06/2027-01-14.pdf?v=5fe1bb75e5c3",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 10
+        },
+        {
+          "date": "2027-01-15",
+          "notion": "N08",
+          "numero": 11,
+          "titre": "Synthèse N08",
+          "lien": "seances/2026-2027/S06/2027-01-15.pdf?v=f2019ac6a325",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 11
+        },
+        {
+          "date": "2027-01-19",
+          "notion": "N08",
+          "numero": 12,
+          "titre": "Je prépare le DS2",
+          "lien": "seances/2026-2027/S06/2027-01-19.pdf?v=af08815cc11f",
+          "empreinte_document": "c5fe3665c0605f9fdec580e9a6b837303294a45d676846d00fa8fa309065b29e",
+          "page_document": 12
+        }
+      ]
+    },
+    {
+      "id": "S19",
+      "libelle": "Seconde 19",
+      "date_pronote": null,
+      "fiches": [
+        {
+          "date": "2026-12-07",
+          "notion": "N07",
+          "numero": 3,
+          "titre": "Déterminant et colinéarité",
+          "lien": "seances/2026-2027/S19/2026-12-07.pdf?v=083f7309e588",
+          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "page_document": 1
+        },
+        {
+          "date": "2026-12-08",
+          "notion": "N07",
+          "numero": 4,
+          "titre": "Colinéarité : je m’entraîne",
+          "lien": "seances/2026-2027/S19/2026-12-08.pdf?v=8bc25297ab25",
+          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "page_document": 2
+        },
+        {
+          "date": "2026-12-09",
+          "notion": "N07",
+          "numero": 5,
+          "titre": "Alignement et",
+          "lien": "seances/2026-2027/S19/2026-12-09.pdf?v=10edf64fe286",
+          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "page_document": 3
+        },
+        {
+          "date": "2026-12-10",
+          "notion": "N07",
+          "numero": 6,
+          "titre": "Synthèse",
+          "lien": "seances/2026-2027/S19/2026-12-10.pdf?v=1cb3693bf859",
+          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "page_document": 4
+        },
+        {
+          "date": "2026-12-15",
+          "notion": "N07",
+          "numero": 7,
+          "titre": "Je prépare le mini-test 3",
+          "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=f3f5227d4fc2",
+          "empreinte_document": "d70406f37fdd1e85251a35f1d993dc3d7e0717d1387b9c33bbcfcb82b6a3cc9f",
+          "page_document": 5
+        },
+        {
+          "date": "2026-12-16",
+          "notion": "N08",
+          "numero": 1,
+          "titre": "Une droite : un point et une direction",
+          "lien": "seances/2026-2027/S19/2026-12-16.pdf?v=ed9588b4e193",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 1
+        },
+        {
+          "date": "2026-12-17",
+          "notion": "N08",
+          "numero": 2,
+          "titre": "Un point est-il sur la droite ?",
+          "lien": "seances/2026-2027/S19/2026-12-17.pdf?v=9d07bcd2c220",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 2
+        },
+        {
+          "date": "2027-01-04",
+          "notion": "N08",
+          "numero": 3,
+          "titre": "Équation cartésienne avec le déterminant",
+          "lien": "seances/2026-2027/S19/2027-01-04.pdf?v=8dc9e4b4e1d4",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 3
+        },
+        {
+          "date": "2027-01-05",
+          "notion": "N08",
+          "numero": 4,
+          "titre": "Vecteur directeur et droite par deux points",
+          "lien": "seances/2026-2027/S19/2027-01-05.pdf?v=2e9c1d078d79",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 4
+        },
+        {
+          "date": "2027-01-06",
+          "notion": "N08",
+          "numero": 5,
+          "titre": "Équation réduite et pente",
+          "lien": "seances/2026-2027/S19/2027-01-06.pdf?v=068e630f830c",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 5
+        },
+        {
+          "date": "2027-01-07",
+          "notion": "N08",
+          "numero": 6,
+          "titre": "Pente entre deux points",
+          "lien": "seances/2026-2027/S19/2027-01-07.pdf?v=ef8e41b41fea",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 6
+        },
+        {
+          "date": "2027-01-12",
+          "notion": "N08",
+          "numero": 7,
+          "titre": "Alignement et parallélisme",
+          "lien": "seances/2026-2027/S19/2027-01-12.pdf?v=4d88c731619e",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 7
+        },
+        {
+          "date": "2027-01-13",
+          "notion": "N08",
+          "numero": 8,
+          "titre": "Intersection de deux droites",
+          "lien": "seances/2026-2027/S19/2027-01-13.pdf?v=b17490b31cc7",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 8
+        },
+        {
+          "date": "2027-01-14",
+          "notion": "N08",
+          "numero": 9,
+          "titre": "Choisir le bon outil",
+          "lien": "seances/2026-2027/S19/2027-01-14.pdf?v=a0ed13b61d3a",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 9
+        },
+        {
+          "date": "2027-01-18",
+          "notion": "N08",
+          "numero": 10,
+          "titre": "Synthèse N08",
+          "lien": "seances/2026-2027/S19/2027-01-18.pdf?v=cf71c0e519a7",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 10
+        },
+        {
+          "date": "2027-01-19",
+          "notion": "N08",
+          "numero": 11,
+          "titre": "Je prépare le DS2",
+          "lien": "seances/2026-2027/S19/2027-01-19.pdf?v=728e95915a54",
+          "empreinte_document": "38752e1fab70dc94fa25880126c68eeff2190165807ebae6b7450cb71e2010d4",
+          "page_document": 11
+        }
+      ]
+    }
+  ]
+}

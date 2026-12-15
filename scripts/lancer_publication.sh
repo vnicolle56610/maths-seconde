@@ -51,6 +51,9 @@ fi
 
 python3 scripts/publier_ressources_site.py
 
+# Fiches élèves déclarées, découpées par séance pour chaque classe.
+python3 scripts/publier_fiches_seance.py
+
 # Rubrique « Préparer une évaluation » : seuls les devoirs blancs déclarés
 # dans devoirs_blancs.yaml, selon l'état choisi par le professeur.
 if [[ -f "devoirs_blancs.yaml" ]]; then

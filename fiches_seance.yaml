@@ -1,0 +1,14 @@
+# Fiches élèves publiées, par classe ; horizon explicite de publication.
+annee: 2026-2027
+jusqu_au: '2027-07-31'
+classes:
+- id: S06
+  libelle: Seconde 6
+  documents:
+  - N07_VECTEURS_DU_PLAN/FICHES_SEANCE/FICHES_SEANCE_N07_S06.pdf
+  - N08_DROITES_DU_PLAN/FICHES_SEANCE/FICHES_SEANCE_N08_S06.pdf
+- id: S19
+  libelle: Seconde 19
+  documents:
+  - N07_VECTEURS_DU_PLAN/FICHES_SEANCE/FICHES_SEANCE_N07_S19.pdf
+  - N08_DROITES_DU_PLAN/FICHES_SEANCE/FICHES_SEANCE_N08_S19.pdf
