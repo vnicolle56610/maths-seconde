@@ -44,9 +44,9 @@
       }
     },
     "S19": {
-      "date": "2026-12-10",
-      "titre": "N07 Vecteurs du plan : Synthèse",
-      "releve_le": "2026-12-15T01:33:54+01:00",
+      "date": "2026-12-15",
+      "titre": "N07 Vecteurs du plan : Je prépare le mini-test 3",
+      "releve_le": "2026-12-15T10:13:34+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -63,14 +63,14 @@
       ],
       "devoirs": [
         {
-          "date": "2026-12-15",
-          "texte": "le devoir blanc du mini-test 3 (seul, sans le cours, en 30 min) avant le lundi 14/12 ; le corriger avec le corrigé publié le 14/12 au soir et remplir la grille d'auto-évaluation. Savoir : § 5, « À retenir »."
+          "date": "2026-12-16",
+          "texte": "mini-test 3 (30 min, sans calculatrice). Savoir : écrire la formule avant chaque calcul ; conclure par une phrase."
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S19/2026-12-10.pdf?v=ee73e743549e",
-        "date": "2026-12-10",
-        "titre": "Synthèse"
+        "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=affc515509ab",
+        "date": "2026-12-15",
+        "titre": "Je prépare le mini-test 3"
       }
     }
   }
