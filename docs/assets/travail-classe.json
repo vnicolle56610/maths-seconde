@@ -16,7 +16,7 @@
     "S06": {
       "date": "2026-12-15",
       "titre": "N07 Vecteurs du plan : Je prépare le mini-test 3",
-      "releve_le": "2026-12-15T01:29:58+01:00",
+      "releve_le": "2026-12-15T22:16:38+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -34,11 +34,11 @@
       "devoirs": [
         {
           "date": "2026-12-16",
-          "texte": "mini-test 3 (30 min, sans calculatrice). Savoir : écrire la formule avant chaque calcul ; conclure par une phrase."
+          "texte": "mini-test 3 (30 min, sans calculatrice). Savoir : écrire la formule avant chaque calcul ; conclure par une phrase.\nFaire les TD 36, puis TD 48."
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S06/2026-12-15.pdf?v=15490bbc27d5",
+        "lien": "seances/2026-2027/S06/2026-12-15.pdf?v=ad08673a16f9",
         "date": "2026-12-15",
         "titre": "Je prépare le mini-test 3"
       }
@@ -46,7 +46,7 @@
     "S19": {
       "date": "2026-12-15",
       "titre": "N07 Vecteurs du plan : Je prépare le mini-test 3",
-      "releve_le": "2026-12-15T10:13:34+01:00",
+      "releve_le": "2026-12-15T22:16:45+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -68,7 +68,7 @@
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=affc515509ab",
+        "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=e1dd518d6d71",
         "date": "2026-12-15",
         "titre": "Je prépare le mini-test 3"
       }
