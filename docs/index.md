@@ -20,14 +20,14 @@ hide:
   <div class="maths-now-grid">
     <div class="maths-now-evaluation">
       <p class="maths-now-label">Prochaine évaluation</p>
-      <h3>Mini-test 3</h3>
-      <p class="maths-now-date">mercredi 16 décembre</p>
-      <p class="maths-now-meta">30 min · Calculatrice interdite</p>
+      <h3>DS2</h3>
+      <p class="maths-now-date">mercredi 20 janvier</p>
+      <p class="maths-now-meta">50 min · Calculatrice interdite</p>
       <div class="maths-now-actions">
-        <a class="maths-button" href="preparer-evaluation/2026-2027/DEVOIR_BLANC_MT3_N07.pdf">Ouvrir le devoir blanc</a>
-        <a class="maths-now-link" href="preparer-evaluation/#mt3-2026-2027">Savoir quoi réviser →</a>
+        <a class="maths-button" href="preparer-evaluation/#ds2-2026-2027">Voir la préparation</a>
+        <a class="maths-now-link" href="preparer-evaluation/#ds2-2026-2027">Savoir quoi réviser →</a>
       </div>
-      <p class="maths-now-note"><a href="preparer-evaluation/2026-2027/CORRIGE_DEVOIR_BLANC_MT3_N07.pdf">Corrigé et auto-évaluation</a> — après avoir cherché.</p>
+      <p class="maths-now-note">Devoir blanc prévu le lundi 11 janvier.</p>
     </div>
     <div class="maths-now-revisions">
       <p class="maths-now-label">Notions à réviser</p>
@@ -38,6 +38,14 @@ hide:
             <a href="notions/N07-vecteurs-du-plan/#documents" aria-label="Cours et TD : Vecteurs du plan">Cours et TD</a>
             <a href="automatismes/qcm-N07-vecteurs-du-plan/" aria-label="Entraînement court : Vecteurs du plan">Entraînement court</a>
             <a href="notions/N07-vecteurs-du-plan/#parcours-guide" aria-label="Parcours guidé : Vecteurs du plan">Parcours guidé</a>
+          </div>
+        </li>
+        <li>
+          <a class="maths-now-topic" href="notions/N08-droites-equations/">Droites et équations dans le plan</a>
+          <div class="maths-now-resources">
+            <a href="notions/N08-droites-equations/#documents" aria-label="Cours et TD : Droites et équations dans le plan">Cours et TD</a>
+            <a href="automatismes/qcm-N08-droites-equations/" aria-label="Entraînement court : Droites et équations dans le plan">Entraînement court</a>
+            <a href="notions/N08-droites-equations/#parcours-guide" aria-label="Parcours guidé : Droites et équations dans le plan">Parcours guidé</a>
           </div>
         </li>
       </ul>
@@ -117,7 +125,7 @@ hide:
     </div>
     <p>Devoirs blancs et corrigés pour s'entraîner avant chaque mini-test et chaque DS.</p>
 <!-- AUTO-EVAL:START -->
-    <p class="maths-card-next">Prochaine évaluation : <strong>Mini-test 3</strong>, mercredi 16 décembre — devoir blanc et corrigé en ligne.</p>
+    <p class="maths-card-next">Prochaine évaluation : <strong>DS2</strong>, mercredi 20 janvier — devoir blanc en ligne le lundi 11 janvier.</p>
 <!-- AUTO-EVAL:END -->
     <span class="maths-card-arrow">→</span>
   </a>

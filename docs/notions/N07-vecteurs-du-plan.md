@@ -31,7 +31,7 @@ description: Cours et exercices de Seconde sur les vecteurs, coordonnées, norme
       <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
       <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
     </a>
-    <a class="notion-work-card" href="../../preparer-evaluation/#mt3-2026-2027">
+    <a class="notion-work-card" href="../../preparer-evaluation/#ds2-2026-2027">
       <strong>Je prépare un contrôle</strong>
       <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
       <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
@@ -59,7 +59,7 @@ Un vecteur code un déplacement et permet de calculer dans le plan. Les ressourc
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTO-EVAL:START -->
-- 🎯 Évaluée au mini-test 3 du mercredi 16 décembre : [voir le devoir blanc](../preparer-evaluation/index.md#mt3-2026-2027)
+- 🎯 Pour réviser : [devoir blanc du mini-test 3 du mercredi 16 décembre 2026](../preparer-evaluation/index.md#mt3-2026-2027)
 - 🎯 Évaluée au DS2 du mercredi 20 janvier : [devoir blanc en ligne le lundi 11 janvier](../preparer-evaluation/index.md#ds2-2026-2027)
 <!-- AUTO-EVAL:END -->
 

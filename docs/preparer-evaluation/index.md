@@ -21,14 +21,6 @@ Après certaines évaluations, le sujet, des **fiches pour retravailler** et leu
 
 ## À venir
 
-### Mini-test 3 — mercredi 16 décembre {#mt3-2026-2027}
-
-**Mini-test · 30 min · calculatrice interdite**  
-Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md)
-
-- 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_MT3_N07.pdf)
-- ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_MT3_N07.pdf)
-
 ### DS2 — mercredi 20 janvier {#ds2-2026-2027}
 
 **Devoir surveillé · 50 min · calculatrice interdite**  
@@ -74,6 +66,21 @@ Notions : [N12 — Variations et extremums](../notions/N12-variations-extremums.
 ## Pour réviser — évaluations passées
 
 Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
+
+<details class="evaluation-archive" id="mt3-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">Mini-test 3 — mercredi 16 décembre 2026</span>
+<span class="evaluation-archive-notions">N07 — Vecteurs du plan</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
+
+**Mini-test · 30 min · calculatrice interdite**  
+Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md)
+
+- 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_MT3_N07.pdf)
+- ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_MT3_N07.pdf)
+
+</details>
 
 <details class="evaluation-archive" id="ds1-2026-2027" markdown="1">
 <summary>
