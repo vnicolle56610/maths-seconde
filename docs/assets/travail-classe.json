@@ -16,7 +16,7 @@
     "S06": {
       "date": "2026-12-16",
       "titre": "N08 Droites du plan : Une droite : un point et une direction",
-      "releve_le": "2026-12-15T23:01:01+01:00",
+      "releve_le": "2026-12-16T09:39:22+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -38,39 +38,39 @@
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S06/2026-12-16.pdf?v=4d6ea8e1ca2f",
+        "lien": "seances/2026-2027/S06/2026-12-16.pdf?v=dbeef297ff87",
         "date": "2026-12-16",
         "titre": "Une droite : un point et une direction"
       }
     },
     "S19": {
-      "date": "2026-12-15",
-      "titre": "N07 Vecteurs du plan : Je prépare le mini-test 3",
-      "releve_le": "2026-12-15T22:16:45+01:00",
+      "date": "2026-12-16",
+      "titre": "N08 Droites du plan : Une droite : un point et une direction",
+      "releve_le": "2026-12-16T09:39:32+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
-          "lien": "notions/N07-vecteurs-du-plan/#documents"
+          "lien": "notions/N08-droites-equations/#documents"
         },
         {
           "libelle": "Entraînement court",
-          "lien": "automatismes/qcm-N07-vecteurs-du-plan/"
+          "lien": "automatismes/qcm-N08-droites-equations/"
         },
         {
           "libelle": "Parcours guidé",
-          "lien": "notions/N07-vecteurs-du-plan/#parcours-guide"
+          "lien": "notions/N08-droites-equations/#parcours-guide"
         }
       ],
       "devoirs": [
         {
-          "date": "2026-12-16",
-          "texte": "mini-test 3 (30 min, sans calculatrice). Savoir : écrire la formule avant chaque calcul ; conclure par une phrase."
+          "date": "2026-12-17",
+          "texte": "TD 10."
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S19/2026-12-15.pdf?v=e1dd518d6d71",
-        "date": "2026-12-15",
-        "titre": "Je prépare le mini-test 3"
+        "lien": "seances/2026-2027/S19/2026-12-16.pdf?v=f40027c2732e",
+        "date": "2026-12-16",
+        "titre": "Une droite : un point et une direction"
       }
     }
   }
