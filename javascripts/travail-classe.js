@@ -33,6 +33,8 @@
       option.value = info.id;
       select.append(option);
     }
+    // Une seule classe sur le site : pas de choix à faire.
+    if (donnees.groupes.length === 1) groupe = donnees.groupes[0].id;
     select.value = donnees.groupes.some(g => g.id === groupe) ? groupe : "";
     select.addEventListener("change", () => {
       groupe = select.value;
@@ -41,7 +43,9 @@
       document.querySelector("#groupe-travail").focus();
     });
     choix.append(label, select);
-    choix.hidden = !!document.querySelector(".maths-fiches");
+    // 17/12/2026 : le choix restait masqué quand les fiches de séance étaient affichées ; on ne savait pas
+    // de quelle classe était le travail. La classe affichée est désormais toujours visible (et modifiable).
+    choix.hidden = donnees.groupes.length < 2;
     zone.append(choix);
     const lecture = donnees.lectures[select.value];
     if (select.value && !lecture) {
