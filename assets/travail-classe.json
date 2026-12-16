@@ -14,9 +14,9 @@
   ],
   "lectures": {
     "S06": {
-      "date": "2026-12-16",
-      "titre": "N08 Droites du plan : Une droite : un point et une direction",
-      "releve_le": "2026-12-16T09:39:22+01:00",
+      "date": "2026-12-17",
+      "titre": "N08 Droites du plan : Un point est-il sur la droite ?",
+      "releve_le": "2026-12-17T00:04:36+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -33,20 +33,20 @@
       ],
       "devoirs": [
         {
-          "date": "2026-12-17",
-          "texte": "TD 10."
+          "date": "2026-12-18",
+          "texte": "TD 6 (fin)."
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S06/2026-12-16.pdf?v=dbeef297ff87",
-        "date": "2026-12-16",
-        "titre": "Une droite : un point et une direction"
+        "lien": "seances/2026-2027/S06/2026-12-17.pdf?v=90805d271b3d",
+        "date": "2026-12-17",
+        "titre": "Un point est-il sur la droite ?"
       }
     },
     "S19": {
-      "date": "2026-12-16",
-      "titre": "N08 Droites du plan : Une droite : un point et une direction",
-      "releve_le": "2026-12-16T09:39:32+01:00",
+      "date": "2026-12-17",
+      "titre": "N08 Droites du plan : Un point est-il sur la droite ?",
+      "releve_le": "2026-12-17T00:04:40+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -63,14 +63,14 @@
       ],
       "devoirs": [
         {
-          "date": "2026-12-17",
-          "texte": "TD 10."
+          "date": "2027-01-04",
+          "texte": "TD 6 (fin)."
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S19/2026-12-16.pdf?v=f40027c2732e",
-        "date": "2026-12-16",
-        "titre": "Une droite : un point et une direction"
+        "lien": "seances/2026-2027/S19/2026-12-17.pdf?v=54a3cb4368f6",
+        "date": "2026-12-17",
+        "titre": "Un point est-il sur la droite ?"
       }
     }
   }
