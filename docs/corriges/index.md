@@ -59,4 +59,8 @@ Corrigés destinés aux élèves, classés par notion.
 - [Corrigé parcours guidé N07 — Fiche 3 — Coordonnées d'un vecteur](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3_CORRIGE.pdf)
 - [Corrigé parcours guidé N07 — Fiche 4 — Norme, distance et milieu](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_4_CORRIGE.pdf)
 - [Corrigé parcours guidé N07 — Fiche 5 — Colinéarité, alignement, parallélisme](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_5_CORRIGE.pdf)
+
+## N08 — Droites et équations dans le plan
+
+- [Corrigé TD N08](CORRIGE_TD_N08_DROITES_DU_PLAN_AVEC_ENONCES.pdf)
 <!-- AUTO-DOCS:END -->

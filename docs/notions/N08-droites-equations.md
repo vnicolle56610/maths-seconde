@@ -55,6 +55,7 @@ Une droite peut être décrite par un point, une direction, une pente ou une éq
 <!-- AUTO-DOCS:START -->
 - [Cours N08 — Droites et équations dans le plan](../cours/COURS_N08_DROITES_DU_PLAN.pdf)
 - [TD N08 — Droites et équations dans le plan](../td/TD_N08_DROITES_DU_PLAN.pdf)
+- [Corrigé TD N08](../corriges/CORRIGE_TD_N08_DROITES_DU_PLAN_AVEC_ENONCES.pdf)
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTO-EVAL:START -->
