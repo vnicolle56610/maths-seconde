@@ -15,7 +15,58 @@ import yaml
 from synchronisation.config import charger_configuration
 
 
+LATEX_TITRE = [(r"\mapsto", "↦"), (r"\leqslant", "⩽"), (r"\geqslant", "⩾"), (r"\times", "×"), (r"\,", " "),
+               ("^2", "²"), ("^3", "³"), ("~", " "), ("'", "’")]
+
+
+def arguments_latex(texte):
+    """Arguments {…} successifs en tête de texte (accolades imbriquées comprises)."""
+    args, i = [], 0
+    while i < len(texte) and texte[i] == "{":
+        niveau, j = 0, i
+        while j < len(texte):
+            niveau += {"{": 1, "}": -1}.get(texte[j], 0)
+            if niveau == 0:
+                break
+            j += 1
+        args.append(texte[i + 1:j])
+        i = j + 1
+    return args
+
+
+def titre_texte(latex):
+    """Titre LaTeX simple → texte ; None s'il reste une commande inconnue."""
+    t = re.sub(r"\\\(\s*(.*?)\s*\\\)", lambda m: m[1].replace("-", "−"), latex)
+    for avant, apres in LATEX_TITRE:
+        t = t.replace(avant, apres)
+    t = re.sub(r"\s+", " ", t).strip()
+    return None if re.search(r"[\\{}$^_]", t) else t
+
+
+def titres_source(pdf):
+    """Titres imprimés des fiches, pris dans les commandes « entete » du source .tex voisin : le texte du PDF perd
+    les exposants et les flèches (« x ↦ ax² » donne une ligne « 2 ») et coupe les titres longs."""
+    tex = pdf.with_suffix(".tex")
+    if not tex.exists():
+        return {}
+    titres = {}
+    for ligne in tex.read_text(encoding="utf-8").splitlines():
+        if not ligne.startswith("\\entete{"):
+            continue
+        args = arguments_latex(ligne[len("\\entete"):])
+        k = next((i for i, a in enumerate(args) if re.search(r"\b\d{1,2}/\d{1,2}\b", a)), None)
+        numero = re.match(r"\D*(\d+)", args[0]) if args else None
+        if k is None or k + 1 >= len(args) or not numero:
+            continue
+        jour, mois = re.search(r"\b(\d{1,2})/(\d{1,2})\b", args[k]).groups()
+        titre = titre_texte(args[k + 1])
+        if titre:
+            titres[int(numero[1])] = ((int(jour), int(mois)), titre)
+    return titres
+
+
 def lire_pages(pdf, classe, annee):
+    source = titres_source(pdf)
     texte = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], check=True,
                            capture_output=True, text=True).stdout
     pages = texte.split("\f")
@@ -33,6 +84,9 @@ def lire_pages(pdf, classe, annee):
         mois = int(m[4])
         date = dt.date(annee if mois >= 8 else annee + 1, mois, int(m[3]))
         titre = lignes[1].strip() if m[5] == code else m[5].strip()
+        jour_mois, titre_source = source.get(int(m[1]), (None, ""))
+        if jour_mois == (int(m[3]), mois) and titre_source:
+            titre = titre_source  # même fiche, même date : le titre du source fait foi
         resultat.append({"date": date.isoformat(), "notion": code, "numero": int(m[1]),
                          "page_pdf": i, "titre": titre})
     return resultat
