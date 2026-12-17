@@ -378,7 +378,8 @@ class Rendu:
         if self.dossier_source is not None:
             env = dict(os.environ, TEXINPUTS=f"{self.dossier_source}{os.pathsep}{os.environ.get('TEXINPUTS', '')}")
         r = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "f.tex"],
-                           cwd=rep, capture_output=True, text=True, timeout=120, env=env)
+                           cwd=rep, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                           timeout=120, env=env)
         if r.returncode != 0:
             fin = "\n".join(r.stdout.splitlines()[-25:])
             raise ErreurSource(f"compilation de figure impossible :\n{fin}")

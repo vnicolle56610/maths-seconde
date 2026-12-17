@@ -25,6 +25,17 @@ if str(SCRIPT_DIR) not in sys.path:
 import publier_ressources_site as publisher
 import publication_manifest as pm
 
+# Fiches de séance préparées depuis PRONOTE (17/12/2026) : le bouton « Déployer sur GitHub Pages » les publie
+# avec le site, après les contrôles de pronote_notes/publier_fiches_preparees.py. Module absent (autre poste) :
+# déploiement habituel, sans les fiches.
+FICHES_DIR = SCRIPT_DIR.parents[2] / "pronote_notes"
+try:
+    if FICHES_DIR.is_dir() and str(FICHES_DIR) not in sys.path:
+        sys.path.append(str(FICHES_DIR))
+    import publier_fiches_preparees as fiches_seance
+except ImportError:
+    fiches_seance = None
+
 
 PUBLIC_SITE_URL = (
     f"https://vnicolle56610.github.io/{publisher.PROJECT_ROOT.name}/"
@@ -1084,6 +1095,49 @@ class PublicationApp:
             parent=self.root,
         )
 
+    def _examiner_fiches_seance(self):
+        """Fiches de séance préparées à joindre au déploiement.
+
+        None : rien à joindre (aucune fiche préparée, module absent, ou
+        déploiement sans les fiches accepté) ; False : déploiement annulé ;
+        sinon l'examen du site, à commiter et pousser avant le déploiement.
+        """
+        if fiches_seance is None:
+            self._append_output(
+                "FICHES DE SÉANCE\n================\n\n"
+                f"Module introuvable ({FICHES_DIR}) : déploiement sans "
+                "les fiches préparées."
+            )
+            return None
+        self.status.set("Contrôle des fiches de séance préparées…")
+        self._set_busy(True)
+        try:
+            examen = fiches_seance.examiner_site(
+                publisher.PROJECT_ROOT.name,
+                publisher.PROJECT_ROOT.parent,
+                signaler=self.status.set,
+            )
+        finally:
+            self._set_busy(False)
+        self._append_output(
+            "FICHES DE SÉANCE PRÉPARÉES\n"
+            "==========================\n\n"
+            + fiches_seance.texte_examen({"sites": [examen]})
+        )
+        if examen["statut"] == "à publier":
+            return examen
+        if examen["statut"] != "bloqué":
+            return None
+        motif = "\n".join(examen["motifs"])
+        poursuivre = messagebox.askyesno(
+            "Fiches de séance non publiables",
+            f"Les fiches de séance préparées ne peuvent pas être jointes "
+            f"au déploiement :\n\n{motif}\n\n"
+            "Déployer quand même le site, sans elles ?",
+            parent=self.root,
+        )
+        return None if poursuivre else False
+
     def deploy_github_pages(self) -> None:
         executable = self._mkdocs_executable_or_error()
         if executable is None:
@@ -1105,11 +1159,23 @@ class PublicationApp:
             self.status.set("Déploiement bloqué par le pré-vol Git.")
             return
 
+        examen_fiches = self._examiner_fiches_seance()
+        if examen_fiches is False:
+            return
+        texte_fiches = ""
+        if examen_fiches is not None:
+            texte_fiches = (
+                "\n\nFiches de séance préparées, publiées avec le site "
+                f"({len(examen_fiches['fichiers'])} fichier(s)) :\n"
+                + "\n".join(examen_fiches["resume"][:12])
+            )
+
         confirmed = messagebox.askyesno(
             "Déployer le site public",
             "Cette opération va reconstruire le site depuis une copie Git "
             "temporaire propre de origin/main, puis le publier sur GitHub "
-            "Pages.\n\n"
+            "Pages."
+            f"{texte_fiches}\n\n"
             f"Adresse publique :\n{PUBLIC_SITE_URL}\n\n"
             "Continuer ?",
             parent=self.root,
@@ -1119,7 +1185,37 @@ class PublicationApp:
 
         self._set_busy(True)
         worktree_path: Path | None = None
+        verrous = []
         try:
+            if examen_fiches is not None:
+                try:
+                    verrous = fiches_seance.verrou()
+                    commit = fiches_seance.commiter_et_pousser(
+                        examen_fiches,
+                        publisher.PROJECT_ROOT.parent,
+                        signaler=self.status.set,
+                    )
+                except (fiches_seance.Arret, fiches_seance.Blocage) as error:
+                    self._append_output(
+                        "FICHES DE SÉANCE NON PUBLIÉES\n"
+                        "=============================\n\n"
+                        f"{error}\n\nRien n'a été déployé."
+                    )
+                    messagebox.showerror(
+                        "Déploiement arrêté",
+                        f"Les fiches de séance n'ont pas pu être commitées "
+                        f"et poussées :\n\n{error}\n\nRien n'a été déployé.",
+                        parent=self.root,
+                    )
+                    self.status.set("Déploiement arrêté : fiches de séance non poussées.")
+                    return
+                self._append_output(
+                    "FICHES DE SÉANCE\n"
+                    "================\n\n"
+                    f"Commit {commit} poussé sur origin/main "
+                    f"({len(examen_fiches['fichiers'])} fichier(s)) ; "
+                    "elles partent avec ce déploiement."
+                )
             with tempfile.TemporaryDirectory(
                 prefix=f"{publisher.PROJECT_ROOT.name}-deploy-"
             ) as deploy_directory:
@@ -1173,6 +1269,8 @@ class PublicationApp:
             self.status.set("Échec du déploiement GitHub Pages.")
             return
         finally:
+            for flux in verrous:
+                flux.close()
             self._set_busy(False)
 
         if completed.returncode != 0:
