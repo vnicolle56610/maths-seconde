@@ -16,7 +16,7 @@
     "S06": {
       "date": "2026-12-17",
       "titre": "N08 Droites du plan : Un point est-il sur la droite ?",
-      "releve_le": "2026-12-17T00:51:43+01:00",
+      "releve_le": "2026-12-17T13:27:35+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -34,11 +34,11 @@
       "devoirs": [
         {
           "date": "2026-12-18",
-          "texte": "TD 6 (fin)."
+          "texte": "leçon du jour\nTD13"
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S06/2026-12-17.pdf?v=650f7cb04d61",
+        "lien": "seances/2026-2027/S06/2026-12-17.pdf?v=1cb8b23cedf1",
         "date": "2026-12-17",
         "titre": "Un point est-il sur la droite ?"
       }
