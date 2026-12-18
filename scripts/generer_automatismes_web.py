@@ -1016,7 +1016,7 @@ def lire_series(source: str, rendu: Rendu | None) -> list[Serie]:
                   else "Réponses courtes — type épreuve")
         else:
             a3, j = lire_argument(frame, j) if nb_bandeau >= 3 else ("", j)
-        ml = re.search(r"Série\s+([A-Z])", a2) or re.search(r"Série\s+([A-Z])", a1 + a3)
+        ml = re.search(r"Série\s+([A-Z]\d?)", a2) or re.search(r"Série\s+([A-Z]\d?)", a1 + a3)   # R1, R2… : séries de reprise (18/12/2026)
         if not ml:
             continue
         lettre = ml.group(1)

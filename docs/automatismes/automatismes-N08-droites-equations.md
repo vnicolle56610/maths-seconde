@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Seconde – Droites et équations dans le plan : exercices corrigés et entraînement interactif"
-description: "24 questions d'automatismes de Seconde (droites et équations dans le plan), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "42 questions d'automatismes de Seconde (droites et équations dans le plan), sans calculatrice, en 7 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N08 — Droites et équations dans le plan
 
-24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+42 questions **sans calculatrice**, réparties en 7 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N08-droites-equations.md){ .md-button .md-button--primary }
@@ -149,6 +149,111 @@ description: "24 questions d'automatismes de Seconde (droites et équations dans
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Le coefficient directeur donne une reconnaissance rapide de la position relative.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une équation cartésienne peut toujours être testée en remplaçant les coordonnées.</div>
+
+## Série R1 — Reprise : coordonnées et colinéarité
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Répondre sans calculatrice. Le repère est orthonormé.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Calculer <span class="arithmatex">\(-3\times(-4)-5\times(-2)\)</span>.</li>
+<li value="2">Avec <span class="arithmatex">\(A(-2\,;\,5)\)</span> et <span class="arithmatex">\(B(3\,;\,-1)\)</span>, calculer les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
+<li value="3">Calculer <span class="arithmatex">\(\det(\vec u,\vec v)\)</span> avec <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}4\\-6\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-2\\3\end{smallmatrix}\right)\)</span>. Conclure.</li>
+<li value="4">Déterminer <span class="arithmatex">\(k\)</span> pour que <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}3\\k\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-4\\6\end{smallmatrix}\right)\)</span> soient colinéaires.</li>
+<li value="5">Les points <span class="arithmatex">\(A(1\,;\,2)\)</span>, <span class="arithmatex">\(B(3\,;\,5)\)</span> et <span class="arithmatex">\(C(9\,;\,13)\)</span> sont-ils alignés ?</li>
+<li value="6">Avec <span class="arithmatex">\(A(1\,;\,2)\)</span> et <span class="arithmatex">\(B(3\,;\,5)\)</span>, déterminer <span class="arithmatex">\(y\)</span> pour que <span class="arithmatex">\(M(5\,;\,y)\)</span> soit sur la droite <span class="arithmatex">\((AB)\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li><span class="arithmatex">\(\overrightarrow{AB}\)</span> : coordonnées de <span class="arithmatex">\(B\)</span> moins celles de <span class="arithmatex">\(A\)</span>.</li><li><span class="arithmatex">\(\begin{vmatrix}x&amp;x'\\y&amp;y'\end{vmatrix}=\)</span><wbr><span class="arithmatex">\(xy'-yx'\)</span>.</li><li>Colinéaires si et seulement si le déterminant est nul.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q1 : soustraire un nombre négatif.</li><li>Q5 : des points qui « semblent » alignés ne le sont pas forcément.</li></ul>
+
+??? success "Corrigé de la série R1"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(12-(-10)=\boxed{22}\)</span> (calcul numérique)</li>
+    <li value="2"><span class="arithmatex">\(\overrightarrow{AB}\left(\begin{smallmatrix}3-(-2)\\-1-5\end{smallmatrix}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{\left(\begin{smallmatrix}5\\-6\end{smallmatrix}\right)}\)</span> (N07)</li>
+    <li value="3"><span class="arithmatex">\(\begin{vmatrix}4&amp;-2\\-6&amp;3\end{vmatrix}=\)</span><wbr><span class="arithmatex">\(12-12=\)</span><wbr><span class="arithmatex">\(\boxed{0}\)</span> : <strong class="auto-resultat">colinéaires</strong> (N07)</li>
+    <li value="4"><span class="arithmatex">\(\det(\vec u,\vec v)=\)</span><wbr><span class="arithmatex">\(18+4k\)</span>, nul pour <span class="arithmatex">\(\boxed{k=-\frac92}\)</span> (N07)</li>
+    <li value="5"><span class="arithmatex">\(\overrightarrow{AB}\left(\begin{smallmatrix}2\\3\end{smallmatrix}\right)\)</span>, <span class="arithmatex">\(\overrightarrow{AC}\left(\begin{smallmatrix}8\\11\end{smallmatrix}\right)\)</span> : <span class="arithmatex">\(\det=\)</span><wbr><span class="arithmatex">\(2\times11-3\times8=\)</span><wbr><span class="arithmatex">\(-2\neq0\)</span>, <strong class="auto-resultat">non</strong> (N07)</li>
+    <li value="6"><span class="arithmatex">\(\det(\overrightarrow{AB},\overrightarrow{AM})=\)</span><wbr><span class="arithmatex">\(\begin{vmatrix}2&amp;4\\3&amp;y-2\end{vmatrix}=\)</span><wbr><span class="arithmatex">\(2(y-2)-12=\)</span><wbr><span class="arithmatex">\(2y-16\)</span> <span class="arithmatex">\(2y-16=0\iff\boxed{y=8}\)</span> (N07)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> <span class="arithmatex">\(M\in(AB)\)</span> si et seulement si <span class="arithmatex">\(\overrightarrow{AB}\)</span> et <span class="arithmatex">\(\overrightarrow{AM}\)</span> sont colinéaires : c'est l'idée de l'équation cartésienne.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q5 : <span class="arithmatex">\(\overrightarrow{AC}\)</span> n'est pas un multiple de <span class="arithmatex">\(\overrightarrow{AB}\)</span> : <span class="arithmatex">\(4\times3=12\neq11\)</span>.</div>
+
+## Série R2 — Reprise : milieu, distance, Chasles
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Répondre sans calculatrice. Le repère est orthonormé.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Simplifier <span class="arithmatex">\(\sqrt{45}\)</span>.</li>
+<li value="2">Un prix passe de <span class="arithmatex">\(40\)</span> € à <span class="arithmatex">\(50\)</span> €. Quel est le pourcentage d'augmentation ?</li>
+<li value="3">Calculer les coordonnées du milieu <span class="arithmatex">\(I\)</span> de <span class="arithmatex">\([AB]\)</span>, avec <span class="arithmatex">\(A(-3\,;\,4)\)</span> et <span class="arithmatex">\(B(5\,;\,-1)\)</span>.</li>
+<li value="4">Calculer la distance <span class="arithmatex">\(AB\)</span>, avec <span class="arithmatex">\(A(-1\,;\,2)\)</span> et <span class="arithmatex">\(B(3\,;\,-4)\)</span>.</li>
+<li value="5">Simplifier <span class="arithmatex">\(\overrightarrow{MN}-\overrightarrow{PN}+\overrightarrow{PM}\)</span>.</li>
+<li value="6">Avec <span class="arithmatex">\(A(1\,;\,2)\)</span>, <span class="arithmatex">\(B(4\,;\,3)\)</span> et <span class="arithmatex">\(C(6\,;\,-1)\)</span>, calculer les coordonnées de <span class="arithmatex">\(D\)</span> tel que <span class="arithmatex">\(ABCD\)</span> soit un parallélogramme.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Milieu : moyenne des abscisses, moyenne des ordonnées.</li><li><span class="arithmatex">\(AB=\)</span><wbr><span class="arithmatex">\(\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}\)</span>.</li><li><span class="arithmatex">\(-\overrightarrow{PN}=\)</span><wbr><span class="arithmatex">\(\overrightarrow{NP}\)</span>.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q2 : l'augmentation se compare au prix de départ.</li><li>Q6 : l'ordre des lettres compte : <span class="arithmatex">\(\overrightarrow{AB}=\)</span><wbr><span class="arithmatex">\(\overrightarrow{DC}\)</span>.</li></ul>
+
+??? success "Corrigé de la série R2"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(\sqrt{9\times5}=\)</span><wbr><span class="arithmatex">\(\boxed{3\sqrt5}\)</span> (N04 : racines)</li>
+    <li value="2"><span class="arithmatex">\(\frac{10}{40}=0{,}25\)</span> : <span class="arithmatex">\(\boxed{+25\,\%}\)</span> (évolutions)</li>
+    <li value="3"><span class="arithmatex">\(I\left(\frac{-3+5}{2}\,;\,\frac{4+(-1)}{2}\right)\)</span>, soit <span class="arithmatex">\(\boxed{I\left(1\,;\,\frac32\right)}\)</span> (N07)</li>
+    <li value="4"><span class="arithmatex">\(AB=\)</span><wbr><span class="arithmatex">\(\sqrt{4^2+(-6)^2}=\)</span><wbr><span class="arithmatex">\(\sqrt{52}=\)</span><wbr><span class="arithmatex">\(\boxed{2\sqrt{13}}\)</span> (N07)</li>
+    <li value="5"><span class="arithmatex">\(\overrightarrow{MN}+\overrightarrow{NP}+\overrightarrow{PM}=\)</span><wbr><span class="arithmatex">\(\overrightarrow{MP}+\overrightarrow{PM}=\)</span><wbr><span class="arithmatex">\(\boxed{\vec 0}\)</span> (N07 : Chasles)</li>
+    <li value="6"><span class="arithmatex">\(D(x\,;\,y)\)</span> : <span class="arithmatex">\(\overrightarrow{AB}=\overrightarrow{DC}\iff\)</span><wbr><span class="arithmatex">\( 6-x=3\text{ et }-1-y=1\)</span>, donc <span class="arithmatex">\(\boxed{D(3\,;\,-2)}\)</span> (N07)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Pour <span class="arithmatex">\(D\)</span>, noter <span class="arithmatex">\((x\,;\,y)\)</span> ses coordonnées, puis écrire l'égalité de deux vecteurs composante par composante.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 : <span class="arithmatex">\(+25\,\%\)</span>, pas <span class="arithmatex">\(+20\,\%\)</span> (<span class="arithmatex">\(10\)</span> € rapportés à <span class="arithmatex">\(40\)</span> €, pas à <span class="arithmatex">\(50\)</span> €).</div>
+
+## Série R3 — Reprise : fractions, isoler, résoudre
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Répondre sans calculatrice.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Calculer <span class="arithmatex">\(\dfrac{5-(-3)}{2-6}\)</span>.</li>
+<li value="2">Calculer <span class="arithmatex">\(\dfrac23-\dfrac34\)</span>.</li>
+<li value="3">Dans la formule <span class="arithmatex">\(P=2(L+\ell)\)</span>, exprimer <span class="arithmatex">\(\ell\)</span> en fonction de <span class="arithmatex">\(P\)</span> et de <span class="arithmatex">\(L\)</span>.</li>
+<li value="4">Résoudre <span class="arithmatex">\(5-3x=2x+15\)</span>.</li>
+<li value="5">Calculer <span class="arithmatex">\(-2x^2+3x-1\)</span> pour <span class="arithmatex">\(x=-2\)</span>.</li>
+<li value="6">Résoudre <span class="arithmatex">\(-2x+5\leqslant11\)</span>. Donner les solutions sous forme d'intervalle.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Calculer numérateur et dénominateur à part.</li><li>Même dénominateur avant de soustraire.</li><li>Transposer, puis diviser les deux membres.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q5 : <span class="arithmatex">\(-2x^2\)</span> : on élève <span class="arithmatex">\(-2\)</span> au carré avant de multiplier par <span class="arithmatex">\(-2\)</span>.</li><li>Q6 : diviser par un nombre négatif change le sens de l'inégalité.</li></ul>
+
+??? success "Corrigé de la série R3"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(\frac{8}{-4}=\boxed{-2}\)</span> (calcul numérique)</li>
+    <li value="2"><span class="arithmatex">\(\frac{8}{12}-\frac{9}{12}=\)</span><wbr><span class="arithmatex">\(\boxed{-\frac1{12}}\)</span> (N03 : fractions)</li>
+    <li value="3"><span class="arithmatex">\(\frac P2=L+\ell\)</span>, donc <span class="arithmatex">\(\boxed{\ell=\frac P2-L}\)</span> (N04)</li>
+    <li value="4"><span class="arithmatex">\(5-3x=2x+15\iff\)</span><wbr><span class="arithmatex">\(-5x=10\iff\)</span><wbr><span class="arithmatex">\(\boxed{x=-2}\)</span> (N05)</li>
+    <li value="5"><span class="arithmatex">\(-2\times4+3\times(-2)-1=\)</span><wbr><span class="arithmatex">\(-8-6-1=\)</span><wbr><span class="arithmatex">\(\boxed{-15}\)</span> (N04)</li>
+    <li value="6"><span class="arithmatex">\(-2x\leqslant6\iff\)</span><wbr><span class="arithmatex">\( x\geqslant-3\)</span> : <span class="arithmatex">\(\boxed{[-3\,;\,+\infty[}\)</span> (N05)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Pour isoler une lettre, on transpose les termes, puis on divise les deux membres par le même nombre non nul.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(\ell=\frac{P-2L}{2}\)</span> est aussi juste.</div>
 
 ---
 
