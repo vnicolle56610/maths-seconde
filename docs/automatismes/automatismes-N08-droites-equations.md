@@ -54,7 +54,7 @@ description: "24 questions d'automatismes de Seconde (droites et équations dans
 </div>
 
 <ol class="auto-questions">
-<li value="1">Donner une équation de la droite passant par <span class="arithmatex">\(A(0\,;\,1)\)</span> et de vecteur directeur <span class="arithmatex">\((2\,;\,3)\)</span>.</li>
+<li value="1">Donner une équation de la droite passant par <span class="arithmatex">\(A(0\,;\,1)\)</span> et de vecteur directeur <span class="arithmatex">\(\vec u(2\,;\,3)\)</span>.</li>
 <li value="2">Donner l’équation réduite de la droite de coefficient directeur <span class="arithmatex">\(2\)</span> passant par <span class="arithmatex">\(A(1\,;\,4)\)</span>.</li>
 <li value="3">Écrire <span class="arithmatex">\(2x-y+5=0\)</span> sous forme réduite.</li>
 <li value="4">Sur la droite <span class="arithmatex">\(y=-x+3\)</span>, quelle est l’ordonnée du point d’abscisse <span class="arithmatex">\(5\)</span> ?</li>
@@ -74,7 +74,7 @@ description: "24 questions d'automatismes de Seconde (droites et équations dans
     <li value="2"><span class="arithmatex">\(y=2x+p\)</span>, <span class="arithmatex">\(4=2+p\)</span>, donc <span class="arithmatex">\(\boxed{y=2x+2}\)</span>.</li>
     <li value="3"><span class="arithmatex">\(-y=-2x-5\)</span>, donc <span class="arithmatex">\(\boxed{y=2x+5}\)</span>.</li>
     <li value="4"><span class="arithmatex">\(y=-5+3=\boxed{-2}\)</span>.</li>
-    <li value="5">Un vecteur directeur est <span class="arithmatex">\(\boxed{(0\,;\,1)}\)</span>.</li>
+    <li value="5">Un vecteur directeur est <span class="arithmatex">\(\vec u\boxed{(0\,;\,1)}\)</span>.</li>
     <li value="6"><span class="arithmatex">\(m=\)</span><wbr><span class="arithmatex">\(\dfrac{9-3}{5-2}=\)</span><wbr><span class="arithmatex">\(\boxed{2}\)</span>.</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Pour trouver <span class="arithmatex">\(p\)</span>, on remplace <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(y\)</span> par les coordonnées d'un point de la droite.</div>
@@ -125,7 +125,7 @@ description: "24 questions d'automatismes de Seconde (droites et équations dans
 
 <ol class="auto-questions">
 <li value="1">La droite passant par <span class="arithmatex">\((0\,;\,2)\)</span> et <span class="arithmatex">\((1\,;\,5)\)</span> a pour équation :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(y=3x+2\)</span></li><li><span class="arithmatex">\(y=2x+3\)</span></li><li><span class="arithmatex">\(y=5x+1\)</span></li><li><span class="arithmatex">\(y=x+2\)</span></li></ol></li>
-<li value="2">Un vecteur directeur de <span class="arithmatex">\(4x+2y-7=0\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((4\,;\,2)\)</span></li><li><span class="arithmatex">\((-2\,;\,4)\)</span></li><li><span class="arithmatex">\((2\,;\,4)\)</span></li><li><span class="arithmatex">\((7\,;\,0)\)</span></li></ol></li>
+<li value="2">Un vecteur directeur <span class="arithmatex">\(\vec u\)</span> de <span class="arithmatex">\(4x+2y-7=0\)</span> a pour coordonnées :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((4\,;\,2)\)</span></li><li><span class="arithmatex">\((-2\,;\,4)\)</span></li><li><span class="arithmatex">\((2\,;\,4)\)</span></li><li><span class="arithmatex">\((7\,;\,0)\)</span></li></ol></li>
 <li value="3">L’intersection de <span class="arithmatex">\(y=x-1\)</span> et <span class="arithmatex">\(y=3\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((3\,;\,2)\)</span></li><li><span class="arithmatex">\((4\,;\,3)\)</span></li><li><span class="arithmatex">\((2\,;\,3)\)</span></li><li><span class="arithmatex">\((3\,;\,4)\)</span></li></ol></li>
 <li value="4">Les droites <span class="arithmatex">\(y=-2x+1\)</span> et <span class="arithmatex">\(4x+2y-5=0\)</span> sont :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(sécantes\)</span></li><li><span class="arithmatex">\(parallèles\)</span></li><li><span class="arithmatex">\(confondues\)</span></li><li><span class="arithmatex">\(verticales\)</span></li></ol></li>
 <li value="5">Lequel de ces nombres est un diviseur de <span class="arithmatex">\(84\)</span> ?<ol class="auto-choix" type="A"><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(12\)</span></li><li><span class="arithmatex">\(15\)</span></li></ol></li>

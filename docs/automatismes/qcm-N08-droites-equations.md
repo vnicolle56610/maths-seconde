@@ -129,7 +129,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "B",
    "theme": "Équations de droites",
    "type": "flash",
-   "enonce": "Donner une équation de la droite passant par <span class=\"arithmatex\">\\(A(0\\,;\\,1)\\)<\/span> et de vecteur directeur <span class=\"arithmatex\">\\((2\\,;\\,3)\\)<\/span>.",
+   "enonce": "Donner une équation de la droite passant par <span class=\"arithmatex\">\\(A(0\\,;\\,1)\\)<\/span> et de vecteur directeur <span class=\"arithmatex\">\\(\\vec u(2\\,;\\,3)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
@@ -181,7 +181,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Un vecteur directeur est <span class=\"arithmatex\">\\(\\boxed{(0\\,;\\,1)}\\)<\/span>.",
+   "corrige": "Un vecteur directeur est <span class=\"arithmatex\">\\(\\vec u\\boxed{(0\\,;\\,1)}\\)<\/span>.",
    "methode": "Pour trouver <span class=\"arithmatex\">\\(p\\)<\/span>, on remplace <span class=\"arithmatex\">\\(x\\)<\/span> et <span class=\"arithmatex\">\\(y\\)<\/span> par les coordonnées d'un point de la droite."
   },
   {
@@ -295,7 +295,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Type épreuve anticipée — QCM",
    "type": "qcm",
-   "enonce": "Un vecteur directeur de <span class=\"arithmatex\">\\(4x+2y-7=0\\)<\/span> est :",
+   "enonce": "Un vecteur directeur <span class=\"arithmatex\">\\(\\vec u\\)<\/span> de <span class=\"arithmatex\">\\(4x+2y-7=0\\)<\/span> a pour coordonnées :",
    "contexte": [],
    "choix": [
     "<span class=\"arithmatex\">\\((4\\,;\\,2)\\)<\/span>",
