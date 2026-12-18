@@ -14,9 +14,9 @@
   ],
   "lectures": {
     "S06": {
-      "date": "2026-12-17",
-      "titre": "N08 Droites du plan : Un point est-il sur la droite ?",
-      "releve_le": "2026-12-17T13:27:35+01:00",
+      "date": "2026-12-18",
+      "titre": "N08 Droites du plan : Vecteur directeur associé et droite par deux points",
+      "releve_le": "2026-12-18T08:00:51+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -31,16 +31,11 @@
           "lien": "notions/N08-droites-equations/#parcours-guide"
         }
       ],
-      "devoirs": [
-        {
-          "date": "2026-12-18",
-          "texte": "leçon du jour\nTD13"
-        }
-      ],
+      "devoirs": [],
       "fiche_seance": {
-        "lien": "seances/2026-2027/S06/2026-12-17.pdf?v=1cb8b23cedf1",
-        "date": "2026-12-17",
-        "titre": "Un point est-il sur la droite ?"
+        "lien": "seances/2026-2027/S06/2026-12-18.pdf?v=26668ee5954e",
+        "date": "2026-12-18",
+        "titre": "Vecteur directeur associé et droite par deux points"
       }
     },
     "S19": {

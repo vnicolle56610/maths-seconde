@@ -5,7 +5,7 @@
     {
       "id": "S06",
       "libelle": "Seconde 6",
-      "date_pronote": "2026-12-17",
+      "date_pronote": "2026-12-18",
       "fiches": [
         {
           "date": "2026-12-04",
@@ -66,8 +66,8 @@
           "notion": "N08",
           "numero": 1,
           "titre": "Une droite : un point et une direction",
-          "lien": "seances/2026-2027/S06/2026-12-16.pdf?v=3a15401da36c",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2026-12-16.pdf?v=2646085ffa2a",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 1
         },
         {
@@ -75,8 +75,8 @@
           "notion": "N08",
           "numero": 2,
           "titre": "Un point est-il sur la droite ?",
-          "lien": "seances/2026-2027/S06/2026-12-17.pdf?v=1cb8b23cedf1",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2026-12-17.pdf?v=95ac4501cf65",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 2
         },
         {
@@ -84,8 +84,8 @@
           "notion": "N08",
           "numero": 3,
           "titre": "Vecteur directeur associé et droite par deux points",
-          "lien": "seances/2026-2027/S06/2026-12-18.pdf?v=bb4b81308ec4",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2026-12-18.pdf?v=26668ee5954e",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 3
         },
         {
@@ -93,8 +93,8 @@
           "notion": "N08",
           "numero": 4,
           "titre": "Équations de droites : je m’entraîne",
-          "lien": "seances/2026-2027/S06/2027-01-05.pdf?v=c2e376995f74",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-05.pdf?v=cf9ec0885ce6",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 4
         },
         {
@@ -102,8 +102,8 @@
           "notion": "N08",
           "numero": 5,
           "titre": "Équation réduite et pente",
-          "lien": "seances/2026-2027/S06/2027-01-06.pdf?v=905d0ca95e09",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-06.pdf?v=02962a5cb260",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 5
         },
         {
@@ -111,8 +111,8 @@
           "notion": "N08",
           "numero": 6,
           "titre": "Pente entre deux points",
-          "lien": "seances/2026-2027/S06/2027-01-07.pdf?v=ed30dcef867f",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-07.pdf?v=19e031aa94c6",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 6
         },
         {
@@ -120,8 +120,8 @@
           "notion": "N08",
           "numero": 7,
           "titre": "Alignement et parallélisme",
-          "lien": "seances/2026-2027/S06/2027-01-08.pdf?v=5c9f25f62793",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-08.pdf?v=7c2fd0c9109f",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 7
         },
         {
@@ -129,8 +129,8 @@
           "notion": "N08",
           "numero": 8,
           "titre": "Intersection de deux droites",
-          "lien": "seances/2026-2027/S06/2027-01-12.pdf?v=2e1c177aa635",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-12.pdf?v=f34c884e6fe3",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 8
         },
         {
@@ -138,8 +138,8 @@
           "notion": "N08",
           "numero": 9,
           "titre": "Choisir le bon outil",
-          "lien": "seances/2026-2027/S06/2027-01-13.pdf?v=0e03a2455d56",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-13.pdf?v=36568e90df14",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 9
         },
         {
@@ -147,8 +147,8 @@
           "notion": "N08",
           "numero": 10,
           "titre": "Je révise les vecteurs (N07)",
-          "lien": "seances/2026-2027/S06/2027-01-14.pdf?v=2c4cd83dfdd1",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-14.pdf?v=f9c3defe06c3",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 10
         },
         {
@@ -156,8 +156,8 @@
           "notion": "N08",
           "numero": 11,
           "titre": "Synthèse N08",
-          "lien": "seances/2026-2027/S06/2027-01-15.pdf?v=dfac60410608",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-15.pdf?v=2a016a52431e",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 11
         },
         {
@@ -165,8 +165,8 @@
           "notion": "N08",
           "numero": 12,
           "titre": "Je prépare le DS2",
-          "lien": "seances/2026-2027/S06/2027-01-19.pdf?v=4f6592f085cc",
-          "empreinte_document": "8c94ab0729b471d5916e664d1f71a41a878f7f7e74fbc02a589b2e8b51ea8796",
+          "lien": "seances/2026-2027/S06/2027-01-19.pdf?v=e8a41e63e7fe",
+          "empreinte_document": "98a85e1be514205b5d18312a0085b101a42e2ad4e8b4e63917aaba532805c281",
           "page_document": 12
         }
       ]
