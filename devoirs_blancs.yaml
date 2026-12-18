@@ -161,32 +161,34 @@ devoirs_blancs:
     etat: sujet_et_corrige
 
   # Sujet à reprendre (brouillon de septembre : Evaluations/DS/DS2_N08_S11).
+  # 18/12/2026 : DS2 avancé du 20/01 au jeudi 14/01 (décision de Vincent).
   - id: DS2
-    date: 2027-01-20
+    date: 2027-01-14
     duree: 50 min
     calculatrice: interdite
     notions: [N07, N08]
-    dossier: Evaluations/DS/DS2_N07_N08_2027_01_20
+    dossier: Evaluations/DS/DS2_N07_N08_2027_01_14
     sujet: DEVOIR_BLANC_DS2_2nde.pdf
     corrige: CORRIGE_DEVOIR_BLANC_DS2_2nde.pdf
-    sujet_prevu: 2027-01-11
-    corrige_prevu: 2027-01-18
+    sujet_prevu: 2027-01-05
+    corrige_prevu: 2027-01-12
     etat: annonce
 
   # 12/12/2026 : progression réorganisée (alternance fonctions / stats-probas
   # après N10) ; dates MT4, MT5, DS3, MT6 et DS4 validées par Vincent le 12/12
   # et annoncées. Sujets MT5 à DS4 encore à écrire (brouillons de septembre =
   # réservoirs de types de tâches seulement).
+  # 18/12/2026 : mini-test 4 avancé du 10/02 au jeudi 4/02 (décision de Vincent).
   - id: MT4
-    date: 2027-02-10
+    date: 2027-02-04
     duree: 30 min
     calculatrice: interdite
     notions: [N09, N10]
-    dossier: Evaluations/MINITESTS/MT4_N09_N10_2027_02_10
+    dossier: Evaluations/MINITESTS/MT4_N09_N10_2027_02_04
     sujet: DEVOIR_BLANC_MT4_2nde.pdf
     corrige: CORRIGE_DEVOIR_BLANC_MT4_2nde.pdf
-    sujet_prevu: 2027-02-01
-    corrige_prevu: 2027-02-08
+    sujet_prevu: 2027-01-26
+    corrige_prevu: 2027-02-02
     etat: annonce
 
   - id: MT5

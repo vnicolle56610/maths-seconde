@@ -59,7 +59,7 @@ Une droite peut être décrite par un point, une direction, une pente ou une éq
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTO-EVAL:START -->
-- 🎯 Évaluée au DS2 du mercredi 20 janvier : [devoir blanc en ligne le lundi 11 janvier](../preparer-evaluation/index.md#ds2-2026-2027)
+- 🎯 Évaluée au DS2 du jeudi 14 janvier : [devoir blanc en ligne le mardi 5 janvier](../preparer-evaluation/index.md#ds2-2026-2027)
 <!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->

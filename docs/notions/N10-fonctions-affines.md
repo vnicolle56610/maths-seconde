@@ -58,7 +58,7 @@ Une fonction affine modélise une évolution à rythme constant. Les documents r
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTO-EVAL:START -->
-- 🎯 Évaluée au mini-test 4 du mercredi 10 février : [devoir blanc en ligne le lundi 1 février](../preparer-evaluation/index.md#mt4-2026-2027)
+- 🎯 Évaluée au mini-test 4 du jeudi 4 février : [devoir blanc en ligne le mardi 26 janvier](../preparer-evaluation/index.md#mt4-2026-2027)
 - 🎯 Évaluée au DS3 du mercredi 7 avril : [devoir blanc en ligne le vendredi 26 mars](../preparer-evaluation/index.md#ds3-2026-2027)
 <!-- AUTO-EVAL:END -->
 

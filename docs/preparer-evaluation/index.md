@@ -21,19 +21,19 @@ Après certaines évaluations, le sujet, des **fiches pour retravailler** et leu
 
 ## À venir
 
-### DS2 — mercredi 20 janvier {#ds2-2026-2027}
+### DS2 — jeudi 14 janvier {#ds2-2026-2027}
 
 **Devoir surveillé · 50 min · calculatrice interdite**  
 Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md) · [N08 — Droites et équations dans le plan](../notions/N08-droites-equations.md)
 
-- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 11 janvier.
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le mardi 5 janvier.
 
-### Mini-test 4 — mercredi 10 février {#mt4-2026-2027}
+### Mini-test 4 — jeudi 4 février {#mt4-2026-2027}
 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N09 — Fonctions : images, antécédents et registres](../notions/N09-fonctions-registres.md) · [N10 — Fonctions affines](../notions/N10-fonctions-affines.md)
 
-- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 1 février.
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le mardi 26 janvier.
 
 ### Mini-test 5 — mercredi 17 mars {#mt5-2026-2027}
 

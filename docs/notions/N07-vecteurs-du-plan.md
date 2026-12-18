@@ -60,7 +60,7 @@ Un vecteur code un déplacement et permet de calculer dans le plan. Les ressourc
 
 <!-- AUTO-EVAL:START -->
 - 🎯 Pour réviser : [devoir blanc du mini-test 3 du mercredi 16 décembre 2026](../preparer-evaluation/index.md#mt3-2026-2027)
-- 🎯 Évaluée au DS2 du mercredi 20 janvier : [devoir blanc en ligne le lundi 11 janvier](../preparer-evaluation/index.md#ds2-2026-2027)
+- 🎯 Évaluée au DS2 du jeudi 14 janvier : [devoir blanc en ligne le mardi 5 janvier](../preparer-evaluation/index.md#ds2-2026-2027)
 <!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
