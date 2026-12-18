@@ -49,6 +49,22 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "consigne": "Choisir une seule réponse. Aucune justification n’est demandée.",
    "qcm": true,
    "figure": ""
+  },
+  {
+   "lettre": "R1",
+   "theme": "Reprise : résoudre des équations",
+   "duree": "7 min",
+   "consigne": "Répondre sans calculatrice.",
+   "qcm": false,
+   "figure": ""
+  },
+  {
+   "lettre": "R2",
+   "theme": "Reprise : calcul numérique et littéral",
+   "duree": "7 min",
+   "consigne": "Répondre sans calculatrice.",
+   "qcm": false,
+   "figure": ""
   }
  ],
  "questions": [
@@ -209,7 +225,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "C",
    "theme": "Lecture graphique",
    "type": "flash",
-   "enonce": "<div class=\"auto-figure\"><img src=\"../figures/N09-fonctions-registres-b922a0b834.svg\" alt=\"Figure de la série C\" width=\"353\"><\/div>",
+   "enonce": "<div class=\"auto-figure\"><img src=\"../figures/N09-fonctions-registres-d1a1571b43.svg\" alt=\"Figure de la série C\" width=\"353\"><\/div>",
    "contexte": [],
    "choix": [],
    "bonne": null,
@@ -377,6 +393,150 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "bonne": 1,
    "corrige": "(retour N04)",
    "methode": "Un QCM de fonctions se traite souvent en traduisant d'abord l'énoncé en notation mathématique."
+  },
+  {
+   "id": "N09-R11",
+   "serie": "R1",
+   "theme": "Reprise : résoudre des équations",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(15\\,\\%\\)<\/span> de <span class=\"arithmatex\">\\(60\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(0{,}15\\times60=\\boxed{9}\\)<\/span> (proportions)",
+   "methode": "Chercher les antécédents de <span class=\"arithmatex\">\\(k\\)<\/span> par <span class=\"arithmatex\">\\(f\\)<\/span>, c'est résoudre l'équation <span class=\"arithmatex\">\\(f(x)=k\\)<\/span> : ce sont ces équations qui reviennent en N09."
+  },
+  {
+   "id": "N09-R12",
+   "serie": "R1",
+   "theme": "Reprise : résoudre des équations",
+   "type": "flash",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(3(x-2)=5x+4\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(3x-6=5x+4\\iff\\)<\/span><wbr><span class=\"arithmatex\">\\(-2x=10\\iff\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{x=-5}\\)<\/span> (N05)",
+   "methode": "Chercher les antécédents de <span class=\"arithmatex\">\\(k\\)<\/span> par <span class=\"arithmatex\">\\(f\\)<\/span>, c'est résoudre l'équation <span class=\"arithmatex\">\\(f(x)=k\\)<\/span> : ce sont ces équations qui reviennent en N09."
+  },
+  {
+   "id": "N09-R13",
+   "serie": "R1",
+   "theme": "Reprise : résoudre des équations",
+   "type": "flash",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(x^2=20\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\sqrt{20}=2\\sqrt5\\)<\/span> : <span class=\"arithmatex\">\\(\\boxed{x=-2\\sqrt5}\\)<\/span> ou <span class=\"arithmatex\">\\(\\boxed{x=2\\sqrt5}\\)<\/span> (N05, N04)",
+   "methode": "Chercher les antécédents de <span class=\"arithmatex\">\\(k\\)<\/span> par <span class=\"arithmatex\">\\(f\\)<\/span>, c'est résoudre l'équation <span class=\"arithmatex\">\\(f(x)=k\\)<\/span> : ce sont ces équations qui reviennent en N09."
+  },
+  {
+   "id": "N09-R14",
+   "serie": "R1",
+   "theme": "Reprise : résoudre des équations",
+   "type": "flash",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\((2x+3)(x-4)=0\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(2x+3=0\\)<\/span> ou <span class=\"arithmatex\">\\(x-4=0\\)<\/span> : <span class=\"arithmatex\">\\(\\boxed{x=-\\frac32}\\)<\/span> ou <span class=\"arithmatex\">\\(\\boxed{x=4}\\)<\/span> (N05)",
+   "methode": "Chercher les antécédents de <span class=\"arithmatex\">\\(k\\)<\/span> par <span class=\"arithmatex\">\\(f\\)<\/span>, c'est résoudre l'équation <span class=\"arithmatex\">\\(f(x)=k\\)<\/span> : ce sont ces équations qui reviennent en N09."
+  },
+  {
+   "id": "N09-R15",
+   "serie": "R1",
+   "theme": "Reprise : résoudre des équations",
+   "type": "flash",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(x^2=6x\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(x^2-6x=0\\iff x(x-6)=0\\)<\/span> : <span class=\"arithmatex\">\\(\\boxed{x=0}\\)<\/span> ou <span class=\"arithmatex\">\\(\\boxed{x=6}\\)<\/span> (N05)",
+   "methode": "Chercher les antécédents de <span class=\"arithmatex\">\\(k\\)<\/span> par <span class=\"arithmatex\">\\(f\\)<\/span>, c'est résoudre l'équation <span class=\"arithmatex\">\\(f(x)=k\\)<\/span> : ce sont ces équations qui reviennent en N09."
+  },
+  {
+   "id": "N09-R16",
+   "serie": "R1",
+   "theme": "Reprise : résoudre des équations",
+   "type": "flash",
+   "enonce": "Le point <span class=\"arithmatex\">\\(M(a\\,;\\,5)\\)<\/span> est sur la droite d'équation <span class=\"arithmatex\">\\(y=2x-3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(a\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(2a-3=5\\iff\\)<\/span><wbr><span class=\"arithmatex\">\\(2a=8\\iff\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{a=4}\\)<\/span> (N08)",
+   "methode": "Chercher les antécédents de <span class=\"arithmatex\">\\(k\\)<\/span> par <span class=\"arithmatex\">\\(f\\)<\/span>, c'est résoudre l'équation <span class=\"arithmatex\">\\(f(x)=k\\)<\/span> : ce sont ces équations qui reviennent en N09."
+  },
+  {
+   "id": "N09-R21",
+   "serie": "R2",
+   "theme": "Reprise : calcul numérique et littéral",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(-3^2+(-3)^2\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(-9+9=\\boxed{0}\\)<\/span> (N04 : puissances)",
+   "methode": "Q6 : un programme de calcul est une autre écriture (un autre registre) d'une même fonction <span class=\"arithmatex\">\\(x\\mapsto x^2+6x\\)<\/span>."
+  },
+  {
+   "id": "N09-R22",
+   "serie": "R2",
+   "theme": "Reprise : calcul numérique et littéral",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(2x^2-5x+1\\)<\/span> pour <span class=\"arithmatex\">\\(x=-3\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(2\\times9-5\\times(-3)+1=\\)<\/span><wbr><span class=\"arithmatex\">\\(18+15+1=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{34}\\)<\/span> (N04)",
+   "methode": "Q6 : un programme de calcul est une autre écriture (un autre registre) d'une même fonction <span class=\"arithmatex\">\\(x\\mapsto x^2+6x\\)<\/span>."
+  },
+  {
+   "id": "N09-R23",
+   "serie": "R2",
+   "theme": "Reprise : calcul numérique et littéral",
+   "type": "flash",
+   "enonce": "Développer et réduire <span class=\"arithmatex\">\\((x-3)(2x+1)\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(2x^2+x-6x-3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{2x^2-5x-3}\\)<\/span> (N04)",
+   "methode": "Q6 : un programme de calcul est une autre écriture (un autre registre) d'une même fonction <span class=\"arithmatex\">\\(x\\mapsto x^2+6x\\)<\/span>."
+  },
+  {
+   "id": "N09-R24",
+   "serie": "R2",
+   "theme": "Reprise : calcul numérique et littéral",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\dfrac12+\\dfrac23\\times\\dfrac94\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\frac12+\\frac{18}{12}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac12+\\frac32=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (N03 : fractions)",
+   "methode": "Q6 : un programme de calcul est une autre écriture (un autre registre) d'une même fonction <span class=\"arithmatex\">\\(x\\mapsto x^2+6x\\)<\/span>."
+  },
+  {
+   "id": "N09-R25",
+   "serie": "R2",
+   "theme": "Reprise : calcul numérique et littéral",
+   "type": "flash",
+   "enonce": "Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> le quotient <span class=\"arithmatex\">\\(\\dfrac{3}{2x+5}\\)<\/span> n'existe-t-il pas ?",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(2x+5=0\\iff\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{x=-\\frac52}\\)<\/span> (N05 : valeur interdite)",
+   "methode": "Q6 : un programme de calcul est une autre écriture (un autre registre) d'une même fonction <span class=\"arithmatex\">\\(x\\mapsto x^2+6x\\)<\/span>."
+  },
+  {
+   "id": "N09-R26",
+   "serie": "R2",
+   "theme": "Reprise : calcul numérique et littéral",
+   "type": "flash",
+   "enonce": "Programme : choisir un nombre <span class=\"arithmatex\">\\(x\\)<\/span>, lui ajouter <span class=\"arithmatex\">\\(3\\)<\/span>, élever au carré, soustraire <span class=\"arithmatex\">\\(9\\)<\/span>. Écrire le résultat en fonction de <span class=\"arithmatex\">\\(x\\)<\/span>, puis le développer.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\((x+3)^2-9=\\)<\/span><wbr><span class=\"arithmatex\">\\(x^2+6x+9-9=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{x^2+6x}\\)<\/span> (N04)",
+   "methode": "Q6 : un programme de calcul est une autre écriture (un autre registre) d'une même fonction <span class=\"arithmatex\">\\(x\\mapsto x^2+6x\\)<\/span>."
   }
  ]
 }

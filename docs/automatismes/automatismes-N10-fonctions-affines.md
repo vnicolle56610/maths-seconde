@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Seconde – Fonctions affines : exercices corrigés et entraînement interactif"
-description: "24 questions d'automatismes de Seconde (fonctions affines), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "42 questions d'automatismes de Seconde (fonctions affines), sans calculatrice, en 7 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N10 — Fonctions affines
 
-24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+42 questions **sans calculatrice**, réparties en 7 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N10-fonctions-affines.md){ .md-button .md-button--primary }
@@ -151,6 +151,111 @@ description: "24 questions d'automatismes de Seconde (fonctions affines), sans c
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Repérer le type de question : image, antécédent, coefficient directeur ou variation.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse rapide doit rester contrôlée.</div>
+
+## Série R1 — Reprise : pente et équations de droites
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Répondre sans calculatrice.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Calculer <span class="arithmatex">\(\dfrac{-7-5}{1-(-3)}\)</span>.</li>
+<li value="2">Calculer le coefficient directeur de la droite <span class="arithmatex">\((AB)\)</span>, avec <span class="arithmatex">\(A(-1\,;\,4)\)</span> et <span class="arithmatex">\(B(3\,;\,-2)\)</span>.</li>
+<li value="3">Donner l'équation réduite de la droite de coefficient directeur <span class="arithmatex">\(-2\)</span> passant par <span class="arithmatex">\(E(3\,;\,1)\)</span>.</li>
+<li value="4">Écrire <span class="arithmatex">\(3x+2y-4=0\)</span> sous forme réduite.</li>
+<li value="5">Le point <span class="arithmatex">\(C(-2\,;\,9)\)</span> est-il sur la droite d'équation <span class="arithmatex">\(y=-3x+4\)</span> ?</li>
+<li value="6">Donner l'équation réduite de la droite parallèle à <span class="arithmatex">\(y=4x-1\)</span> passant par <span class="arithmatex">\(F(-1\,;\,2)\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li><span class="arithmatex">\(m=\)</span><wbr><span class="arithmatex">\(\dfrac{y_B-y_A}{x_B-x_A}\)</span>.</li><li>Pour trouver <span class="arithmatex">\(p\)</span> : remplacer <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(y\)</span> par les coordonnées d'un point.</li><li>Droites parallèles : même coefficient directeur.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q2 : même ordre des points en haut et en bas.</li><li>Q4 : diviser tous les termes par <span class="arithmatex">\(2\)</span>.</li></ul>
+
+??? success "Corrigé de la série R1"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(\frac{-12}{4}=\boxed{-3}\)</span> (calcul numérique)</li>
+    <li value="2"><span class="arithmatex">\(m=\)</span><wbr><span class="arithmatex">\(\frac{-2-4}{3-(-1)}=\)</span><wbr><span class="arithmatex">\(\frac{-6}{4}=\)</span><wbr><span class="arithmatex">\(\boxed{-\frac32}\)</span> (N08)</li>
+    <li value="3"><span class="arithmatex">\(y=-2x+p\)</span> et <span class="arithmatex">\(1=-6+p\)</span>, donc <span class="arithmatex">\(\boxed{y=-2x+7}\)</span> (N08)</li>
+    <li value="4"><span class="arithmatex">\(2y=-3x+4\iff\)</span><wbr><span class="arithmatex">\(\boxed{y=-\frac32x+2}\)</span> (N08)</li>
+    <li value="5"><span class="arithmatex">\(-3\times(-2)+4=10\neq9\)</span> : <strong class="auto-resultat">non</strong> (N08)</li>
+    <li value="6"><span class="arithmatex">\(y=4x+p\)</span> et <span class="arithmatex">\(2=-4+p\)</span>, donc <span class="arithmatex">\(\boxed{y=4x+6}\)</span> (N08)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Le coefficient directeur d'une droite non verticale est le taux d'accroissement de la fonction affine associée.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q5 : un seul calcul suffit : on compare <span class="arithmatex">\(-3x_C+4\)</span> et <span class="arithmatex">\(y_C\)</span>.</div>
+
+## Série R2 — Reprise : images, antécédents, ensemble de définition
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Répondre sans calculatrice.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Un article à <span class="arithmatex">\(80\)</span> € baisse de <span class="arithmatex">\(15\,\%\)</span>. Quel est son nouveau prix ?</li>
+<li value="2">Soit <span class="arithmatex">\(f\)</span> définie sur <span class="arithmatex">\(\mathbb R\)</span> par <span class="arithmatex">\(f(x)=x^2-4x\)</span>. Calculer <span class="arithmatex">\(f(-3)\)</span>.</li>
+<li value="3">Déterminer les antécédents de <span class="arithmatex">\(0\)</span> par cette fonction <span class="arithmatex">\(f\)</span>.</li>
+<li value="4">Donner l'ensemble de définition de la fonction <span class="arithmatex">\(g:x\mapsto\dfrac{x+2}{3x-6}\)</span>.</li>
+<li value="5">Soit <span class="arithmatex">\(h\)</span> définie sur <span class="arithmatex">\(\mathbb R\)</span> par <span class="arithmatex">\(h(x)=3-2x\)</span>. Déterminer l'antécédent de <span class="arithmatex">\(-5\)</span> par <span class="arithmatex">\(h\)</span>.</li>
+<li value="6">Le point <span class="arithmatex">\(A(-2\,;\,1)\)</span> est-il sur la courbe représentative de <span class="arithmatex">\(u:x\mapsto x^2+2x+1\)</span> ?</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Baisse de <span class="arithmatex">\(15\,\%\)</span> : multiplier par <span class="arithmatex">\(0{,}85\)</span>.</li><li>Antécédents de <span class="arithmatex">\(k\)</span> : résoudre <span class="arithmatex">\(f(x)=k\)</span>.</li><li>Point sur la courbe : comparer l'image de son abscisse et son ordonnée.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q2 : <span class="arithmatex">\((-3)^2=9\)</span>.</li><li>Q4 : exclure la valeur qui annule le dénominateur.</li></ul>
+
+??? success "Corrigé de la série R2"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(80\times0{,}85=\)</span><wbr><span class="arithmatex">\(\boxed{68}\)</span> € (évolutions)</li>
+    <li value="2"><span class="arithmatex">\(9+12=\boxed{21}\)</span> (N09)</li>
+    <li value="3"><span class="arithmatex">\(x^2-4x=0\iff x(x-4)=0\)</span> : <span class="arithmatex">\(\boxed{0}\)</span> et <span class="arithmatex">\(\boxed{4}\)</span> (N09)</li>
+    <li value="4"><span class="arithmatex">\(3x-6=0\iff x=2\)</span> : <span class="arithmatex">\(\boxed{\mathbb R\setminus\{2\}}\)</span> (N09)</li>
+    <li value="5"><span class="arithmatex">\(3-2x=-5\iff\)</span><wbr><span class="arithmatex">\(-2x=-8\iff\)</span><wbr><span class="arithmatex">\(\boxed{x=4}\)</span> (N09)</li>
+    <li value="6"><span class="arithmatex">\(u(-2)=4-4+1=1\)</span> : <strong class="auto-resultat">oui</strong> (N09)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Image : on calcule. Antécédent : on résout une équation.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : une fonction peut avoir plusieurs antécédents de <span class="arithmatex">\(0\)</span> ; les donner tous.</div>
+
+## Série R3 — Reprise : inéquations et images
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Répondre sans calculatrice.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Comparer <span class="arithmatex">\(-\dfrac34\)</span> et <span class="arithmatex">\(-\dfrac23\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\(5-2x\geqslant0\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\(4x+3&lt;7x-9\)</span>.</li>
+<li value="4">Soit <span class="arithmatex">\(f\)</span> définie sur <span class="arithmatex">\(\mathbb R\)</span> par <span class="arithmatex">\(f(x)=-x^2+3x\)</span>. Calculer <span class="arithmatex">\(f(-1)\)</span> et <span class="arithmatex">\(f\left(\frac12\right)\)</span>.</li>
+<li value="5">Le point <span class="arithmatex">\(B(-1\,;\,3)\)</span> est-il sur la courbe représentative de <span class="arithmatex">\(g:x\mapsto2x^2-1\)</span> ?</li>
+<li value="6">Résoudre <span class="arithmatex">\(\dfrac{x}{3}-1\leqslant\dfrac{x}{2}\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Solutions d'une inéquation : sous forme d'intervalle.</li><li>Comparer des fractions : même dénominateur.</li><li>Q6 : multiplier les deux membres par <span class="arithmatex">\(6\)</span>.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Diviser par un nombre négatif change le sens de l'inégalité.</li><li>Q4 : <span class="arithmatex">\(-x^2\)</span> pour <span class="arithmatex">\(x=-1\)</span> vaut <span class="arithmatex">\(-1\)</span>.</li></ul>
+
+??? success "Corrigé de la série R3"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(-\frac9{12}&lt;-\frac8{12}\)</span>, donc <span class="arithmatex">\(\boxed{-\frac34&lt;-\frac23}\)</span> (N03)</li>
+    <li value="2"><span class="arithmatex">\(-2x\geqslant-5\iff\)</span><wbr><span class="arithmatex">\( x\leqslant\frac52\)</span> : <span class="arithmatex">\(\boxed{\left]-\infty\,;\,\frac52\right]}\)</span> (N05)</li>
+    <li value="3"><span class="arithmatex">\(-3x&lt;-12\iff x&gt;4\)</span> : <span class="arithmatex">\(\boxed{]4\,;\,+\infty[}\)</span> (N05)</li>
+    <li value="4"><span class="arithmatex">\(f(-1)=-1-3=\boxed{-4}\)</span> ; <span class="arithmatex">\(f\left(\frac12\right)=\)</span><wbr><span class="arithmatex">\(-\frac14+\frac32=\)</span><wbr><span class="arithmatex">\(\boxed{\frac54}\)</span> (N09)</li>
+    <li value="5"><span class="arithmatex">\(g(-1)=2-1=1\neq3\)</span> : <strong class="auto-resultat">non</strong> (N09)</li>
+    <li value="6"><span class="arithmatex">\(2x-6\leqslant3x\iff\)</span><wbr><span class="arithmatex">\(-x\leqslant6\iff\)</span><wbr><span class="arithmatex">\( x\geqslant-6\)</span> : <span class="arithmatex">\(\boxed{[-6\,;\,+\infty[}\)</span> (N05)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Le signe de <span class="arithmatex">\(mx+p\)</span> (séance suivante) se lit en résolvant <span class="arithmatex">\(mx+p&gt;0\)</span> : c'est l'inéquation de Q2.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2, Q3, Q6 : chaque division par un négatif change le sens de l'inégalité.</div>
 
 ---
 

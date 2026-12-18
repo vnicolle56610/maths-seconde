@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Seconde – Fonctions : images, antécédents et registres : exercices corrigés et entraînement interactif"
-description: "24 questions d'automatismes de Seconde (fonctions : images, antécédents et registres), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "36 questions d'automatismes de Seconde (fonctions : images, antécédents et registres), sans calculatrice, en 6 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N09 — Fonctions : images, antécédents et registres
 
-24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+36 questions **sans calculatrice**, réparties en 6 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N09-fonctions-registres.md){ .md-button .md-button--primary }
@@ -91,7 +91,7 @@ description: "24 questions d'automatismes de Seconde (fonctions : images, antéc
 </div>
 
 <ol class="auto-questions">
-<li value="1"><div class="auto-figure"><img src="../figures/N09-fonctions-registres-b922a0b834.svg" alt="Figure de la série C" width="353"></div></li>
+<li value="1"><div class="auto-figure"><img src="../figures/N09-fonctions-registres-d1a1571b43.svg" alt="Figure de la série C" width="353"></div></li>
 <li value="2">Lire <span class="arithmatex">\(f(2)\)</span>.</li>
 <li value="3">Donner les antécédents de <span class="arithmatex">\(0\)</span> visibles sur le graphique.</li>
 <li value="4">Donner la plus petite valeur atteinte sur l’intervalle représenté.</li>
@@ -151,6 +151,76 @@ description: "24 questions d'automatismes de Seconde (fonctions : images, antéc
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Un QCM de fonctions se traite souvent en traduisant d'abord l'énoncé en notation mathématique.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Attention aux carrés : deux nombres opposés peuvent avoir la même image.</div>
+
+## Série R1 — Reprise : résoudre des équations
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Répondre sans calculatrice.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Calculer <span class="arithmatex">\(15\,\%\)</span> de <span class="arithmatex">\(60\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\(3(x-2)=5x+4\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\(x^2=20\)</span>.</li>
+<li value="4">Résoudre <span class="arithmatex">\((2x+3)(x-4)=0\)</span>.</li>
+<li value="5">Résoudre <span class="arithmatex">\(x^2=6x\)</span>.</li>
+<li value="6">Le point <span class="arithmatex">\(M(a\,;\,5)\)</span> est sur la droite d'équation <span class="arithmatex">\(y=2x-3\)</span>. Calculer <span class="arithmatex">\(a\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Équation du premier degré : développer, puis transposer.</li><li><span class="arithmatex">\(x^2=a\)</span> avec <span class="arithmatex">\(a&gt;0\)</span> : deux solutions, <span class="arithmatex">\(-\sqrt a\)</span> et <span class="arithmatex">\(\sqrt a\)</span>.</li><li>Produit nul : un des facteurs est nul.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q3 : ne pas oublier la solution négative.</li><li>Q5 : ne pas diviser par <span class="arithmatex">\(x\)</span> : on perdrait la solution <span class="arithmatex">\(0\)</span>.</li></ul>
+
+??? success "Corrigé de la série R1"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(0{,}15\times60=\boxed{9}\)</span> (proportions)</li>
+    <li value="2"><span class="arithmatex">\(3x-6=5x+4\iff\)</span><wbr><span class="arithmatex">\(-2x=10\iff\)</span><wbr><span class="arithmatex">\(\boxed{x=-5}\)</span> (N05)</li>
+    <li value="3"><span class="arithmatex">\(\sqrt{20}=2\sqrt5\)</span> : <span class="arithmatex">\(\boxed{x=-2\sqrt5}\)</span> ou <span class="arithmatex">\(\boxed{x=2\sqrt5}\)</span> (N05, N04)</li>
+    <li value="4"><span class="arithmatex">\(2x+3=0\)</span> ou <span class="arithmatex">\(x-4=0\)</span> : <span class="arithmatex">\(\boxed{x=-\frac32}\)</span> ou <span class="arithmatex">\(\boxed{x=4}\)</span> (N05)</li>
+    <li value="5"><span class="arithmatex">\(x^2-6x=0\iff x(x-6)=0\)</span> : <span class="arithmatex">\(\boxed{x=0}\)</span> ou <span class="arithmatex">\(\boxed{x=6}\)</span> (N05)</li>
+    <li value="6"><span class="arithmatex">\(2a-3=5\iff\)</span><wbr><span class="arithmatex">\(2a=8\iff\)</span><wbr><span class="arithmatex">\(\boxed{a=4}\)</span> (N08)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Chercher les antécédents de <span class="arithmatex">\(k\)</span> par <span class="arithmatex">\(f\)</span>, c'est résoudre l'équation <span class="arithmatex">\(f(x)=k\)</span> : ce sont ces équations qui reviennent en N09.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q5 : tout transposer dans le membre de gauche, puis factoriser.</div>
+
+## Série R2 — Reprise : calcul numérique et littéral
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Répondre sans calculatrice.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Calculer <span class="arithmatex">\(-3^2+(-3)^2\)</span>.</li>
+<li value="2">Calculer <span class="arithmatex">\(2x^2-5x+1\)</span> pour <span class="arithmatex">\(x=-3\)</span>.</li>
+<li value="3">Développer et réduire <span class="arithmatex">\((x-3)(2x+1)\)</span>.</li>
+<li value="4">Calculer <span class="arithmatex">\(\dfrac12+\dfrac23\times\dfrac94\)</span>.</li>
+<li value="5">Pour quelle valeur de <span class="arithmatex">\(x\)</span> le quotient <span class="arithmatex">\(\dfrac{3}{2x+5}\)</span> n'existe-t-il pas ?</li>
+<li value="6">Programme : choisir un nombre <span class="arithmatex">\(x\)</span>, lui ajouter <span class="arithmatex">\(3\)</span>, élever au carré, soustraire <span class="arithmatex">\(9\)</span>. Écrire le résultat en fonction de <span class="arithmatex">\(x\)</span>, puis le développer.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Priorités : puissances, puis produits, puis sommes.</li><li>Remplacer <span class="arithmatex">\(x\)</span> par <span class="arithmatex">\((-3)\)</span>, avec les parenthèses.</li><li>Un quotient n'existe pas quand son dénominateur est nul.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q1 : <span class="arithmatex">\(-3^2\neq(-3)^2\)</span>.</li><li>Q4 : la multiplication avant l'addition.</li></ul>
+
+??? success "Corrigé de la série R2"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(-9+9=\boxed{0}\)</span> (N04 : puissances)</li>
+    <li value="2"><span class="arithmatex">\(2\times9-5\times(-3)+1=\)</span><wbr><span class="arithmatex">\(18+15+1=\)</span><wbr><span class="arithmatex">\(\boxed{34}\)</span> (N04)</li>
+    <li value="3"><span class="arithmatex">\(2x^2+x-6x-3=\)</span><wbr><span class="arithmatex">\(\boxed{2x^2-5x-3}\)</span> (N04)</li>
+    <li value="4"><span class="arithmatex">\(\frac12+\frac{18}{12}=\)</span><wbr><span class="arithmatex">\(\frac12+\frac32=\)</span><wbr><span class="arithmatex">\(\boxed{2}\)</span> (N03 : fractions)</li>
+    <li value="5"><span class="arithmatex">\(2x+5=0\iff\)</span><wbr><span class="arithmatex">\(\boxed{x=-\frac52}\)</span> (N05 : valeur interdite)</li>
+    <li value="6"><span class="arithmatex">\((x+3)^2-9=\)</span><wbr><span class="arithmatex">\(x^2+6x+9-9=\)</span><wbr><span class="arithmatex">\(\boxed{x^2+6x}\)</span> (N04)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Q6 : un programme de calcul est une autre écriture (un autre registre) d'une même fonction <span class="arithmatex">\(x\mapsto x^2+6x\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : dans <span class="arithmatex">\(-3^2\)</span>, le carré porte seulement sur <span class="arithmatex">\(3\)</span>.</div>
 
 ---
 
