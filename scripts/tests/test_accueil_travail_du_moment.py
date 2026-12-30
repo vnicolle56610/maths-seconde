@@ -22,9 +22,9 @@ class AccueilTest(unittest.TestCase):
             '# N07 — Vecteurs & coordonnées\n\n## Documents\n'
             '[Fiche](../parcours-guide/fiche.pdf)\n')
         (self.docs / 'automatismes/qcm-N07-vecteurs.md').write_text('# Entraînement')
-        self.index = self.docs / 'index.md'
+        self.index = self.docs / 'mes-classes.md'
         self.index.write_text('Avant\n<!-- AUTO-NOW:START -->\n<!-- AUTO-NOW:END -->\nAprès\n')
-        for name, value in [('DOCS_ROOT', self.docs), ('ACCUEIL_PATH', self.index),
+        for name, value in [('DOCS_ROOT', self.docs), ('ACCUEIL_PATH', self.docs / 'index.md'), ('CLASSES_PATH', self.index),
                             ('RUBRIQUE_ROOT', self.docs / 'preparer-evaluation')]:
             mock = patch.object(publication, name, value)
             mock.start()

@@ -61,6 +61,7 @@ RUBRIQUE = "preparer-evaluation"
 RUBRIQUE_ROOT = DOCS_ROOT / RUBRIQUE
 INDEX_PATH = RUBRIQUE_ROOT / "index.md"
 ACCUEIL_PATH = DOCS_ROOT / "index.md"
+CLASSES_PATH = DOCS_ROOT / "mes-classes.md"
 
 ZONE_START = "<!-- AUTO-EVAL:START -->"
 ZONE_END = "<!-- AUTO-EVAL:END -->"
@@ -639,13 +640,17 @@ def contenu_accueil(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) -> str:
 
 
 def mettre_a_jour_accueil(devoirs: list[DevoirBlanc], aujourd_hui: dt.date, rapport: Rapport, dry_run: bool) -> None:
-    # La carte de l'accueil est écrite à la main ; on ne remplit sa zone que si
-    # les marqueurs y ont été placés, sans jamais en créer.
-    if not ACCUEIL_PATH.is_file():
+    # Pages écrites à la main ; on ne remplit que les zones dont les marqueurs
+    # ont été placés, sans jamais en créer. Depuis le 31/12/2026, « En ce moment »
+    # est sur la page « Mes classes », plus sur l'accueil public.
+    if ACCUEIL_PATH.is_file():
+        texte = ACCUEIL_PATH.read_text(encoding="utf-8")
+        if ZONE_START in texte:
+            texte = remplacer_zone(texte, contenu_accueil(devoirs, aujourd_hui), None)
+            ecrire_si_change(ACCUEIL_PATH, texte, rapport, dry_run)
+    if not CLASSES_PATH.is_file():
         return
-    texte = ACCUEIL_PATH.read_text(encoding="utf-8")
-    if ZONE_START in texte:
-        texte = remplacer_zone(texte, contenu_accueil(devoirs, aujourd_hui), None)
+    texte = CLASSES_PATH.read_text(encoding="utf-8")
     debut, fin = "<!-- AUTO-NOW:START -->", "<!-- AUTO-NOW:END -->"
     if debut in texte or fin in texte:
         if texte.count(debut) != 1 or texte.count(fin) != 1 or texte.index(fin) < texte.index(debut):
@@ -653,11 +658,11 @@ def mettre_a_jour_accueil(devoirs: list[DevoirBlanc], aujourd_hui: dt.date, rapp
         avant, reste = texte.split(debut)
         _, apres = reste.split(fin)
         texte = f"{avant}{debut}\n{contenu_travail_du_moment(devoirs, aujourd_hui)}\n{fin}{apres}"
-    ecrire_si_change(ACCUEIL_PATH, texte, rapport, dry_run)
+        ecrire_si_change(CLASSES_PATH, texte, rapport, dry_run)
 
 
 def contenu_travail_du_moment(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) -> str:
-    """Accès directs depuis l'accueil, exclusivement vers les ressources déjà publiées.
+    """Accès directs depuis « Mes classes » (liens en ../), exclusivement vers les ressources déjà publiées.
 
     Les notions sont celles de la prochaine évaluation annoncée : elles ne sont
     jamais présentées comme le chapitre actuellement enseigné. La régénération
@@ -675,13 +680,13 @@ def contenu_travail_du_moment(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) 
         return "\n".join(lignes + [
             '  <p>Choisissez une notion à reprendre ou un entraînement court.</p>',
             '  <div class="maths-actions">',
-            '    <a class="maths-button" href="#acces-rapide">Retrouver les cours et TD</a>',
-            '    <a class="maths-now-link" href="automatismes/">Faire des automatismes</a>',
+            '    <a class="maths-button" href="../#acces-rapide">Retrouver les cours et TD</a>',
+            '    <a class="maths-now-link" href="../automatismes/">Faire des automatismes</a>',
             '  </div>',
             '</section>',
         ])
     prochain = prochains[0]
-    preparation = f"{RUBRIQUE}/#{prochain.ancre}"
+    preparation = f"../{RUBRIQUE}/#{prochain.ancre}"
     lignes += [
         '  <div class="maths-now-grid">',
         '    <div class="maths-now-evaluation">',
@@ -693,7 +698,7 @@ def contenu_travail_du_moment(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) 
     ]
     # L'état « annonce » ne doit jamais exposer de PDF encore non publié.
     if prochain.sujet in prochain.fichiers_publies and destination(prochain, prochain.sujet).is_file():
-        lien = f"{RUBRIQUE}/{prochain.annee_scolaire}/{prochain.sujet}"
+        lien = f"../{RUBRIQUE}/{prochain.annee_scolaire}/{prochain.sujet}"
         lignes.append(f'        <a class="maths-button" href="{html.escape(lien, quote=True)}">Ouvrir le devoir blanc</a>')
     else:
         lignes.append(f'        <a class="maths-button" href="{preparation}">Voir la préparation</a>')
@@ -702,7 +707,7 @@ def contenu_travail_du_moment(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) 
         '      </div>',
     ]
     if prochain.corrige in prochain.fichiers_publies and destination(prochain, prochain.corrige).is_file():
-        lien = f"{RUBRIQUE}/{prochain.annee_scolaire}/{prochain.corrige}"
+        lien = f"../{RUBRIQUE}/{prochain.annee_scolaire}/{prochain.corrige}"
         lignes.append(f'      <p class="maths-now-note"><a href="{html.escape(lien, quote=True)}">Corrigé et auto-évaluation</a> — après avoir cherché.</p>')
     elif prochain.etat == "sujet" and prochain.corrige_prevu:
         lignes.append(f'      <p class="maths-now-note">Corrigé prévu le {date_longue(prochain.corrige_prevu)}.</p>')
@@ -719,7 +724,7 @@ def contenu_travail_du_moment(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) 
         if page is None:
             continue
         titre = re.sub(r"^N\d{2}\s*[—–-]\s*", "", titre_notion(page))
-        lien = f"notions/{page.stem}/"
+        lien = f"../notions/{page.stem}/"
         lignes += [
             '        <li>',
             f'          <a class="maths-now-topic" href="{lien}">{html.escape(titre)}</a>',
@@ -728,7 +733,7 @@ def contenu_travail_du_moment(devoirs: list[DevoirBlanc], aujourd_hui: dt.date) 
         ]
         exercices = sorted((DOCS_ROOT / "automatismes").glob(f"qcm-{code}-*.md"))
         if len(exercices) == 1:
-            lignes.append(f'            <a href="automatismes/{exercices[0].stem}/" aria-label="Entraînement court : {html.escape(titre, quote=True)}">Entraînement court</a>')
+            lignes.append(f'            <a href="../automatismes/{exercices[0].stem}/" aria-label="Entraînement court : {html.escape(titre, quote=True)}">Entraînement court</a>')
         if "](../parcours-guide/" in page.read_text(encoding="utf-8"):
             lignes.append(f'            <a href="{lien}#parcours-guide" aria-label="Parcours guidé : {html.escape(titre, quote=True)}">Parcours guidé</a>')
         lignes += ['          </div>', '        </li>']

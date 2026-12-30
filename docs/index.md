@@ -14,53 +14,13 @@ hide:
   </div>
 </section>
 
-<!-- AUTO-NOW:START -->
-<section class="maths-now" id="en-ce-moment" aria-labelledby="travail-du-moment">
-  <h2 id="travail-du-moment">En ce moment</h2>
-  <div class="maths-now-grid">
-    <div class="maths-now-evaluation">
-      <p class="maths-now-label">Prochaine évaluation</p>
-      <h3>DS2</h3>
-      <p class="maths-now-date">jeudi 14 janvier</p>
-      <p class="maths-now-meta">50 min · Calculatrice interdite</p>
-      <div class="maths-now-actions">
-        <a class="maths-button" href="preparer-evaluation/#ds2-2026-2027">Voir la préparation</a>
-        <a class="maths-now-link" href="preparer-evaluation/#ds2-2026-2027">Savoir quoi réviser →</a>
-      </div>
-      <p class="maths-now-note">Devoir blanc prévu le mardi 5 janvier.</p>
-    </div>
-    <div class="maths-now-revisions">
-      <p class="maths-now-label">Notions à réviser</p>
-      <ul class="maths-now-topics">
-        <li>
-          <a class="maths-now-topic" href="notions/N07-vecteurs-du-plan/">Vecteurs du plan</a>
-          <div class="maths-now-resources">
-            <a href="notions/N07-vecteurs-du-plan/#documents" aria-label="Cours et TD : Vecteurs du plan">Cours et TD</a>
-            <a href="automatismes/qcm-N07-vecteurs-du-plan/" aria-label="Entraînement court : Vecteurs du plan">Entraînement court</a>
-            <a href="notions/N07-vecteurs-du-plan/#parcours-guide" aria-label="Parcours guidé : Vecteurs du plan">Parcours guidé</a>
-          </div>
-        </li>
-        <li>
-          <a class="maths-now-topic" href="notions/N08-droites-equations/">Droites et équations dans le plan</a>
-          <div class="maths-now-resources">
-            <a href="notions/N08-droites-equations/#documents" aria-label="Cours et TD : Droites et équations dans le plan">Cours et TD</a>
-            <a href="automatismes/qcm-N08-droites-equations/" aria-label="Entraînement court : Droites et équations dans le plan">Entraînement court</a>
-            <a href="notions/N08-droites-equations/#parcours-guide" aria-label="Parcours guidé : Droites et équations dans le plan">Parcours guidé</a>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-<!-- AUTO-NOW:END -->
-
 <section class="maths-hero">
   <div>
     <h2>Comprendre, s'entraîner, progresser.</h2>
-    <p>Bienvenue sur le site de mathématiques du lycée Franklin. Vous y retrouverez les documents de cours, les TD, les automatismes et les ressources utiles pour préparer les évaluations.</p>
+    <p>Toutes les ressources de Seconde, en accès libre : cours, TD, automatismes en ligne, parcours guidés, devoirs blancs et corrigés. Choisissez une notion et avancez à votre rythme.</p>
     <div class="maths-actions">
-      <a class="maths-button" href="#en-ce-moment">Choisir mon travail</a>
-      <a class="maths-link-button" href="progression/">Voir la progression →</a>
+      <a class="maths-button" href="#acces-rapide">Choisir une notion</a>
+      <a class="maths-link-button" href="automatismes/">S'entraîner en ligne →</a>
     </div>
   </div>
   <div class="maths-illustration">
@@ -68,30 +28,11 @@ hide:
   </div>
 </section>
 
-<!-- AUTO-NEWS:START -->
-<!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
-<section class="maths-news">
-  <div class="maths-news-box">
-    <h3>🆕 Nouveautés</h3>
-    <ul class="maths-news-list">
-      <li><span class="maths-news-date">30/12</span><span><strong>Après le MT3</strong> : sujets et corrigés — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
-      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N11-fonctions-reference/#parcours-guide">N11</a> · <a href="notions/N13-equations-inequations-fonctions/#parcours-guide">N13</a> · <a href="notions/N14-synthese-fonctions-modelisation/#parcours-guide">N14</a> · <a href="notions/N16-information-chiffree-statistiques/#parcours-guide">N16</a></span></li>
-      <li><span class="maths-news-date">17/12</span><span><strong>Corrigé du TD</strong> : <a href="notions/N08-droites-equations/">N08 Droites et équations dans le plan</a></span></li>
-      <li><span class="maths-news-date">14/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
-    </ul>
-  </div>
-  <div class="maths-news-box maths-news-box--revise">
-    <h3>🔁 Réviser avec un parcours guidé</h3>
-    <ol class="maths-steps">
-      <li>Sur la page de la notion, ouvrir le <strong>parcours guidé</strong>.</li>
-      <li>Pour chaque bloc, <strong>tenter la dernière question sans aide</strong>. Réussie : bloc suivant. Sinon : lire l'exemple résolu, puis faire tout le bloc.</li>
-      <li>Se corriger avec <strong>« Je vérifie »</strong> (réponses à l'envers) ; si besoin, relire <strong>« Dans mon cours »</strong>.</li>
-      <li>Terminer par les <strong>exercices du TD</strong> indiqués à côté de chaque question.</li>
-    </ol>
-    <p class="maths-news-foot">Avant un mini-test ou un DS : commencer par les notions qui résistent.</p>
-  </div>
-</section>
-<!-- AUTO-NEWS:END -->
+<a class="maths-classes-link" href="mes-classes/">
+  <span aria-hidden="true">🎒</span>
+  <span><strong>Élève de M. Nicolle au lycée Franklin ?</strong> Travail en cours, fiches de séance et prochaine évaluation : ouvrir <u>Mes classes</u>.</span>
+  <span aria-hidden="true">→</span>
+</a>
 
 <section class="maths-cards">
   <a class="maths-card maths-card--blue maths-card--double" href="#acces-rapide">
@@ -124,9 +65,6 @@ hide:
       <h3>Préparer une évaluation</h3>
     </div>
     <p>Devoirs blancs et corrigés pour s'entraîner avant chaque mini-test et chaque DS.</p>
-<!-- AUTO-EVAL:START -->
-    <p class="maths-card-next">Prochaine évaluation : <strong>DS2</strong>, jeudi 14 janvier — devoir blanc en ligne le mardi 5 janvier.</p>
-<!-- AUTO-EVAL:END -->
     <span class="maths-card-arrow">→</span>
   </a>
 </section>
@@ -142,6 +80,31 @@ hide:
     <span class="maths-card-arrow" aria-label="Ouvrir dans un nouvel onglet">↗</span>
   </a>
 </section>
+
+<!-- AUTO-NEWS:START -->
+<!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
+<section class="maths-news">
+  <div class="maths-news-box">
+    <h3>🆕 Nouveautés</h3>
+    <ul class="maths-news-list">
+      <li><span class="maths-news-date">30/12</span><span><strong>Après le MT3</strong> : sujets et corrigés — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
+      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N11-fonctions-reference/#parcours-guide">N11</a> · <a href="notions/N13-equations-inequations-fonctions/#parcours-guide">N13</a> · <a href="notions/N14-synthese-fonctions-modelisation/#parcours-guide">N14</a> · <a href="notions/N16-information-chiffree-statistiques/#parcours-guide">N16</a></span></li>
+      <li><span class="maths-news-date">17/12</span><span><strong>Corrigé du TD</strong> : <a href="notions/N08-droites-equations/">N08 Droites et équations dans le plan</a></span></li>
+      <li><span class="maths-news-date">14/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
+    </ul>
+  </div>
+  <div class="maths-news-box maths-news-box--revise">
+    <h3>🔁 Réviser avec un parcours guidé</h3>
+    <ol class="maths-steps">
+      <li>Sur la page de la notion, ouvrir le <strong>parcours guidé</strong>.</li>
+      <li>Pour chaque bloc, <strong>tenter la dernière question sans aide</strong>. Réussie : bloc suivant. Sinon : lire l'exemple résolu, puis faire tout le bloc.</li>
+      <li>Se corriger avec <strong>« Je vérifie »</strong> (réponses à l'envers) ; si besoin, relire <strong>« Dans mon cours »</strong>.</li>
+      <li>Terminer par les <strong>exercices du TD</strong> indiqués à côté de chaque question.</li>
+    </ol>
+    <p class="maths-news-foot">Avant un mini-test ou un DS : commencer par les notions qui résistent.</p>
+  </div>
+</section>
+<!-- AUTO-NEWS:END -->
 
 <section class="maths-footer-row">
   <div class="maths-note">
