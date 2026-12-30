@@ -41,6 +41,7 @@ hide:
       <h3>Je découvre ou je revois une notion</h3>
       <p>Lire le cours, puis faire les premiers exercices du TD. Les corrigés publiés servent à se vérifier, après avoir cherché.</p>
       <a href="#acces-rapide">Choisir une notion →</a>
+      <a href="progression/">Voir la progression de l'année →</a>
     </div>
     <div class="maths-way maths-way--parcours">
       <h3>Je bloque, ou je veux reprendre pas à pas : le parcours guidé</h3>
@@ -55,41 +56,6 @@ hide:
       <a href="preparer-evaluation/">Devoirs blancs →</a>
     </div>
   </div>
-</section>
-
-<section class="maths-cards">
-  <a class="maths-card maths-card--blue maths-card--double" href="#acces-rapide">
-    <div class="maths-card-head">
-      <span class="maths-card-icon">📖</span>
-      <h3>Notions</h3>
-    </div>
-    <p>Pour chaque notion, au même endroit : le cours (définitions, propriétés, exemples) et le TD pour s'entraîner.</p>
-    <span class="maths-card-arrow">→</span>
-  </a>
-  <a class="maths-card maths-card--yellow" href="automatismes/">
-    <div class="maths-card-head">
-      <span class="maths-card-icon">⚡</span>
-      <h3>Automatismes</h3>
-    </div>
-    <p>Travailler régulièrement les techniques rapides à maîtriser.</p>
-    <span class="maths-card-arrow">→</span>
-  </a>
-  <a class="maths-card maths-card--purple" href="progression/">
-    <div class="maths-card-head">
-      <span class="maths-card-icon">📈</span>
-      <h3>Progression</h3>
-    </div>
-    <p>Suivre les notions de l'année et les échéances importantes.</p>
-    <span class="maths-card-arrow">→</span>
-  </a>
-  <a class="maths-card maths-card--coral maths-card--wide" href="preparer-evaluation/">
-    <div class="maths-card-head">
-      <span class="maths-card-icon">🎯</span>
-      <h3>Préparer une évaluation</h3>
-    </div>
-    <p>Devoirs blancs et corrigés pour s'entraîner avant chaque mini-test et chaque DS.</p>
-    <span class="maths-card-arrow">→</span>
-  </a>
 </section>
 
 <section class="maths-cards">
