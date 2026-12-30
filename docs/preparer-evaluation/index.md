@@ -80,6 +80,10 @@ Notions : [N07 — Vecteurs du plan](../notions/N07-vecteurs-du-plan.md)
 - 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_MT3_N07.pdf)
 - ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_MT3_N07.pdf)
 
+**Après l'évaluation**
+
+- 📝 Le mini-test : [sujet A](2026-2027/apres-mt3/MT3_N07_SUJET_A.pdf) · [sujet B](2026-2027/apres-mt3/MT3_N07_SUJET_B.pdf) · [corrigé A](2026-2027/apres-mt3/CORRIGE_MT3_N07_SUJET_A.pdf) · [corrigé B](2026-2027/apres-mt3/CORRIGE_MT3_N07_SUJET_B.pdf)
+
 </details>
 
 <details class="evaluation-archive" id="ds1-2026-2027" markdown="1">

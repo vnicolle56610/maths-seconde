@@ -159,6 +159,18 @@ devoirs_blancs:
     sujet_prevu: 2026-12-07
     corrige_prevu: 2026-12-14
     etat: sujet_et_corrige
+    # 30/12/2026 : plus de rattrapage (confirmé par Vincent), mis en ligne.
+    apres_evaluation:
+      etat: publie
+      rattrapages_termines: true
+      dossier: Evaluations/MINITESTS/MT3_N07_2026_12_16/apres_evaluation
+      rubriques:
+        - titre: 📝 Le mini-test
+          documents:
+            - {fichier: MT3_N07_SUJET_A.pdf, libelle: sujet A}
+            - {fichier: MT3_N07_SUJET_B.pdf, libelle: sujet B}
+            - {fichier: CORRIGE_MT3_N07_SUJET_A.pdf, libelle: corrigé A}
+            - {fichier: CORRIGE_MT3_N07_SUJET_B.pdf, libelle: corrigé B}
 
   # Sujet à reprendre (brouillon de septembre : Evaluations/DS/DS2_N08_S11).
   # 18/12/2026 : DS2 avancé du 20/01 au jeudi 14/01 (décision de Vincent).
