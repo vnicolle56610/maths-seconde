@@ -11,26 +11,26 @@ nav:
   - "🎒 Mes classes": mes-classes.md
   - "📈 Progression": progression.md
   - "📖 Notions":
-      - "N01 — Logique ensembles": notions/N01-logique-ensembles.md
-      - "N02 — Nombres reels intervalles": notions/N02-nombres-reels-intervalles.md
-      - "N03 — Arithmetique": notions/N03-arithmetique.md
-      - "N04 — Calcul litteral": notions/N04-calcul-litteral.md
-      - "N05 — Équations inéquations": notions/N05-equations-inequations.md
-      - "N06 — Synthese nombres calculs": notions/N06-synthese-nombres-calculs.md
+      - "N01 — Logique, ensembles et raisonnement": notions/N01-logique-ensembles.md
+      - "N02 — Nombres réels, intervalles et valeur absolue": notions/N02-nombres-reels-intervalles.md
+      - "N03 — Arithmétique": notions/N03-arithmetique.md
+      - "N04 — Calcul littéral": notions/N04-calcul-litteral.md
+      - "N05 — Équations et inéquations": notions/N05-equations-inequations.md
+      - "N06 — Synthèse nombres et calculs": notions/N06-synthese-nombres-calculs.md
       - "N07 — Vecteurs du plan": notions/N07-vecteurs-du-plan.md
-      - "N08 — Droites équations": notions/N08-droites-equations.md
-      - "N09 — Fonctions registres": notions/N09-fonctions-registres.md
+      - "N08 — Droites et équations dans le plan": notions/N08-droites-equations.md
+      - "N09 — Fonctions : images, antécédents et registres": notions/N09-fonctions-registres.md
       - "N10 — Fonctions affines": notions/N10-fonctions-affines.md
-      - "N11 — Fonctions reference": notions/N11-fonctions-reference.md
-      - "N12 — Variations extremums": notions/N12-variations-extremums.md
-      - "N13 — Équations inéquations fonctions": notions/N13-equations-inequations-fonctions.md
-      - "N14 — Synthese fonctions modelisation": notions/N14-synthese-fonctions-modelisation.md
-      - "N15 — Géométrie plane problèmes": notions/N15-geometrie-plane-problemes.md
-      - "N16 — Information chiffree statistiques": notions/N16-information-chiffree-statistiques.md
-      - "N17 — Croisement variables qualitatives": notions/N17-croisement-variables-qualitatives.md
-      - "N18 — Probabilités echantillonnage": notions/N18-probabilites-echantillonnage.md
-      - "N19 — Synthese statistiques probabilités": notions/N19-synthese-statistiques-probabilites.md
-      - "N20 — Synthese annuelle transition premiere": notions/N20-synthese-annuelle-transition-premiere.md
+      - "N11 — Fonctions de référence": notions/N11-fonctions-reference.md
+      - "N12 — Variations et extremums": notions/N12-variations-extremums.md
+      - "N13 — Équations et inéquations avec fonctions": notions/N13-equations-inequations-fonctions.md
+      - "N14 — Synthèse fonctions et modélisation": notions/N14-synthese-fonctions-modelisation.md
+      - "N15 — Géométrie plane : problèmes et méthodes": notions/N15-geometrie-plane-problemes.md
+      - "N16 — Information chiffrée et statistiques": notions/N16-information-chiffree-statistiques.md
+      - "N17 — Tableaux croisés et variables qualitatives": notions/N17-croisement-variables-qualitatives.md
+      - "N18 — Probabilités et échantillonnage": notions/N18-probabilites-echantillonnage.md
+      - "N19 — Synthèse statistiques et probabilités": notions/N19-synthese-statistiques-probabilites.md
+      - "N20 — Synthèse annuelle et transition vers la Première": notions/N20-synthese-annuelle-transition-premiere.md
   - "⚡ Automatismes":
       - automatismes/index.md
       - "N01 — Logique, ensembles et raisonnement (en ligne)": automatismes/automatismes-N01-logique-ensembles.md
@@ -86,7 +86,7 @@ extra_css:
   - stylesheets/fiches-seance.css?v=2026-12-15
   - stylesheets/travail-classe.css?v=2026-12-15-toutes
   - stylesheets/level-navigation.css?v=2026-12-06
-  - stylesheets/extra.css?v=2026-12-31
+  - stylesheets/extra.css?v=2026-12-31b
   - stylesheets/automatismes.css?v=2026-11-11d
 extra_javascript:
   - javascripts/fiches-seance.js?v=2026-12-31

@@ -34,6 +34,29 @@ hide:
   <span aria-hidden="true">→</span>
 </a>
 
+<section class="maths-ways" aria-labelledby="comment-travailler">
+  <h2 id="comment-travailler">Comment travailler avec ce site ?</h2>
+  <div class="maths-ways-grid">
+    <div class="maths-way">
+      <h3>Je découvre ou je revois une notion</h3>
+      <p>Lire le cours, puis faire les premiers exercices du TD. Les corrigés publiés servent à se vérifier, après avoir cherché.</p>
+      <a href="#acces-rapide">Choisir une notion →</a>
+    </div>
+    <div class="maths-way maths-way--parcours">
+      <h3>Je bloque, ou je veux reprendre pas à pas : le parcours guidé</h3>
+      <p>Des fiches à faire seul : un exemple résolu, des questions de difficulté progressive et les réponses pour se vérifier.</p>
+      <p>Dernière question d'un bloc réussie sans aide ? Passer au bloc suivant. Sinon, lire l'exemple et faire tout le bloc.</p>
+      <a href="notions/N07-vecteurs-du-plan/#parcours-guide">Voir un exemple : les vecteurs →</a>
+    </div>
+    <div class="maths-way">
+      <h3>Je m'entretiens ou je prépare une évaluation</h3>
+      <p>Quelques minutes d'automatismes en ligne, régulièrement. Avant un contrôle, un devoir blanc en temps limité, puis son corrigé.</p>
+      <a href="automatismes/">Automatismes →</a>
+      <a href="preparer-evaluation/">Devoirs blancs →</a>
+    </div>
+  </div>
+</section>
+
 <section class="maths-cards">
   <a class="maths-card maths-card--blue maths-card--double" href="#acces-rapide">
     <div class="maths-card-head">
@@ -83,7 +106,7 @@ hide:
 
 <!-- AUTO-NEWS:START -->
 <!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
-<section class="maths-news">
+<section class="maths-news maths-news--single">
   <div class="maths-news-box">
     <h3>🆕 Nouveautés</h3>
     <ul class="maths-news-list">
@@ -93,16 +116,6 @@ hide:
       <li><span class="maths-news-date">14/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
     </ul>
   </div>
-  <div class="maths-news-box maths-news-box--revise">
-    <h3>🔁 Réviser avec un parcours guidé</h3>
-    <ol class="maths-steps">
-      <li>Sur la page de la notion, ouvrir le <strong>parcours guidé</strong>.</li>
-      <li>Pour chaque bloc, <strong>tenter la dernière question sans aide</strong>. Réussie : bloc suivant. Sinon : lire l'exemple résolu, puis faire tout le bloc.</li>
-      <li>Se corriger avec <strong>« Je vérifie »</strong> (réponses à l'envers) ; si besoin, relire <strong>« Dans mon cours »</strong>.</li>
-      <li>Terminer par les <strong>exercices du TD</strong> indiqués à côté de chaque question.</li>
-    </ol>
-    <p class="maths-news-foot">Avant un mini-test ou un DS : commencer par les notions qui résistent.</p>
-  </div>
 </section>
 <!-- AUTO-NEWS:END -->
 
@@ -111,7 +124,7 @@ hide:
     <span class="maths-note-icon">📅</span>
     <div>
       <strong>À ne pas manquer.</strong><br>
-      Les ressources sont mises à jour progressivement. Après une absence, ou pour reprendre une notion qui résiste, ouvrez la page de la notion : vous y trouverez le cours et le TD, et pour certaines notions un <strong>parcours guidé</strong> — des fiches à faire en autonomie, avec des exemples résolus et les réponses pour se vérifier.
+      Les ressources sont mises à jour progressivement. Après une absence, ou pour reprendre une notion qui résiste, ouvrez la page de la notion : vous y trouverez le cours et le TD, et pour certaines notions un <strong>parcours guidé</strong>.
     </div>
   </div>
   <div class="maths-quote">
@@ -134,23 +147,23 @@ Les liens vers les notions de l'année sont ajoutés ou complétés par les scri
 Ne pas supprimer le titre "## Accès rapide" : il sert de point d'ancrage aux scripts.
 -->
 
-- [N01 — Logique ensembles](notions/N01-logique-ensembles.md)
-- [N02 — Nombres reels intervalles](notions/N02-nombres-reels-intervalles.md)
-- [N03 — Arithmetique](notions/N03-arithmetique.md)
-- [N04 — Calcul litteral](notions/N04-calcul-litteral.md)
-- [N05 — Équations inéquations](notions/N05-equations-inequations.md)
-- [N06 — Synthese nombres calculs](notions/N06-synthese-nombres-calculs.md)
-- [N07 — Vecteurs du plan](notions/N07-vecteurs-du-plan.md)
-- [N08 — Droites équations](notions/N08-droites-equations.md)
-- [N09 — Fonctions registres](notions/N09-fonctions-registres.md)
-- [N10 — Fonctions affines](notions/N10-fonctions-affines.md)
-- [N11 — Fonctions reference](notions/N11-fonctions-reference.md)
-- [N12 — Variations extremums](notions/N12-variations-extremums.md)
-- [N13 — Équations inéquations fonctions](notions/N13-equations-inequations-fonctions.md)
-- [N14 — Synthese fonctions modelisation](notions/N14-synthese-fonctions-modelisation.md)
-- [N15 — Géométrie plane problèmes](notions/N15-geometrie-plane-problemes.md)
-- [N16 — Information chiffree statistiques](notions/N16-information-chiffree-statistiques.md)
-- [N17 — Croisement variables qualitatives](notions/N17-croisement-variables-qualitatives.md)
-- [N18 — Probabilités echantillonnage](notions/N18-probabilites-echantillonnage.md)
-- [N19 — Synthese statistiques probabilités](notions/N19-synthese-statistiques-probabilites.md)
-- [N20 — Synthese annuelle transition premiere](notions/N20-synthese-annuelle-transition-premiere.md)
+- [N01 — Logique, ensembles et raisonnement](notions/N01-logique-ensembles.md) [parcours guidé](notions/N01-logique-ensembles.md#parcours-guide){: .maths-parcours-tag }
+- [N02 — Nombres réels, intervalles et valeur absolue](notions/N02-nombres-reels-intervalles.md) [parcours guidé](notions/N02-nombres-reels-intervalles.md#parcours-guide){: .maths-parcours-tag }
+- [N03 — Arithmétique](notions/N03-arithmetique.md) [parcours guidé](notions/N03-arithmetique.md#parcours-guide){: .maths-parcours-tag }
+- [N04 — Calcul littéral](notions/N04-calcul-litteral.md) [parcours guidé](notions/N04-calcul-litteral.md#parcours-guide){: .maths-parcours-tag }
+- [N05 — Équations et inéquations](notions/N05-equations-inequations.md) [parcours guidé](notions/N05-equations-inequations.md#parcours-guide){: .maths-parcours-tag }
+- [N06 — Synthèse nombres et calculs](notions/N06-synthese-nombres-calculs.md) [parcours guidé](notions/N06-synthese-nombres-calculs.md#parcours-guide){: .maths-parcours-tag }
+- [N07 — Vecteurs du plan](notions/N07-vecteurs-du-plan.md) [parcours guidé](notions/N07-vecteurs-du-plan.md#parcours-guide){: .maths-parcours-tag }
+- [N08 — Droites et équations dans le plan](notions/N08-droites-equations.md) [parcours guidé](notions/N08-droites-equations.md#parcours-guide){: .maths-parcours-tag }
+- [N09 — Fonctions : images, antécédents et registres](notions/N09-fonctions-registres.md) [parcours guidé](notions/N09-fonctions-registres.md#parcours-guide){: .maths-parcours-tag }
+- [N10 — Fonctions affines](notions/N10-fonctions-affines.md) [parcours guidé](notions/N10-fonctions-affines.md#parcours-guide){: .maths-parcours-tag }
+- [N11 — Fonctions de référence](notions/N11-fonctions-reference.md) [parcours guidé](notions/N11-fonctions-reference.md#parcours-guide){: .maths-parcours-tag }
+- [N12 — Variations et extremums](notions/N12-variations-extremums.md) [parcours guidé](notions/N12-variations-extremums.md#parcours-guide){: .maths-parcours-tag }
+- [N13 — Équations et inéquations avec fonctions](notions/N13-equations-inequations-fonctions.md) [parcours guidé](notions/N13-equations-inequations-fonctions.md#parcours-guide){: .maths-parcours-tag }
+- [N14 — Synthèse fonctions et modélisation](notions/N14-synthese-fonctions-modelisation.md) [parcours guidé](notions/N14-synthese-fonctions-modelisation.md#parcours-guide){: .maths-parcours-tag }
+- [N15 — Géométrie plane : problèmes et méthodes](notions/N15-geometrie-plane-problemes.md)
+- [N16 — Information chiffrée et statistiques](notions/N16-information-chiffree-statistiques.md) [parcours guidé](notions/N16-information-chiffree-statistiques.md#parcours-guide){: .maths-parcours-tag }
+- [N17 — Tableaux croisés et variables qualitatives](notions/N17-croisement-variables-qualitatives.md)
+- [N18 — Probabilités et échantillonnage](notions/N18-probabilites-echantillonnage.md)
+- [N19 — Synthèse statistiques et probabilités](notions/N19-synthese-statistiques-probabilites.md)
+- [N20 — Synthèse annuelle et transition vers la Première](notions/N20-synthese-annuelle-transition-premiere.md)

@@ -105,6 +105,29 @@ class ZoneTest(unittest.TestCase):
 
 
 
+class SignalerParcoursTest(unittest.TestCase):
+    def test_ajout_retrait_idempotent(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as d:
+            docs = Path(d)
+            (docs / "notions").mkdir()
+            page = docs / "notions/N01-a.md"
+            page.write_text("- [Fiche 1](../parcours-guide/X.pdf)\n", encoding="utf-8")
+            (docs / "notions/N02-b.md").write_text("# N02\n", encoding="utf-8")
+            nu = "- [N01 — A](notions/N01-a.md)\n- [N02 — B](notions/N02-b.md)\n"
+            ancien, g.DOCS = g.DOCS, docs
+            try:
+                marque = g.signaler_parcours(nu)
+                self.assertEqual(marque.count("[parcours guidé]"), 1)
+                self.assertIn("(notions/N01-a.md#parcours-guide)", marque.splitlines()[0])
+                self.assertEqual(g.signaler_parcours(marque), marque)
+                page.write_text("# N01\n", encoding="utf-8")
+                self.assertEqual(g.signaler_parcours(marque), nu)
+            finally:
+                g.DOCS = ancien
+
+
 class AnnoncesTest(unittest.TestCase):
     def test_fenetre_et_echappement(self):
         import json

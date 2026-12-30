@@ -6,9 +6,10 @@ Régénère, dans docs/index.md, la zone comprise entre
 
   - « 🆕 Nouveautés » : les documents mis en ligne pour la première fois ces
     JOURS_FENETRE derniers jours (au plus MAX_LIGNES lignes), regroupés par
-    date et par type, avec lien vers la page de la notion ;
-  - « 🔁 Réviser avec un parcours guidé » : mode d'emploi, affiché seulement
-    si le site publie au moins un parcours guidé.
+    date et par type, avec lien vers la page de la notion.
+
+Dans la liste « Accès rapide » de la même page, ajoute la mention « parcours
+guidé » aux notions dont la page en publie un, et la retire aux autres.
 
 La date de mise en ligne d'un fichier est celle du commit Git qui l'a ajouté
 dans docs/ ; un fichier ajouté mais pas encore commité compte pour aujourd'hui.
@@ -263,21 +264,23 @@ def rendre_ligne(ligne: Ligne, pages: dict[str, tuple[str, str]]) -> str:
     return f"<strong>{libelle}</strong>{NBSP}: " + " · ".join(morceaux) + suite
 
 
-BLOC_REVISER = f"""  <div class="maths-news-box maths-news-box--revise">
-    <h3>🔁 Réviser avec un parcours guidé</h3>
-    <ol class="maths-steps">
-      <li>Sur la page de la notion, ouvrir le <strong>parcours guidé</strong>.</li>
-      <li>Pour chaque bloc, <strong>tenter la dernière question sans aide</strong>. Réussie{NBSP}: bloc suivant. Sinon{NBSP}: lire l'exemple résolu, puis faire tout le bloc.</li>
-      <li>Se corriger avec <strong>«{NBSP}Je vérifie{NBSP}»</strong> (réponses à l'envers){NBSP}; si besoin, relire <strong>«{NBSP}Dans mon cours{NBSP}»</strong>.</li>
-      <li>Terminer par les <strong>exercices du TD</strong> indiqués à côté de chaque question.</li>
-    </ol>
-    <p class="maths-news-foot">Avant un mini-test ou un DS{NBSP}: commencer par les notions qui résistent.</p>
-  </div>"""
+RE_LIGNE_NOTION = re.compile(
+    r"^(- \[N\d{2}[^\]\n]*\]\((notions/[^)#\s]+\.md)\))"
+    r"(?: \[parcours guidé\]\([^)\n]*\)\{[^}\n]*\})?[ \t]*$",
+    re.MULTILINE,
+)
 
 
-def site_a_des_parcours() -> bool:
-    dossier = DOCS / "parcours-guide"
-    return dossier.is_dir() and any(dossier.glob("PARCOURS_GUIDE_*.pdf"))
+def signaler_parcours(texte: str) -> str:
+    """Ajouter ou retirer la mention « parcours guidé » dans la liste des notions."""
+
+    def ligne(m: re.Match[str]) -> str:
+        page = DOCS / m.group(2)
+        if page.is_file() and "](../parcours-guide/" in page.read_text(encoding="utf-8"):
+            return f"{m.group(1)} [parcours guidé]({m.group(2)}#parcours-guide){{: .maths-parcours-tag }}"
+        return m.group(1)
+
+    return RE_LIGNE_NOTION.sub(ligne, texte)
 
 
 def annonces_actives(aujourdhui: dt.date) -> list[tuple[dt.date, str]]:
@@ -317,20 +320,17 @@ def construire_zone(aujourdhui: dt.date) -> str:
             '      <li class="maths-news-empty">Pas de nouveau document ces trois dernières '
             "semaines : tout est dans les pages notions.</li>"
         )
-    reviser = site_a_des_parcours()
-    classe = "maths-news" + ("" if reviser else " maths-news--single")
     return "\n".join(
         [
             ZONE_START,
             "<!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->",
-            f'<section class="{classe}">',
+            '<section class="maths-news maths-news--single">',
             '  <div class="maths-news-box">',
             "    <h3>🆕 Nouveautés</h3>",
             '    <ul class="maths-news-list">',
             items,
             "    </ul>",
             "  </div>",
-            *([BLOC_REVISER] if reviser else []),
             "</section>",
             ZONE_END,
         ]
@@ -362,7 +362,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.dry_run:
         print(zone)
         return 0
-    nouveau = remplacer_zone(texte, zone)
+    nouveau = signaler_parcours(remplacer_zone(texte, zone))
     if nouveau != texte:
         INDEX.write_text(nouveau, encoding="utf-8")
         print("Nouveautés : page d'accueil mise à jour.")
