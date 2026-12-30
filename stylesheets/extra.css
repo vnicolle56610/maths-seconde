@@ -879,3 +879,12 @@
   .md-typeset details.evaluation-archive { box-shadow: none; break-inside: auto; }
   .evaluation-archive-hint { display: none; }
 }
+
+/* Accueil : accès discret des élèves vers la page « Mes classes » (31/12/2026) */
+.md-typeset a.maths-classes-link {
+  display: flex; align-items: center; gap: .8rem; margin: 1rem 0;
+  padding: .7rem 1rem; border: 1px solid #c9ded1; border-radius: .75rem;
+  background: var(--maths-green-soft); color: var(--maths-ink); font-size: .85rem; line-height: 1.45;
+}
+.maths-classes-link > :last-child { margin-left: auto; color: var(--maths-green); font-weight: 800; }
+.md-typeset a.maths-classes-link:hover, .md-typeset a.maths-classes-link:focus-visible { border-color: var(--maths-green); color: var(--maths-ink); }

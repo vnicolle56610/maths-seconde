@@ -2,6 +2,7 @@
 (function () {
   "use strict";
   const url = new URL("../assets/travail-classe.json", document.currentScript.src);
+  const racine = new URL("../", document.currentScript.src);
   const cle = location.pathname.split("/").filter(Boolean)[0] + ":groupe";
   let donnees;
   let groupe = "";
@@ -62,7 +63,7 @@
       for (const ressource of lecture.ressources) {
         if (!/^(notions|automatismes)\//.test(ressource.lien)) continue;
         const lien = element("a", ressource.libelle);
-        lien.href = ressource.lien;
+        lien.href = new URL(ressource.lien, racine).href;
         liens.append(lien);
       }
       cours.append(liens);

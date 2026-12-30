@@ -25,8 +25,6 @@
     const accueil = document.querySelector("#en-ce-moment");
     if (accueil) {
       accueil.outerHTML = version.accueil;
-      const carte = document.querySelector(".maths-card-next");
-      if (carte) carte.outerHTML = version.carte;
       document.dispatchEvent(new CustomEvent("maths:calendrier"));
     }
     const preparation = document.querySelector("#calendrier-evaluations");

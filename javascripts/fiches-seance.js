@@ -1,6 +1,7 @@
 (function () {
   "use strict";
   const url = new URL("../assets/fiches-seance.json", document.currentScript.src);
+  const racine = new URL("../", document.currentScript.src);
   let donnees;
   function date(iso) {
     return new Intl.DateTimeFormat("fr-FR", {timeZone: "Europe/Paris", dateStyle: "medium"})
@@ -32,7 +33,7 @@
       function lien(fiche, libelle, principal) {
         if (!/^seances\/[\w/-]+\.pdf\?v=[0-9a-f]+$/.test(fiche.lien)) return;
         const a = document.createElement("a");
-        a.href = fiche.lien;
+        a.href = new URL(fiche.lien, racine).href;
         a.target = "_blank";
         a.rel = "noopener";
         a.className = principal ? "maths-fiche-classe-bouton" : "maths-fiche-prochaine";
