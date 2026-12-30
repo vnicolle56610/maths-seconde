@@ -28,6 +28,11 @@ Les équations et inéquations de fonctions se lisent sur une courbe ou se réso
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
     <a class="notion-work-card" href="../../preparer-evaluation/#ds4-2026-2027">
       <strong>Je prépare un contrôle</strong>
       <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
@@ -59,6 +64,20 @@ Les équations et inéquations de fonctions se lisent sur une courbe ou se réso
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N13 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N13-equations-inequations-fonctions.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Résoudre avec deux courbes](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_1.pdf) : Résoudre graphiquement une équation et une inéquation avec deux courbes.
+- 📝 [Fiche 2 — Produits et quotients](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_2.pdf) : Résoudre une inéquation produit ou quotient avec un tableau de signes.
+- 📝 [Fiche passerelle — Choisir et justifier](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_3.pdf) : Choisir une méthode adaptée et justifier une comparaison.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
