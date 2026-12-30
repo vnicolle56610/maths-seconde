@@ -287,6 +287,11 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N13_EQUATIONS_INEQUATIONS_FONCTIONS.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N13_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N13_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N13_FICHE_3.pdf"
       ]
     },
     "N14": {
@@ -298,6 +303,11 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N14_SYNTHESE_FONCTIONS_MODELISATION.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N14_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N14_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N14_FICHE_3.pdf"
       ]
     },
     "N15": {
