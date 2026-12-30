@@ -28,6 +28,11 @@ Les fonctions de référence forment un répertoire de courbes et de comportemen
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
     <a class="notion-work-card" href="../../preparer-evaluation/#ds3-2026-2027">
       <strong>Je prépare un contrôle</strong>
       <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
@@ -59,6 +64,23 @@ Les fonctions de référence forment un répertoire de courbes et de comportemen
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N11 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N11-fonctions-reference.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Reconnaître les cinq fonctions](../parcours-guide/PARCOURS_GUIDE_N11_FICHE_1.pdf)
+- 📝 [Fiche 2 — Variations et comparaisons](../parcours-guide/PARCOURS_GUIDE_N11_FICHE_2.pdf)
+- 📝 [Fiche 3 — Équations](../parcours-guide/PARCOURS_GUIDE_N11_FICHE_3.pdf)
+- 📝 [Fiche 4 — Inéquations](../parcours-guide/PARCOURS_GUIDE_N11_FICHE_4.pdf)
+- 📝 [Fiche 5 — Démontrer](../parcours-guide/PARCOURS_GUIDE_N11_FICHE_5.pdf)
+- 📝 [Fiche passerelle — Choisir et conclure](../parcours-guide/PARCOURS_GUIDE_N11_FICHE_6.pdf)
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
