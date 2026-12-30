@@ -28,6 +28,22 @@ cd "$RACINE_PROJET"
 if [[ -f ".venv/bin/activate" ]]; then
     # shellcheck disable=SC1091
     source ".venv/bin/activate"
+elif [[ -n "${VIRTUAL_ENV:-}" ]]; then
+    # Environnement d'un autre projet actif dans le terminal (ex. agenda) :
+    # il n'a pas forcément les modules du site, on le retire pour ce script.
+    PATH=":$PATH:"
+    PATH="${PATH//":$VIRTUAL_ENV/bin:"/:}"
+    PATH="${PATH#:}"
+    PATH="${PATH%:}"
+    export PATH
+    unset VIRTUAL_ENV
+fi
+
+# Contrôle avant toute écriture : sinon le script s'arrête à mi-chemin.
+if ! python3 -c "import markdown, yaml"; then
+    echo "Modules Python manquants (markdown, yaml) pour $(command -v python3)." >&2
+    echo "Installer python3-markdown et python3-yaml, ou recréer .venv." >&2
+    exit 1
 fi
 
 MODE="${1:-}"
