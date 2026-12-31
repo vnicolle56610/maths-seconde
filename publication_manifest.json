@@ -319,6 +319,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N15_GEOMETRIE_PLANE_PROBLEMES.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N15_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N15_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N15_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N15_FICHE_4.pdf"
       ]
     },
     "N16": {
@@ -349,6 +355,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N17_CROISEMENT_VARIABLES_QUALITATIVES.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N17_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N17_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N17_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N17_FICHE_4.pdf"
       ]
     },
     "N18": {
@@ -360,6 +372,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N18_PROBABILITES_ECHANTILLONNAGE.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N18_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N18_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N18_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N18_FICHE_4.pdf"
       ]
     },
     "N19": {
@@ -371,6 +389,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N19_SYNTHESE_STATISTIQUES_PROBABILITES.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N19_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N19_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N19_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N19_FICHE_4.pdf"
       ]
     },
     "N20": {
@@ -382,6 +406,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N20_SYNTHESE_ANNUELLE_TRANSITION_PREMIERE.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N20_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N20_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N20_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N20_FICHE_4.pdf"
       ]
     }
   }
