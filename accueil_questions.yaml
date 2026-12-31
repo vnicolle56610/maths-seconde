@@ -1,0 +1,27 @@
+# Questions du jour de la page d'accueil (une par jour, à tour de rôle).
+# Relancer scripts/generer_nouveautes.py après une modification.
+# notion : page proposée sous la réponse. Formules entre \( et \).
+- {notion: N03, question: '\(91\) est-il un nombre premier ?', reponse: 'Non, car \(91=7\times13\).'}
+- {notion: N04, question: 'Factoriser \(9x^2+12x+4\).', reponse: '\(9x^2+12x+4=(3x+2)^2\).'}
+- {notion: N05, question: 'Résoudre dans \(\mathbb R\) l''équation \((x-4)(x+2)=0\).', reponse: 'Un produit est nul si, et seulement si, l''un des facteurs est nul. Les solutions sont \(-2\) et \(4\).'}
+- {notion: N02, question: 'Quels sont les entiers appartenant à l''intervalle \(]{-}1\,;4]\) ?', reponse: '\(0\) ; \(1\) ; \(2\) ; \(3\) et \(4\).'}
+- {notion: N15, question: 'Dans un triangle rectangle, l''hypoténuse mesure \(13\) et un côté mesure \(5\). Combien mesure le troisième côté ?', reponse: '\(12\), car \(13^2-5^2=169-25=144=12^2\).'}
+- {notion: N16, question: 'Donner la médiane de la série \(4\) ; \(8\) ; \(10\) ; \(18\).', reponse: '\(\dfrac{8+10}{2}=9\).'}
+- {notion: N10, question: 'Une fonction affine \(h\) a pour coefficient directeur \(3\) et vérifie \(h(2)=7\). Déterminer \(h(x)\).', reponse: '\(h(x)=3x+b\) avec \(6+b=7\), donc \(h(x)=3x+1\).'}
+- {notion: N18, question: 'On lance un dé équilibré à six faces. Quelle est la probabilité de ne pas obtenir \(6\) ?', reponse: '\(1-\dfrac16=\dfrac56\).'}
+- {notion: N07, question: 'Dans un parallélogramme \(ABCD\), citer un vecteur égal à \(\overrightarrow{AB}\).', reponse: '\(\overrightarrow{DC}\).'}
+- {notion: N01, question: 'Donner la négation de : « Tous les nombres de l''ensemble \(A\) sont pairs. »', reponse: '« Il existe au moins un nombre de \(A\) qui n''est pas pair. »'}
+- {notion: N12, question: 'La fonction carré est-elle croissante sur \(\mathbb R\) ?', reponse: 'Non : elle est décroissante sur \(]{-}\infty\,;0]\), puis croissante sur \([0\,;+\infty[\).'}
+- {notion: N14, question: 'Une quantité augmente de \(15\,\%\). Par combien est-elle multipliée ?', reponse: '\(1+0{,}15=1{,}15\).'}
+- {notion: N06, question: 'Résoudre dans \(\mathbb R\) l''inéquation \(|x-3|\leqslant2\).', reponse: 'La distance entre \(x\) et \(3\) est au plus \(2\) : l''ensemble des solutions est \([1\,;5]\).'}
+- {notion: N11, question: 'La fonction inverse est définie par \(h(x)=\dfrac1x\). Calculer \(h\left(\dfrac12\right)\).', reponse: '\(h\left(\dfrac12\right)=2\).'}
+- {notion: N08, question: 'Donner l''équation réduite de la droite de coefficient directeur \(2\) passant par \(A(1\,;4)\).', reponse: '\(y=2x+2\), car \(4=2\times1+2\).'}
+- {notion: N09, question: 'La courbe d''une fonction \(f\) passe par le point \(A(2\,;7)\). Que peut-on dire de \(f(2)\) ?', reponse: '\(f(2)=7\) : l''image de \(2\) par \(f\) est \(7\).'}
+- {notion: N17, question: 'Dans une classe, \(14\) des \(20\) filles font du sport. Quelle proportion des filles cela représente-t-il ?', reponse: '\(\dfrac{14}{20}=0{,}7\), soit \(70\,\%\).'}
+- {notion: N13, question: 'Résoudre dans \(\mathbb R\) l''inéquation \((x-2)(x+1)>0\).', reponse: 'L''ensemble des solutions est \(]{-}\infty\,;-1[\,\cup\,]2\,;+\infty[\).'}
+- {notion: N05, question: 'L''équation \(\dfrac{2}{x+3}=0\) a-t-elle une solution ?', reponse: 'Non : un quotient est nul seulement si son numérateur est nul, or celui-ci vaut \(2\).'}
+- {notion: N04, question: 'Développer \((2x+3)^2\).', reponse: '\((2x+3)^2=4x^2+12x+9\).'}
+- {notion: N16, question: 'La moyenne de \(6\) ; \(8\) ; \(10\) ; \(12\) est-elle égale à leur médiane ?', reponse: 'Oui : la moyenne est \(\dfrac{36}{4}=9\) et la médiane est \(\dfrac{8+10}{2}=9\).'}
+- {notion: N03, question: 'La somme de deux nombres impairs est-elle toujours paire ?', reponse: 'Oui : \((2k+1)+(2n+1)=2(k+n+1)\), où \(k\) et \(n\) sont des entiers.'}
+- {notion: N14, question: 'Un abonnement coûte \(12\) €, puis chaque entrée \(4\) €. Combien d''entrées peut-on prendre avec \(40\) € ?', reponse: '\(7\), car \(12+4\times7=40\).'}
+- {notion: N19, question: 'Dans un groupe, \(24\) élèves pratiquent un sport ; \(15\) d''entre eux sont externes. Quelle est la fréquence des externes parmi les sportifs ?', reponse: '\(\dfrac{15}{24}=0{,}625\), soit \(62{,}5\,\%\).'}

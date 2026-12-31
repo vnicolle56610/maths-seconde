@@ -8,8 +8,8 @@ Régénère, dans docs/index.md, la zone comprise entre
     JOURS_FENETRE derniers jours (au plus MAX_LIGNES lignes), regroupés par
     date et par type, avec lien vers la page de la notion.
 
-Dans la liste « Accès rapide » de la même page, ajoute la mention « parcours
-guidé » aux notions dont la page en publie un, et la retire aux autres.
+Régénère aussi les tuiles des notions et les questions du jour de la même page
+(module accueil_notions.py).
 
 La date de mise en ligne d'un fichier est celle du commit Git qui l'a ajouté
 dans docs/ ; un fichier ajouté mais pas encore commité compte pour aujourd'hui.
@@ -40,6 +40,8 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import accueil_notions
+
 RACINE = Path(__file__).resolve().parent.parent
 DOCS = RACINE / "docs"
 INDEX = DOCS / "index.md"
@@ -49,7 +51,8 @@ ZONE_START = "<!-- AUTO-NEWS:START -->"
 ZONE_END = "<!-- AUTO-NEWS:END -->"
 
 JOURS_FENETRE = 21
-MAX_LIGNES = 4
+MAX_LIGNES = 3
+MAX_NOMS = 4  # au-delà, les autres notions sont seulement comptées
 
 NBSP = " "
 
@@ -242,15 +245,12 @@ def rendre_ligne(ligne: Ligne, pages: dict[str, tuple[str, str]]) -> str:
         titre = pages.get(n, ("", ""))[1]
         texte = f"{n} {titre}".strip()
         morceaux = [lien(cible(n), texte)]
-    elif len(cles) > 6:
-        morceaux = []
-        for bloc in plages(cles):
-            if len(bloc) >= 3:
-                morceaux.append(f"{lien(cible(bloc[0]), bloc[0])} à {lien(cible(bloc[-1]), bloc[-1])}")
-            else:
-                morceaux.extend(lien(cible(n), n) for n in bloc)
     else:
-        morceaux = [lien(cible(n), n) for n in cles]
+        # Noms plutôt que numéros : « N18 » ne dit rien à un visiteur extérieur.
+        montrees = cles if len(cles) <= MAX_NOMS else cles[: MAX_NOMS - 1]
+        morceaux = [lien(cible(n), pages.get(n, ("", ""))[1] or n) for n in montrees]
+        if len(montrees) < len(cles):
+            morceaux.append(lien("#acces-rapide", f"et {len(cles) - len(montrees)} autres"))
 
     suite = ""
     if ligne.type == "parcours" and ligne.avec_corriges:
@@ -262,25 +262,6 @@ def rendre_ligne(ligne: Ligne, pages: dict[str, tuple[str, str]]) -> str:
                 for n, m in zip(cles, morceaux)
             ]
     return f"<strong>{libelle}</strong>{NBSP}: " + " · ".join(morceaux) + suite
-
-
-RE_LIGNE_NOTION = re.compile(
-    r"^(- \[N\d{2}[^\]\n]*\]\((notions/[^)#\s]+\.md)\))"
-    r"(?: \[parcours guidé\]\([^)\n]*\)\{[^}\n]*\})?[ \t]*$",
-    re.MULTILINE,
-)
-
-
-def signaler_parcours(texte: str) -> str:
-    """Ajouter ou retirer la mention « parcours guidé » dans la liste des notions."""
-
-    def ligne(m: re.Match[str]) -> str:
-        page = DOCS / m.group(2)
-        if page.is_file() and "](../parcours-guide/" in page.read_text(encoding="utf-8"):
-            return f"{m.group(1)} [parcours guidé]({m.group(2)}#parcours-guide){{: .maths-parcours-tag }}"
-        return m.group(1)
-
-    return RE_LIGNE_NOTION.sub(ligne, texte)
 
 
 def annonces_actives(aujourdhui: dt.date) -> list[tuple[dt.date, str]]:
@@ -324,14 +305,12 @@ def construire_zone(aujourdhui: dt.date) -> str:
         [
             ZONE_START,
             "<!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->",
-            '<section class="maths-news maths-news--single">',
-            '  <div class="maths-news-box">',
-            "    <h3>🆕 Nouveautés</h3>",
+            "<div>",
+            "    <h2>Quoi de neuf ?</h2>",
             '    <ul class="maths-news-list">',
             items,
             "    </ul>",
-            "  </div>",
-            "</section>",
+            "</div>",
             ZONE_END,
         ]
     )
@@ -362,7 +341,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.dry_run:
         print(zone)
         return 0
-    nouveau = signaler_parcours(remplacer_zone(texte, zone))
+    nouveau = accueil_notions.mettre_a_jour(remplacer_zone(texte, zone))
     if nouveau != texte:
         INDEX.write_text(nouveau, encoding="utf-8")
         print("Nouveautés : page d'accueil mise à jour.")

@@ -4,132 +4,138 @@ hide:
   - toc
 ---
 
-<div class="maths-home">
+<!--
+Zones AUTO-… : régénérées à chaque publication (scripts/generer_nouveautes.py et
+scripts/accueil_notions.py), ne pas les modifier à la main. L'ancre
+« acces-rapide » est utilisée par d'autres pages : ne pas la renommer.
+-->
 
-<section class="maths-brand">
+<div class="ma">
+<section class="ma-hero">
   <div>
-    <p class="maths-eyebrow">Mathématiques</p>
-    <h1>Seconde générale</h1>
-    <p>Cours, méthodes et entraînements pour progresser toute l’année.</p>
-  </div>
-</section>
-
-<section class="maths-hero">
-  <div>
-    <h2>Comprendre, s'entraîner, progresser.</h2>
-    <p>Toutes les ressources de Seconde, en accès libre : cours, TD, automatismes en ligne, parcours guidés, devoirs blancs et corrigés. Choisissez une notion et avancez à votre rythme.</p>
+    <p class="maths-eyebrow">Mathématiques · Seconde générale</p>
+    <h1>Bienvenue&nbsp;! On fait des maths&nbsp;?</h1>
+    <p>Je suis Vincent Nicolle, professeur au lycée Benjamin Franklin. Je partage ici mes cours, mes exercices et leurs corrigés, en accès libre. Prenez ce qui vous est utile, à votre rythme.</p>
     <div class="maths-actions">
       <a class="maths-button" href="#acces-rapide">Choisir une notion</a>
       <a class="maths-link-button" href="automatismes/">S'entraîner en ligne →</a>
     </div>
   </div>
-  <div class="maths-illustration">
-    <img src="assets/images/hero_bureau_maths-960.webp" srcset="assets/images/hero_bureau_maths-480.webp 480w, assets/images/hero_bureau_maths-960.webp 960w" sizes="(max-width: 640px) 112px, (max-width: 1000px) 42vw, 520px" width="1669" height="885" loading="lazy" decoding="async" alt="Cahier de mathématiques ouvert avec formules et instruments de géométrie">
-  </div>
+  <figure class="ma-figure">
+    <svg id="ma-graphe" data-figure="droite" viewBox="0 0 420 270" aria-label="Droite dont on fait varier le coefficient directeur">
+      <g id="ma-grille"></g><path id="ma-courbe"/><path id="ma-tangente"/>
+      <circle id="ma-halo" r="17"/><circle id="ma-point" r="8" tabindex="0" role="slider" aria-label="Ordonnée du point d'abscisse 2"/>
+    </svg>
+    <figcaption><span>Déplacez le point&nbsp;!</span><output id="ma-lecture"></output></figcaption>
+  </figure>
 </section>
 
 <a class="maths-classes-link" href="mes-classes/">
   <span aria-hidden="true">🎒</span>
-  <span><strong>Élève de M. Nicolle au lycée Franklin ?</strong> Travail en cours, fiches de séance et prochaine évaluation : ouvrir <u>Mes classes</u>.</span>
+  <span><strong>Élève de M. Nicolle au lycée Franklin ?</strong> Votre travail en cours est dans <u>Mes classes</u>.</span>
   <span aria-hidden="true">→</span>
 </a>
 
-<section class="maths-ways" aria-labelledby="comment-travailler">
-  <h2 id="comment-travailler">Comment travailler avec ce site ?</h2>
-  <div class="maths-ways-grid">
-    <div class="maths-way">
-      <h3>Je découvre ou je revois une notion</h3>
-      <p>Lire le cours, puis faire les premiers exercices du TD. Les corrigés publiés servent à se vérifier, après avoir cherché.</p>
-      <a href="#acces-rapide">Choisir une notion →</a>
-      <a href="progression/">Voir la progression de l'année →</a>
-    </div>
-    <div class="maths-way maths-way--parcours">
-      <h3>Je bloque, ou je veux reprendre pas à pas : le parcours guidé</h3>
-      <p>Des fiches à faire seul : un exemple résolu, des questions de difficulté progressive et les réponses pour se vérifier.</p>
-      <p>Dernière question d'un bloc réussie sans aide ? Passer au bloc suivant. Sinon, lire l'exemple et faire tout le bloc.</p>
-      <a href="notions/N07-vecteurs-du-plan/#parcours-guide">Voir un exemple : les vecteurs →</a>
-    </div>
-    <div class="maths-way">
-      <h3>Je m'entretiens ou je prépare une évaluation</h3>
-      <p>Quelques minutes d'automatismes en ligne, régulièrement. Avant un contrôle, un devoir blanc en temps limité, puis son corrigé.</p>
-      <a href="automatismes/">Automatismes →</a>
-      <a href="preparer-evaluation/">Devoirs blancs →</a>
-    </div>
+<section class="ma-jour">
+  <div class="ma-jour-titre"><h2>La question du jour</h2><p id="ma-date"></p><button type="button" id="ma-autre">Une autre question</button></div>
+  <div>
+<!-- AUTO-QUESTIONS:START -->
+<div class="ma-q"><p class="ma-enonce"><span class="arithmatex">\(91\)</span> est-il un nombre premier ?</p><details><summary>Voir la réponse</summary><p>Non, car <span class="ma-colle"><span class="arithmatex">\(91=7\times13\)</span>.</span></p><a href="notions/N03-arithmetique/">Revoir : Arithmétique →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Factoriser <span class="ma-colle"><span class="arithmatex">\(9x^2+12x+4\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(9x^2+12x+4=(3x+2)^2\)</span>.</span></p><a href="notions/N04-calcul-litteral/">Revoir : Calcul littéral →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Résoudre dans <span class="arithmatex">\(\mathbb R\)</span> l'équation <span class="ma-colle"><span class="arithmatex">\((x-4)(x+2)=0\)</span>.</span></p><details><summary>Voir la réponse</summary><p>Un produit est nul si, et seulement si, l'un des facteurs est nul. Les solutions sont <span class="arithmatex">\(-2\)</span> et <span class="ma-colle"><span class="arithmatex">\(4\)</span>.</span></p><a href="notions/N05-equations-inequations/">Revoir : Équations et inéquations →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Quels sont les entiers appartenant à l'intervalle <span class="ma-colle"><span class="arithmatex">\(]{-}1\,;4]\)</span> ?</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(0\)</span> ;</span> <span class="ma-colle"><span class="arithmatex">\(1\)</span> ;</span> <span class="ma-colle"><span class="arithmatex">\(2\)</span> ;</span> <span class="arithmatex">\(3\)</span> et <span class="ma-colle"><span class="arithmatex">\(4\)</span>.</span></p><a href="notions/N02-nombres-reels-intervalles/">Revoir : Nombres réels, intervalles et valeur absolue →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Dans un triangle rectangle, l'hypoténuse mesure <span class="arithmatex">\(13\)</span> et un côté mesure <span class="ma-colle"><span class="arithmatex">\(5\)</span>.</span> Combien mesure le troisième côté ?</p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(12\)</span>,</span> car <span class="ma-colle"><span class="arithmatex">\(13^2-5^2=169-25=144=12^2\)</span>.</span></p><a href="notions/N15-geometrie-plane-problemes/">Revoir : Géométrie plane : problèmes et méthodes →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Donner la médiane de la série <span class="ma-colle"><span class="arithmatex">\(4\)</span> ;</span> <span class="ma-colle"><span class="arithmatex">\(8\)</span> ;</span> <span class="ma-colle"><span class="arithmatex">\(10\)</span> ;</span> <span class="ma-colle"><span class="arithmatex">\(18\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(\dfrac{8+10}{2}=9\)</span>.</span></p><a href="notions/N16-information-chiffree-statistiques/">Revoir : Information chiffrée et statistiques →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une fonction affine <span class="arithmatex">\(h\)</span> a pour coefficient directeur <span class="arithmatex">\(3\)</span> et vérifie <span class="ma-colle"><span class="arithmatex">\(h(2)=7\)</span>.</span> Déterminer <span class="ma-colle"><span class="arithmatex">\(h(x)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="arithmatex">\(h(x)=3x+b\)</span> avec <span class="ma-colle"><span class="arithmatex">\(6+b=7\)</span>,</span> donc <span class="ma-colle"><span class="arithmatex">\(h(x)=3x+1\)</span>.</span></p><a href="notions/N10-fonctions-affines/">Revoir : Fonctions affines →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">On lance un dé équilibré à six faces. Quelle est la probabilité de ne pas obtenir <span class="ma-colle"><span class="arithmatex">\(6\)</span> ?</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(1-\dfrac16=\dfrac56\)</span>.</span></p><a href="notions/N18-probabilites-echantillonnage/">Revoir : Probabilités et échantillonnage →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Dans un parallélogramme <span class="ma-colle"><span class="arithmatex">\(ABCD\)</span>,</span> citer un vecteur égal à <span class="ma-colle"><span class="arithmatex">\(\overrightarrow{AB}\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(\overrightarrow{DC}\)</span>.</span></p><a href="notions/N07-vecteurs-du-plan/">Revoir : Vecteurs du plan →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Donner la négation de : « Tous les nombres de l'ensemble <span class="arithmatex">\(A\)</span> sont pairs. »</p><details><summary>Voir la réponse</summary><p>« Il existe au moins un nombre de <span class="arithmatex">\(A\)</span> qui n'est pas pair. »</p><a href="notions/N01-logique-ensembles/">Revoir : Logique, ensembles et raisonnement →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">La fonction carré est-elle croissante sur <span class="ma-colle"><span class="arithmatex">\(\mathbb R\)</span> ?</span></p><details><summary>Voir la réponse</summary><p>Non : elle est décroissante sur <span class="ma-colle"><span class="arithmatex">\(]{-}\infty\,;0]\)</span>,</span> puis croissante sur <span class="ma-colle"><span class="arithmatex">\([0\,;+\infty[\)</span>.</span></p><a href="notions/N12-variations-extremums/">Revoir : Variations et extremums →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une quantité augmente de <span class="ma-colle"><span class="arithmatex">\(15\,\%\)</span>.</span> Par combien est-elle multipliée ?</p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(1+0{,}15=1{,}15\)</span>.</span></p><a href="notions/N14-synthese-fonctions-modelisation/">Revoir : Synthèse fonctions et modélisation →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Résoudre dans <span class="arithmatex">\(\mathbb R\)</span> l'inéquation <span class="ma-colle"><span class="arithmatex">\(|x-3|\leqslant2\)</span>.</span></p><details><summary>Voir la réponse</summary><p>La distance entre <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(3\)</span> est au plus <span class="ma-colle"><span class="arithmatex">\(2\)</span> :</span> l'ensemble des solutions est <span class="ma-colle"><span class="arithmatex">\([1\,;5]\)</span>.</span></p><a href="notions/N06-synthese-nombres-calculs/">Revoir : Synthèse nombres et calculs →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">La fonction inverse est définie par <span class="ma-colle"><span class="arithmatex">\(h(x)=\dfrac1x\)</span>.</span> Calculer <span class="ma-colle"><span class="arithmatex">\(h\left(\dfrac12\right)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(h\left(\dfrac12\right)=2\)</span>.</span></p><a href="notions/N11-fonctions-reference/">Revoir : Fonctions de référence →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Donner l'équation réduite de la droite de coefficient directeur <span class="arithmatex">\(2\)</span> passant par <span class="ma-colle"><span class="arithmatex">\(A(1\,;4)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(y=2x+2\)</span>,</span> car <span class="ma-colle"><span class="arithmatex">\(4=2\times1+2\)</span>.</span></p><a href="notions/N08-droites-equations/">Revoir : Droites et équations dans le plan →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">La courbe d'une fonction <span class="arithmatex">\(f\)</span> passe par le point <span class="ma-colle"><span class="arithmatex">\(A(2\,;7)\)</span>.</span> Que peut-on dire de <span class="ma-colle"><span class="arithmatex">\(f(2)\)</span> ?</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(f(2)=7\)</span> :</span> l'image de <span class="arithmatex">\(2\)</span> par <span class="arithmatex">\(f\)</span> est <span class="ma-colle"><span class="arithmatex">\(7\)</span>.</span></p><a href="notions/N09-fonctions-registres/">Revoir : Fonctions : images, antécédents et registres →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Dans une classe, <span class="arithmatex">\(14\)</span> des <span class="arithmatex">\(20\)</span> filles font du sport. Quelle proportion des filles cela représente-t-il ?</p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(\dfrac{14}{20}=0{,}7\)</span>,</span> soit <span class="ma-colle"><span class="arithmatex">\(70\,\%\)</span>.</span></p><a href="notions/N17-croisement-variables-qualitatives/">Revoir : Tableaux croisés et variables qualitatives →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Résoudre dans <span class="arithmatex">\(\mathbb R\)</span> l'inéquation <span class="ma-colle"><span class="arithmatex">\((x-2)(x+1)&gt;0\)</span>.</span></p><details><summary>Voir la réponse</summary><p>L'ensemble des solutions est <span class="ma-colle"><span class="arithmatex">\(]{-}\infty\,;-1[\,\cup\,]2\,;+\infty[\)</span>.</span></p><a href="notions/N13-equations-inequations-fonctions/">Revoir : Équations et inéquations avec fonctions →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">L'équation <span class="arithmatex">\(\dfrac{2}{x+3}=0\)</span> a-t-elle une solution ?</p><details><summary>Voir la réponse</summary><p>Non : un quotient est nul seulement si son numérateur est nul, or celui-ci vaut <span class="ma-colle"><span class="arithmatex">\(2\)</span>.</span></p><a href="notions/N05-equations-inequations/">Revoir : Équations et inéquations →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Développer <span class="ma-colle"><span class="arithmatex">\((2x+3)^2\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\((2x+3)^2=4x^2+12x+9\)</span>.</span></p><a href="notions/N04-calcul-litteral/">Revoir : Calcul littéral →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">La moyenne de <span class="ma-colle"><span class="arithmatex">\(6\)</span> ;</span> <span class="ma-colle"><span class="arithmatex">\(8\)</span> ;</span> <span class="ma-colle"><span class="arithmatex">\(10\)</span> ;</span> <span class="arithmatex">\(12\)</span> est-elle égale à leur médiane ?</p><details><summary>Voir la réponse</summary><p>Oui : la moyenne est <span class="arithmatex">\(\dfrac{36}{4}=9\)</span> et la médiane est <span class="ma-colle"><span class="arithmatex">\(\dfrac{8+10}{2}=9\)</span>.</span></p><a href="notions/N16-information-chiffree-statistiques/">Revoir : Information chiffrée et statistiques →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">La somme de deux nombres impairs est-elle toujours paire ?</p><details><summary>Voir la réponse</summary><p>Oui : <span class="ma-colle"><span class="arithmatex">\((2k+1)+(2n+1)=2(k+n+1)\)</span>,</span> où <span class="arithmatex">\(k\)</span> et <span class="arithmatex">\(n\)</span> sont des entiers.</p><a href="notions/N03-arithmetique/">Revoir : Arithmétique →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Un abonnement coûte <span class="arithmatex">\(12\)</span> €, puis chaque entrée <span class="arithmatex">\(4\)</span> €. Combien d'entrées peut-on prendre avec <span class="arithmatex">\(40\)</span> € ?</p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(7\)</span>,</span> car <span class="ma-colle"><span class="arithmatex">\(12+4\times7=40\)</span>.</span></p><a href="notions/N14-synthese-fonctions-modelisation/">Revoir : Synthèse fonctions et modélisation →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Dans un groupe, <span class="arithmatex">\(24\)</span> élèves pratiquent un sport ; <span class="arithmatex">\(15\)</span> d'entre eux sont externes. Quelle est la fréquence des externes parmi les sportifs ?</p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(\dfrac{15}{24}=0{,}625\)</span>,</span> soit <span class="ma-colle"><span class="arithmatex">\(62{,}5\,\%\)</span>.</span></p><a href="notions/N19-synthese-statistiques-probabilites/">Revoir : Synthèse statistiques et probabilités →</a></details></div>
+<!-- AUTO-QUESTIONS:END -->
+</div>
+</section>
+
+<section>
+  <h2>Par où commencer ?</h2>
+  <div class="ma-voies">
+    <div><h3>Je découvre une notion</h3><p>Lire le cours, puis chercher les premiers exercices du TD.</p><a href="#acces-rapide">Choisir une notion →</a></div>
+    <div><h3>Je bloque</h3><p>Suivre un parcours guidé : un exemple résolu, des questions progressives, les réponses.</p><a href="notions/N07-vecteurs-du-plan/#parcours-guide">Voir un exemple →</a></div>
+    <div><h3>Je prépare une évaluation</h3><p>S'entraîner quelques minutes par jour, puis faire un devoir blanc en temps limité.</p><a href="preparer-evaluation/">Devoirs blancs →</a></div>
   </div>
 </section>
 
-<section class="maths-cards">
-  <a class="maths-card maths-card--green maths-card--wide" href="https://colasbd.github.io/cdc-seconde/" target="_blank" rel="noopener noreferrer">
-    <div class="maths-card-head">
-      <span class="maths-card-icon">🧮</span>
-      <h3>S'entraîner en calcul</h3>
-    </div>
-    <p>Le cahier de calcul pour la Seconde : une excellente ressource pour s'entraîner régulièrement et consolider ses techniques de calcul.</p>
-    <p>Un travail collectif coordonné par Colas Bardavid. Accédez au site et au cahier en PDF.</p>
-    <span class="maths-card-arrow" aria-label="Ouvrir dans un nouvel onglet">↗</span>
-  </a>
+<section id="acces-rapide">
+  <h2>Les 20 notions de l'année</h2>
+  <p class="ma-sous">Les numéros suivent l'ordre du cours. <a href="progression/">Voir la progression de l'année →</a></p>
+  <!-- AUTO-NOTIONS:START -->
+<div class="ma-themes">
+<section class="ma-theme ma-algebre"><header><h3>Nombres et calculs</h3><p>Compter, factoriser, résoudre</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 24L60 24"/><path class="t" d="M18 24L46 24"/><path class="t" d="M22 15H18V33H22M50 15H46V33H50"/></svg><div><small>N02</small><a class="ma-lien" href="notions/N02-nombres-reels-intervalles/">Nombres réels, intervalles et valeur absolue</a><a class="ma-guide" href="notions/N02-nombres-reels-intervalles/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><text x="4" y="28" font-size="11">91 = 7 × 13</text></svg><div><small>N03</small><a class="ma-lien" href="notions/N03-arithmetique/">Arithmétique</a><a class="ma-guide" href="notions/N03-arithmetique/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M14 4H50V40H14Z"/><path class="d" d="M37 4V40M14 27H50"/><path class="f" d="M14 4H37V27H14Z"/></svg><div><small>N04</small><a class="ma-lien" href="notions/N04-calcul-litteral/">Calcul littéral</a><a class="ma-guide" href="notions/N04-calcul-litteral/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><text x="6" y="28" font-size="11.5">3x + 1 = 7</text></svg><div><small>N05</small><a class="ma-lien" href="notions/N05-equations-inequations/">Équations et inéquations</a><a class="ma-guide" href="notions/N05-equations-inequations/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><circle class="t" cx="16" cy="9" r="4"/><path class="g" d="M26 9L54 9"/><circle class="t" cx="16" cy="22" r="4"/><path class="g" d="M26 22L54 22"/><circle class="t" cx="16" cy="35" r="4"/><path class="g" d="M26 35L54 35"/><path class="t" d="M13.5 9L15.5 11L19 6.5M13.5 22L15.5 24L19 19.5"/></svg><div><small>N06</small><a class="ma-lien" href="notions/N06-synthese-nombres-calculs/">Synthèse nombres et calculs</a><a class="ma-guide" href="notions/N06-synthese-nombres-calculs/#parcours-guide">parcours guidé</a></div></li>
+</ul></section>
+<section class="ma-theme ma-geometrie"><header><h3>Vecteurs et géométrie</h3><p>Se repérer, démontrer, mesurer</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M8 38L58 38"/><path class="g" d="M8 38L8 4"/><path class="t" d="M8 38L50 10"/><path class="t" d="M44.1 10.8L50 10L47.0 15.2"/><path class="t" d="M8 38L34 38"/><path class="t" d="M28.6 35.4L34 38L28.6 40.6"/></svg><div><small>N07</small><a class="ma-lien" href="notions/N07-vecteurs-du-plan/">Vecteurs du plan</a><a class="ma-guide" href="notions/N07-vecteurs-du-plan/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 34L60 34"/><path class="g" d="M14 42L14 3"/><path class="t" d="M6 38L54 6"/><path class="d" d="M12 5L58 40"/></svg><div><small>N08</small><a class="ma-lien" href="notions/N08-droites-equations/">Droites et équations dans le plan</a><a class="ma-guide" href="notions/N08-droites-equations/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M10 38H54L10 8Z"/><path class="d" d="M17 38V31H10"/></svg><div><small>N15</small><a class="ma-lien" href="notions/N15-geometrie-plane-problemes/">Géométrie plane : problèmes et méthodes</a></div></li>
+</ul></section>
+<section class="ma-theme ma-analyse"><header><h3>Fonctions</h3><p>Lire, représenter, modéliser</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><path class="t" d="M13.0 20.0C14.0 18.6 14.9 17.3 15.9 16.0C16.9 14.7 17.8 13.6 18.8 12.7C19.7 11.7 20.7 11.0 21.7 10.6C22.6 10.1 23.6 9.9 24.5 10.0C25.5 10.1 26.5 10.5 27.4 11.2C28.4 11.8 29.4 12.7 30.3 13.8C31.3 14.9 32.2 16.2 33.2 17.5C34.2 18.8 35.1 20.2 36.1 21.6C37.1 22.9 38.0 24.2 39.0 25.4C40.0 26.6 40.9 27.6 41.9 28.3C42.8 29.1 43.8 29.6 44.8 29.8C45.7 30.1 46.7 30.0 47.6 29.7C48.6 29.4 49.6 28.8 50.5 28.0C51.5 27.1 52.5 26.1 53.4 24.9C54.4 23.7 55.4 22.3 56.3 21.0C57.3 19.6 58.2 18.2 59.2 16.9"/></svg><div><small>N09</small><a class="ma-lien" href="notions/N09-fonctions-registres/">Fonctions : images, antécédents et registres</a><a class="ma-guide" href="notions/N09-fonctions-registres/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 34L60 34"/><path class="g" d="M16 42L16 3"/><path class="t" d="M6 34L54 6"/><circle class="p" cx="16" cy="28.2" r="2.6"/></svg><div><small>N10</small><a class="ma-lien" href="notions/N10-fonctions-affines/">Fonctions affines</a><a class="ma-guide" href="notions/N10-fonctions-affines/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="d" d="M32 3L32 42"/><path class="t" d="M11.3 6.3C12.2 8.9 13.0 11.4 13.9 13.7C14.8 16.0 15.6 18.2 16.5 20.1C17.3 22.1 18.2 23.9 19.1 25.6C19.9 27.3 20.8 28.7 21.6 30.1C22.5 31.4 23.4 32.5 24.2 33.5C25.1 34.5 26.0 35.4 26.8 36.0C27.7 36.7 28.6 37.2 29.4 37.5C30.3 37.8 31.1 38.0 32.0 38.0C32.9 38.0 33.7 37.8 34.6 37.5C35.5 37.2 36.3 36.7 37.2 36.0C38.0 35.4 38.9 34.5 39.8 33.5C40.6 32.5 41.5 31.4 42.4 30.1C43.2 28.7 44.1 27.3 44.9 25.6C45.8 23.9 46.7 22.1 47.5 20.1C48.4 18.2 49.2 16.0 50.1 13.7C51.0 11.4 51.8 8.9 52.7 6.3"/><circle class="p" cx="32" cy="38" r="2.6"/></svg><div><small>N11</small><a class="ma-lien" href="notions/N11-fonctions-reference/">Fonctions de référence</a><a class="ma-guide" href="notions/N11-fonctions-reference/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M5.0 43.7C6.1 38.3 7.2 33.8 8.4 30.0C9.5 26.3 10.6 23.2 11.8 20.8C12.9 18.4 14.0 16.6 15.1 15.3C16.2 14.0 17.4 13.2 18.5 12.9C19.6 12.5 20.8 12.6 21.9 13.0C23.0 13.4 24.1 14.1 25.2 15.0C26.4 15.9 27.5 17.0 28.6 18.2C29.8 19.4 30.9 20.7 32.0 22.0C33.1 23.3 34.2 24.6 35.4 25.8C36.5 27.0 37.6 28.1 38.8 29.0C39.9 29.9 41.0 30.6 42.1 31.0C43.2 31.4 44.4 31.5 45.5 31.1C46.6 30.8 47.8 30.0 48.9 28.7C50.0 27.4 51.1 25.6 52.2 23.2C53.4 20.8 54.5 17.7 55.6 14.0C56.8 10.2 57.9 5.7 59.0 0.3"/><path class="d" d="M12 12.7L28 12.7"/><path class="d" d="M36 31.3L52 31.3"/><circle class="p" cx="20" cy="12.7" r="2.6"/><circle class="p" cx="44" cy="31.3" r="2.6"/></svg><div><small>N12</small><a class="ma-lien" href="notions/N12-variations-extremums/">Variations et extremums</a><a class="ma-guide" href="notions/N12-variations-extremums/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><path class="t" d="M11.6 13.8C12.6 15.7 13.5 17.4 14.5 19.0C15.4 20.6 16.4 22.1 17.3 23.5C18.2 24.9 19.2 26.1 20.1 27.2C21.1 28.3 22.1 29.2 23.0 30.1C23.9 30.9 24.9 31.6 25.9 32.2C26.8 32.7 27.8 33.2 28.7 33.5C29.6 33.8 30.6 33.9 31.5 34.0C32.5 34.0 33.5 33.9 34.4 33.7C35.4 33.5 36.3 33.1 37.2 32.7C38.2 32.2 39.1 31.6 40.1 30.8C41.0 30.1 42.0 29.2 43.0 28.2C43.9 27.2 44.8 26.0 45.8 24.7C46.8 23.5 47.7 22.1 48.6 20.5C49.6 19.0 50.5 17.3 51.5 15.5C52.4 13.7 53.4 11.8 54.4 9.7C55.3 7.7 56.2 5.5 57.2 3.1"/><path class="d" d="M14 32L58 8"/></svg><div><small>N13</small><a class="ma-lien" href="notions/N13-equations-inequations-fonctions/">Équations et inéquations avec fonctions</a><a class="ma-guide" href="notions/N13-equations-inequations-fonctions/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><path class="t" d="M2.2 35.5C3.3 35.5 4.4 35.4 5.5 35.3C6.6 35.3 7.8 35.2 8.9 35.2C10.0 35.1 11.1 35.0 12.2 34.9C13.3 34.8 14.4 34.7 15.5 34.6C16.6 34.5 17.7 34.3 18.9 34.2C20.0 34.0 21.1 33.9 22.2 33.6C23.3 33.4 24.4 33.2 25.5 33.0C26.6 32.7 27.7 32.4 28.8 32.1C30.0 31.7 31.1 31.4 32.2 30.9C33.3 30.5 34.4 30.0 35.5 29.5C36.6 28.9 37.7 28.3 38.8 27.5C40.0 26.8 41.1 26.0 42.2 25.1C43.3 24.1 44.4 23.1 45.5 21.9C46.6 20.7 47.7 19.3 48.8 17.7C49.9 16.2 51.1 14.4 52.2 12.4C53.3 10.4 54.4 8.1 55.5 5.5"/></svg><div><small>N14</small><a class="ma-lien" href="notions/N14-synthese-fonctions-modelisation/">Synthèse fonctions et modélisation</a><a class="ma-guide" href="notions/N14-synthese-fonctions-modelisation/#parcours-guide">parcours guidé</a></div></li>
+</ul></section>
+<section class="ma-theme ma-probas"><header><h3>Statistiques et probabilités</h3><p>Résumer, comparer, prévoir</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M6 22L16 22"/><path class="t" d="M46 22L58 22"/><path class="t" d="M16 11H46V33H16ZM6 16V28M58 16V28M28 11V33"/></svg><div><small>N16</small><a class="ma-lien" href="notions/N16-information-chiffree-statistiques/">Information chiffrée et statistiques</a><a class="ma-guide" href="notions/N16-information-chiffree-statistiques/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="f" d="M8 6H56V16H8Z"/><path class="t" d="M8 6H56V38H8Z"/><path class="t" d="M8 16L56 16"/><path class="g" d="M8 27L56 27"/><path class="g" d="M24 6L24 38"/><path class="g" d="M40 6L40 38"/></svg><div><small>N17</small><a class="ma-lien" href="notions/N17-croisement-variables-qualitatives/">Tableaux croisés et variables qualitatives</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M6 22L28 11"/><path class="t" d="M6 22L28 33"/><path class="t" d="M28 11L54 5"/><path class="t" d="M28 11L54 17"/><path class="t" d="M28 33L54 27"/><path class="t" d="M28 33L54 39"/></svg><div><small>N18</small><a class="ma-lien" href="notions/N18-probabilites-echantillonnage/">Probabilités et échantillonnage</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><rect class="b" x="10" y="30" width="6.5" height="7"/><rect class="b" x="19" y="19" width="6.5" height="18"/><rect class="b" x="28" y="7" width="6.5" height="30"/><rect class="b" x="37" y="19" width="6.5" height="18"/><rect class="b" x="46" y="30" width="6.5" height="7"/><path class="g" d="M4 37L60 37"/></svg><div><small>N19</small><a class="ma-lien" href="notions/N19-synthese-statistiques-probabilites/">Synthèse statistiques et probabilités</a></div></li>
+</ul></section>
+<section class="ma-theme ma-outils"><header><h3>Raisonnement et bilan</h3><p>Bien démarrer, bien finir l&#x27;année</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><circle class="t" cx="25" cy="22" r="15"/><circle class="t" cx="39" cy="22" r="15"/><path class="f" d="M32 8.7A15 15 0 0 1 32 35.3A15 15 0 0 1 32 8.7Z"/></svg><div><small>N01</small><a class="ma-lien" href="notions/N01-logique-ensembles/">Logique, ensembles et raisonnement</a><a class="ma-guide" href="notions/N01-logique-ensembles/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><circle class="t" cx="16" cy="9" r="4"/><path class="g" d="M26 9L54 9"/><circle class="t" cx="16" cy="22" r="4"/><path class="g" d="M26 22L54 22"/><circle class="t" cx="16" cy="35" r="4"/><path class="g" d="M26 35L54 35"/><path class="t" d="M13.5 9L15.5 11L19 6.5M13.5 22L15.5 24L19 19.5"/></svg><div><small>N20</small><a class="ma-lien" href="notions/N20-synthese-annuelle-transition-premiere/">Synthèse annuelle et transition vers la Première</a></div></li>
+</ul></section>
+</div>
+<!-- AUTO-NOTIONS:END -->
 </section>
 
+<section class="ma-bas">
 <!-- AUTO-NEWS:START -->
 <!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
-<section class="maths-news maths-news--single">
-  <div class="maths-news-box">
-    <h3>🆕 Nouveautés</h3>
+<div>
+    <h2>Quoi de neuf ?</h2>
     <ul class="maths-news-list">
       <li><span class="maths-news-date">30/12</span><span><strong>Après le MT3</strong> : sujets et corrigés — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
-      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N11-fonctions-reference/#parcours-guide">N11</a> · <a href="notions/N13-equations-inequations-fonctions/#parcours-guide">N13</a> · <a href="notions/N14-synthese-fonctions-modelisation/#parcours-guide">N14</a> · <a href="notions/N16-information-chiffree-statistiques/#parcours-guide">N16</a></span></li>
+      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N11-fonctions-reference/#parcours-guide">Fonctions de référence</a> · <a href="notions/N13-equations-inequations-fonctions/#parcours-guide">Équations et inéquations avec fonctions</a> · <a href="notions/N14-synthese-fonctions-modelisation/#parcours-guide">Synthèse fonctions et modélisation</a> · <a href="notions/N16-information-chiffree-statistiques/#parcours-guide">Information chiffrée et statistiques</a></span></li>
       <li><span class="maths-news-date">17/12</span><span><strong>Corrigé du TD</strong> : <a href="notions/N08-droites-equations/">N08 Droites et équations dans le plan</a></span></li>
-      <li><span class="maths-news-date">14/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
     </ul>
-  </div>
-</section>
-<!-- AUTO-NEWS:END -->
-
-<section class="maths-footer-row">
-  <div class="maths-note">
-    <span class="maths-note-icon">📅</span>
-    <div>
-      <strong>À ne pas manquer.</strong><br>
-      Les ressources sont mises à jour progressivement. Après une absence, ou pour reprendre une notion qui résiste, ouvrez la page de la notion : vous y trouverez le cours et le TD, et pour certaines notions un <strong>parcours guidé</strong>.
-    </div>
-  </div>
-  <div class="maths-quote">
-    <blockquote>
-      « Les mathématiques ne sont pas une question de talent, mais de méthode et de persévérance. »
-      <cite>— Claire Voisin</cite>
-    </blockquote>
-    <span class="maths-quote-icon">💡</span>
-  </div>
-</section>
-
-<p class="maths-site-footer">Lycée Franklin — Académie de Rennes · Mathématiques · Année scolaire 2026-2027</p>
-
 </div>
-
-## Accès rapide
-
-<!--
-Les liens vers les notions de l'année sont ajoutés ou complétés par les scripts de publication.
-Ne pas supprimer le titre "## Accès rapide" : il sert de point d'ancrage aux scripts.
--->
-
-- [N01 — Logique, ensembles et raisonnement](notions/N01-logique-ensembles.md) [parcours guidé](notions/N01-logique-ensembles.md#parcours-guide){: .maths-parcours-tag }
-- [N02 — Nombres réels, intervalles et valeur absolue](notions/N02-nombres-reels-intervalles.md) [parcours guidé](notions/N02-nombres-reels-intervalles.md#parcours-guide){: .maths-parcours-tag }
-- [N03 — Arithmétique](notions/N03-arithmetique.md) [parcours guidé](notions/N03-arithmetique.md#parcours-guide){: .maths-parcours-tag }
-- [N04 — Calcul littéral](notions/N04-calcul-litteral.md) [parcours guidé](notions/N04-calcul-litteral.md#parcours-guide){: .maths-parcours-tag }
-- [N05 — Équations et inéquations](notions/N05-equations-inequations.md) [parcours guidé](notions/N05-equations-inequations.md#parcours-guide){: .maths-parcours-tag }
-- [N06 — Synthèse nombres et calculs](notions/N06-synthese-nombres-calculs.md) [parcours guidé](notions/N06-synthese-nombres-calculs.md#parcours-guide){: .maths-parcours-tag }
-- [N07 — Vecteurs du plan](notions/N07-vecteurs-du-plan.md) [parcours guidé](notions/N07-vecteurs-du-plan.md#parcours-guide){: .maths-parcours-tag }
-- [N08 — Droites et équations dans le plan](notions/N08-droites-equations.md) [parcours guidé](notions/N08-droites-equations.md#parcours-guide){: .maths-parcours-tag }
-- [N09 — Fonctions : images, antécédents et registres](notions/N09-fonctions-registres.md) [parcours guidé](notions/N09-fonctions-registres.md#parcours-guide){: .maths-parcours-tag }
-- [N10 — Fonctions affines](notions/N10-fonctions-affines.md) [parcours guidé](notions/N10-fonctions-affines.md#parcours-guide){: .maths-parcours-tag }
-- [N11 — Fonctions de référence](notions/N11-fonctions-reference.md) [parcours guidé](notions/N11-fonctions-reference.md#parcours-guide){: .maths-parcours-tag }
-- [N12 — Variations et extremums](notions/N12-variations-extremums.md) [parcours guidé](notions/N12-variations-extremums.md#parcours-guide){: .maths-parcours-tag }
-- [N13 — Équations et inéquations avec fonctions](notions/N13-equations-inequations-fonctions.md) [parcours guidé](notions/N13-equations-inequations-fonctions.md#parcours-guide){: .maths-parcours-tag }
-- [N14 — Synthèse fonctions et modélisation](notions/N14-synthese-fonctions-modelisation.md) [parcours guidé](notions/N14-synthese-fonctions-modelisation.md#parcours-guide){: .maths-parcours-tag }
-- [N15 — Géométrie plane : problèmes et méthodes](notions/N15-geometrie-plane-problemes.md)
-- [N16 — Information chiffrée et statistiques](notions/N16-information-chiffree-statistiques.md) [parcours guidé](notions/N16-information-chiffree-statistiques.md#parcours-guide){: .maths-parcours-tag }
-- [N17 — Tableaux croisés et variables qualitatives](notions/N17-croisement-variables-qualitatives.md)
-- [N18 — Probabilités et échantillonnage](notions/N18-probabilites-echantillonnage.md)
-- [N19 — Synthèse statistiques et probabilités](notions/N19-synthese-statistiques-probabilites.md)
-- [N20 — Synthèse annuelle et transition vers la Première](notions/N20-synthese-annuelle-transition-premiere.md)
+<!-- AUTO-NEWS:END -->
+  <div>
+    <h2>Le saviez-vous ?</h2>
+    <p>Les mots «&nbsp;algorithme&nbsp;» et «&nbsp;algèbre&nbsp;» nous viennent d'al-Khwarizmi, savant du IX<sup>e</sup> siècle à Bagdad. Le premier déforme son nom ; le second reprend <em>al-jabr</em>, un mot du titre de son livre sur les équations.</p>
+  </div>
+  <div>
+    <h2>Pour aller plus loin</h2>
+    <p>Le <a href="https://colasbd.github.io/cdc-seconde/">cahier de calcul de Seconde</a>, travail collectif coordonné par Colas Bardavid, pour consolider ses techniques.</p>
+  </div>
+</section>
+<p class="maths-site-footer">Lycée Franklin — Académie de Rennes · Mathématiques Seconde générale · Année scolaire 2026-2027</p>
+</div>

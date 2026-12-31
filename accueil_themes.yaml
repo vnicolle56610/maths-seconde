@@ -1,0 +1,23 @@
+# Tuiles de la page d'accueil : thèmes, couleur et dessin de chaque notion.
+# couleur : analyse (vert), algebre (orange), suites (violet), geometrie (bleu), probas (rose), outils (gris).
+# Dessins disponibles : DESSINS dans scripts/accueil_notions.py.
+- titre: "Nombres et calculs"
+  couleur: algebre
+  sous_titre: "Compter, factoriser, résoudre"
+  notions: {N02: intervalle, N03: arithmetique, N04: aire, N05: equation, N06: bilan}
+- titre: "Vecteurs et géométrie"
+  couleur: geometrie
+  sous_titre: "Se repérer, démontrer, mesurer"
+  notions: {N07: vecteurs, N08: droites, N15: triangle}
+- titre: "Fonctions"
+  couleur: analyse
+  sous_titre: "Lire, représenter, modéliser"
+  notions: {N09: onde, N10: affine, N11: parabole_sommet, N12: extremums, N13: intersection, N14: exponentielle}
+- titre: "Statistiques et probabilités"
+  couleur: probas
+  sous_titre: "Résumer, comparer, prévoir"
+  notions: {N16: boite, N17: tableau, N18: arbre, N19: barres}
+- titre: "Raisonnement et bilan"
+  couleur: outils
+  sous_titre: "Bien démarrer, bien finir l'année"
+  notions: {N01: ensembles, N20: bilan}

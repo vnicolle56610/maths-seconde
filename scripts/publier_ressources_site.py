@@ -486,6 +486,9 @@ def update_index_quick_access(
     ensure_inside_docs(index_path, docs_root)
     original_bytes = index_path.read_bytes()
     original_text = original_bytes.decode("utf-8")
+    if "<!-- AUTO-NOTIONS:START -->" in original_text:
+        # Accueil illustré : toutes les notions viennent de accueil_notions.py.
+        return
     newline = detect_newline(original_text)
 
     existing_targets = markdown_link_targets(original_text)

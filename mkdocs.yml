@@ -88,12 +88,14 @@ extra_css:
   - stylesheets/level-navigation.css?v=2026-12-06
   - stylesheets/extra.css?v=2026-12-31b
   - stylesheets/automatismes.css?v=2026-11-11d
+  - stylesheets/accueil.css?v=2026-12-31
 extra_javascript:
   - javascripts/fiches-seance.js?v=2026-12-31
   - javascripts/travail-classe.js?v=2026-12-31
   - javascripts/calendrier.js?v=2026-12-31
   - javascripts/archives-evaluations.js?v=2026-12-10
   - javascripts/level-navigation.js?v=2026-12-06
+  - javascripts/accueil.js?v=2026-12-31
   - javascripts/pdf-new-tab.js
   - javascripts/toutatice-header.js
   - javascripts/frise.js?v=2026-10-31

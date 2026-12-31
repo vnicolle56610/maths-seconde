@@ -105,27 +105,35 @@ class ZoneTest(unittest.TestCase):
 
 
 
-class SignalerParcoursTest(unittest.TestCase):
-    def test_ajout_retrait_idempotent(self):
+class AccueilNotionsTest(unittest.TestCase):
+    def test_tuiles_parcours_et_notion_inconnue(self):
         import tempfile
 
         with tempfile.TemporaryDirectory() as d:
             docs = Path(d)
             (docs / "notions").mkdir()
             page = docs / "notions/N01-a.md"
-            page.write_text("- [Fiche 1](../parcours-guide/X.pdf)\n", encoding="utf-8")
-            (docs / "notions/N02-b.md").write_text("# N02\n", encoding="utf-8")
-            nu = "- [N01 — A](notions/N01-a.md)\n- [N02 — B](notions/N02-b.md)\n"
-            ancien, g.DOCS = g.DOCS, docs
-            try:
-                marque = g.signaler_parcours(nu)
-                self.assertEqual(marque.count("[parcours guidé]"), 1)
-                self.assertIn("(notions/N01-a.md#parcours-guide)", marque.splitlines()[0])
-                self.assertEqual(g.signaler_parcours(marque), marque)
-                page.write_text("# N01\n", encoding="utf-8")
-                self.assertEqual(g.signaler_parcours(marque), nu)
-            finally:
-                g.DOCS = ancien
+            page.write_text("# N01 — Logique\n[Fiche 1](../parcours-guide/X.pdf)\n", encoding="utf-8")
+            (docs / "notions/N99-b.md").write_text("# N99 — Nouvelle\n", encoding="utf-8")
+            (docs / "accueil_themes.yaml").write_text(
+                "- {titre: Logique, couleur: outils, sous_titre: x, notions: {N01: ensembles}}\n", encoding="utf-8"
+            )
+            base = "a\n<!-- AUTO-NOTIONS:START -->\n<!-- AUTO-NOTIONS:END -->\nb\n"
+            texte = g.accueil_notions.mettre_a_jour(base, docs, docs)
+            self.assertIn('href="notions/N01-a/#parcours-guide"', texte)
+            self.assertNotIn("N99-b/#parcours-guide", texte)
+            self.assertIn("Autres notions", texte)
+            self.assertIn("Nouvelle", texte)
+            self.assertEqual(g.accueil_notions.mettre_a_jour(texte, docs, docs), texte)
+            page.write_text("# N01 — Logique\n", encoding="utf-8")
+            self.assertNotIn("#parcours-guide", g.accueil_notions.mettre_a_jour(texte, docs, docs))
+
+    def test_site_sans_marqueurs_inchange(self):
+        self.assertEqual(g.accueil_notions.mettre_a_jour("abc"), "abc")
+
+    def test_beaucoup_de_notions_sont_comptees(self):
+        ligne = g.Ligne(J, "cours", [f"N0{i}" for i in range(1, 8)])
+        self.assertIn("et 4 autres", g.rendre_ligne(ligne, PAGES))
 
 
 class AnnoncesTest(unittest.TestCase):
