@@ -1,0 +1,54 @@
+/* Page d'accueil illustrée (docs/index.md, scripts/accueil_notions.py). */
+.ma{max-width:1180px;margin:0 auto;color:var(--maths-ink)}
+.md-typeset .ma h1{margin:0;font-size:clamp(1.5rem,2.7vw,2.15rem);font-weight:800;line-height:1.12;letter-spacing:-.025em;color:var(--maths-ink);text-wrap:balance}
+.md-typeset .ma h2{margin:0 0 .7rem;font-size:1.2rem;font-weight:800;letter-spacing:-.01em;color:var(--maths-ink)}
+.md-typeset .ma h3{margin:0;font-size:.92rem;font-weight:800;color:var(--maths-ink)}
+.ma>section{margin:2.2rem 0}
+.md-typeset .ma .ma-hero{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;margin:.4rem 0 1rem;padding:clamp(1rem,2.6vw,2rem);border-radius:1.25rem;background:#e3f3ea}
+.ma-hero p:not(.maths-eyebrow){margin:.8rem 0 0;font-size:.92rem;line-height:1.55;color:#33475a}
+.md-typeset .ma-figure{margin:0;width:100%;max-width:none;background:#fff;border-radius:1rem;overflow:hidden}
+.ma-figure svg{display:block;width:100%;touch-action:pan-y}
+#ma-grille path{stroke:#e4ebf0;stroke-width:1}#ma-grille path.axe{stroke:#8797a6;stroke-width:1.4}
+#ma-courbe{fill:none;stroke:#1f8f55;stroke-width:3.5}
+#ma-tangente{stroke:#d9480f;stroke-width:2.6}
+#ma-point{fill:#d9480f;stroke:#fff;stroke-width:2.5;cursor:grab;touch-action:none}
+#ma-halo{fill:#d9480f;opacity:.16;pointer-events:none}
+#ma-point:focus-visible{outline:none;stroke:#0d1b2a}
+.md-typeset .ma-figure figcaption{display:flex;flex-direction:column;gap:.1rem;max-width:none;margin:0;padding:.55rem .9rem;border-top:1px solid var(--maths-border);font-size:.74rem;font-style:normal;color:var(--maths-muted)}
+#ma-lecture{color:#b93c0b;font-weight:700;font-variant-numeric:tabular-nums}
+.ma-jour{display:grid;grid-template-columns:14rem 1fr;gap:1.6rem;padding:1.3rem 1.5rem;border-radius:1.25rem;background:#fff1c9}
+.md-typeset .ma-jour h2{margin:0}.ma-jour-titre p{margin:.2rem 0 .7rem;font-size:.76rem;color:#6b5a24}
+.ma-jour button{padding:.35rem .7rem;border:1px solid #c9a94a;border-radius:.6rem;font-size:.72rem;font-weight:700;color:#4c3f14;cursor:pointer}
+.ma-jour button:hover{background:#ffe59a}
+.md-typeset .ma-enonce{margin:0 0 .7rem;font-size:1.02rem;line-height:1.6}
+.md-typeset .ma-jour details{margin:0;padding:0;border:0;box-shadow:none;background:none;font-size:.86rem}
+.md-typeset .ma-jour summary{min-height:0;overflow:hidden;display:inline-block;margin:0;padding:.45rem .9rem;border-radius:.6rem!important;background:var(--maths-ink);color:#fff;font-weight:700;list-style:none}
+.md-typeset .ma-jour summary::before,.md-typeset .ma-jour summary::after{display:none}
+.ma-jour details p{margin:.8rem 0 .4rem}.md-typeset .ma-jour details a{color:#14683c;font-weight:700}
+.ma-voies{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.ma-voies>div{padding-top:.8rem;border-top:3px solid var(--maths-green)}
+.ma-voies p{margin:.35rem 0 .5rem;font-size:.82rem;line-height:1.5;color:var(--maths-muted)}
+.md-typeset .ma-voies a{font-size:.82rem;font-weight:700;color:#14683c}
+#acces-rapide{scroll-margin-top:5rem}.md-typeset .ma-sous{margin:-.4rem 0 1rem;font-size:.82rem;color:var(--maths-muted)}
+.ma-themes{display:grid;gap:1rem}
+.ma-theme{display:grid;grid-template-columns:11rem 1fr;gap:1.2rem;padding:1.1rem 1.2rem;border-radius:1.1rem;background:var(--f)}
+.md-typeset .ma-theme h3{font-size:1rem;color:var(--c)}.ma-theme header p{margin:.25rem 0 0;font-size:.74rem;color:#46566a}
+.ma-analyse{--c:#14683c;--f:#e8f5ed}.ma-algebre{--c:#a83a08;--f:#fdeee4}.ma-suites{--c:#5b2fc0;--f:#f0ebfd}
+.ma-geometrie{--c:#1c4fb8;--f:#e7effd}.ma-probas{--c:#a3165a;--f:#fcebf3}.ma-outils{--c:#3f4f61;--f:#edf0f4}
+.md-typeset .ma-theme ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:0;padding:0;list-style:none}
+.md-typeset .ma-theme li.ma-tuile{position:relative;display:flex;gap:.75rem;align-items:center;margin:0;padding:.65rem .75rem;border-radius:.8rem;background:#fff;transition:box-shadow .16s,transform .16s}
+.ma-tuile:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(13,27,42,.13)}
+.ma-tuile svg{flex:0 0 3.9rem;width:3.9rem;color:var(--c)}
+.ma-tuile .t,.ma-tuile .d,.ma-tuile .g{fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.ma-tuile .d{stroke-width:1.5;stroke-dasharray:3 3}.ma-tuile .g{stroke:#a9b5c1;stroke-width:1.2}
+.ma-tuile .p,.ma-tuile text{fill:currentColor}.ma-tuile .b,.ma-tuile .f{fill:currentColor;opacity:.55}.ma-tuile text{font-weight:700}
+.md-typeset .ma-tuile small{display:block;font-size:.62rem;font-weight:700;color:var(--c);opacity:1}
+.md-typeset a.ma-lien{display:block;font-size:.78rem;font-weight:700;line-height:1.3;color:var(--maths-ink)}
+.ma-lien::after{content:"";position:absolute;inset:0;border-radius:.8rem}.ma-lien:focus-visible{outline:none}.ma-lien:focus-visible::after{outline:2px solid var(--c)}
+.md-typeset a.ma-guide{position:relative;z-index:1;display:inline-block;margin-top:.2rem;font-size:.66rem;color:var(--c);text-decoration:underline;text-underline-offset:2px}
+.ma-bas{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}.md-typeset .ma-bas h2{font-size:1rem}.ma-bas p{margin:0;font-size:.8rem;line-height:1.55;color:var(--maths-muted)}
+.md-typeset .ma-bas a{color:#14683c;font-weight:700}
+@media(max-width:1000px){.ma-theme{grid-template-columns:1fr;gap:.7rem}.md-typeset .ma-theme ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.md-typeset .ma .ma-hero,.ma-jour,.ma-voies,.ma-bas{grid-template-columns:1fr}.ma-jour,.ma-voies,.ma-bas{gap:1.2rem}.md-typeset .ma-theme ul{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ma-tuile{transition:none}}
+.ma-colle{white-space:nowrap}
