@@ -25,6 +25,11 @@ description: Révisions de fin de Seconde pour réinvestir les acquis essentiels
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -49,6 +54,21 @@ La synthèse annuelle reprend les outils essentiels de Seconde dans des exercice
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N20 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N20-synthese-annuelle-transition-premiere.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Calcul, équations et fonctions](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_1.pdf) : Revoir les calculs de base, résoudre des équations et des inéquations, puis lire une fonction.
+- 📝 [Fiche 2 — Vecteurs, droites et fonctions affines](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_2.pdf) : Trouver l'équation d'une droite, prouver un alignement ou un parallélisme, puis comparer deux tarifs.
+- 📝 [Fiche 3 — Pourcentages, données et probabilités](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_3.pdf) : Enchaîner des évolutions, lire un tableau croisé et un arbre, puis résumer une série et interpréter une simulation.
+- 📝 [Fiche passerelle — Résoudre un problème qui mélange tout](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_4.pdf) : Choisir ses outils, optimiser sous contrainte, puis traiter seul un problème qui utilise plusieurs chapitres.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Points essentiels à maîtriser
 

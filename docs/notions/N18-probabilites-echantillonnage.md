@@ -28,6 +28,11 @@ Les probabilités transforment une situation aléatoire en modèle calculable. L
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
     <a class="notion-work-card" href="../../preparer-evaluation/#mt6-2026-2027">
       <strong>Je prépare un contrôle</strong>
       <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
@@ -59,6 +64,21 @@ Les probabilités transforment une situation aléatoire en modèle calculable. L
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N18 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N18-probabilites-echantillonnage.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Décrire un événement et calculer sa probabilité](../parcours-guide/PARCOURS_GUIDE_N18_FICHE_1.pdf) : Écrire un événement comme un ensemble d'issues, calculer sa probabilité, puis utiliser l'événement contraire et la réunion.
+- 📝 [Fiche 2 — Probabilités conditionnelles et arbres](../parcours-guide/PARCOURS_GUIDE_N18_FICHE_2.pdf) : Calculer une probabilité conditionnelle avec un tableau, compléter un arbre pondéré, puis calculer la probabilité d'un chemin.
+- 📝 [Fiche 3 — Échantillonnage et simulation](../parcours-guide/PARCOURS_GUIDE_N18_FICHE_3.pdf) : Distinguer fréquence observée et probabilité, utiliser la loi des grands nombres, puis lire un programme de simulation.
+- 📝 [Fiche passerelle — Du tableau à l'arbre](../parcours-guide/PARCOURS_GUIDE_N18_FICHE_4.pdf) : Passer d'un énoncé à un tableau, comparer deux probabilités conditionnelles, puis traiter seul un problème de détection.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 

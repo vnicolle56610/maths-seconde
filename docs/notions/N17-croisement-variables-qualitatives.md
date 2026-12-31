@@ -28,6 +28,11 @@ Un tableau croisé organise deux variables qualitatives dans une même lecture. 
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
     <a class="notion-work-card" href="../../preparer-evaluation/#mt6-2026-2027">
       <strong>Je prépare un contrôle</strong>
       <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
@@ -59,6 +64,21 @@ Un tableau croisé organise deux variables qualitatives dans une même lecture. 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N17 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N17-croisement-variables-qualitatives.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Lire et compléter un tableau croisé](../parcours-guide/PARCOURS_GUIDE_N17_FICHE_1.pdf) : Lire une case et une marge, compléter un tableau croisé, puis repérer le groupe de référence d'une question.
+- 📝 [Fiche 2 — Fréquences marginales et conditionnelles](../parcours-guide/PARCOURS_GUIDE_N17_FICHE_2.pdf) : Calculer une fréquence dans la population entière ou dans un sous-groupe, puis comparer deux groupes.
+- 📝 [Fiche 3 — Filtrer avec ET, OU, NON](../parcours-guide/PARCOURS_GUIDE_N17_FICHE_3.pdf) : Sélectionner des individus avec des critères, compter sans double comptage, puis lire un programme.
+- 📝 [Fiche passerelle — Construire, comparer, critiquer](../parcours-guide/PARCOURS_GUIDE_N17_FICHE_4.pdf) : Construire un tableau à partir de pourcentages, vérifier une affirmation, puis mener seul une étude complète.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 

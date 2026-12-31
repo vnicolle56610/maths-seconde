@@ -28,6 +28,11 @@ Les problèmes de géométrie plane demandent souvent de choisir entre plusieurs
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
     <a class="notion-work-card" href="../../preparer-evaluation/#ds4-2026-2027">
       <strong>Je prépare un contrôle</strong>
       <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
@@ -59,6 +64,21 @@ Les problèmes de géométrie plane demandent souvent de choisir entre plusieurs
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N15 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N15-geometrie-plane-problemes.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Projeté orthogonal et distance à une droite](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_1.pdf) : Reconnaître et construire un projeté orthogonal, puis calculer la distance d'un point à une droite.
+- 📝 [Fiche 2 — Choisir une méthode de géométrie](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_2.pdf) : Choisir entre Pythagore, Thalès, la trigonométrie et les coordonnées, puis appliquer la méthode.
+- 📝 [Fiche 3 — Optimiser une aire ou une longueur](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_3.pdf) : Choisir une variable et son intervalle, écrire une fonction, puis trouver son maximum ou son minimum.
+- 📝 [Fiche passerelle — Combiner distance, aire et fonction](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_4.pdf) : Trouver une distance avec une aire, minimiser une longueur avec une fonction, puis résoudre un problème d'optimisation seul.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
